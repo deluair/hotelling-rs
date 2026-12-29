@@ -3,15 +3,15 @@
 use std::path::Path;
 
 use hotelling_core::io::{
-    list_pinksheet_commodities, load_pinksheet_csv, load_pinksheet_series, parse_csv_line,
-    CsvTable, JsonValue,
+    list_pinksheet_commodities, load_pinksheet_csv, load_pinksheet_series,
+    load_pinksheet_series_auto, parse_csv_line, CsvTable, JsonValue,
 };
 use hotelling_core::linalg::{
     bfgs_minimize, cholesky_lower, finite_diff_jacobian, invert_matrix, jacobi_eigen_symmetric,
     nelder_mead_minimize, newton_system, qr_xtx_inv, rk45_integrate_to, rk4_integrate,
     solve_banded_lu, solve_brennan_schwartz, solve_cholesky, solve_lp_revised_simplex, solve_lu,
-    solve_qr_ols, solve_tridiagonal, solve_tridiagonal_psor, CsrMatrix, ExerciseRegionSide, Matrix,
-    NewtonConfig, OptimizerConfig, PsorConfig, TridiagonalMatrix,
+    solve_qr_ols, solve_tridiagonal, solve_tridiagonal_psor, BrennanSchwartzFactor, CsrMatrix,
+    ExerciseRegionSide, Matrix, NewtonConfig, OptimizerConfig, PsorConfig, TridiagonalMatrix,
 };
 use hotelling_core::numerics::{
     bivariate_norm_cdf, brent_maximize, brent_root, chi2_cdf, chi2_inv_cdf, f_cdf, f_inv_cdf,
@@ -473,4 +473,89 @@ fn io_csv_pinksheet_and_json() {
     );
     let pretty = j.to_pretty_string(2).expect("pretty");
     assert!(pretty.contains("\n  \"name\": "));
+}
+
+#[test]
+fn tiled_kernels_factor_uniform_pchip_and_auto_loader() {
+    // Non-multiple-of-4 tiled matmul (> KC=64, NC=64) vs naive triple loop
+    let (m, k_dim, n) = (67usize, 69usize, 65usize);
+    let mut rng = Xoshiro256StarStar::from_seed(999);
+    let a_data: Vec<f64> = (0..m * k_dim).map(|_| rng.next_standard_normal()).collect();
+    let b_data: Vec<f64> = (0..k_dim * n).map(|_| rng.next_standard_normal()).collect();
+    let a = Matrix::from_vec(m, k_dim, a_data.clone()).unwrap();
+    let b = Matrix::from_vec(k_dim, n, b_data.clone()).unwrap();
+    let c = a.matmul(&b).unwrap();
+    for i in 0..m {
+        for j in 0..n {
+            let mut ref_sum = 0.0_f64;
+            for k in 0..k_dim {
+                ref_sum += a_data[i * k_dim + k] * b_data[k * n + j];
+            }
+            assert!((c.get(i, j).unwrap() - ref_sum).abs() < 1e-12);
+        }
+    }
+
+    // Tiled transpose (>= 1024 elems)
+    let t_mat = a.transpose();
+    assert_eq!(t_mat.rows(), k_dim);
+    assert_eq!(t_mat.cols(), m);
+    for i in 0..m {
+        for j in 0..k_dim {
+            assert_eq!(t_mat.get(j, i).unwrap(), a.get(i, j).unwrap());
+        }
+    }
+
+    // Pre-factored BrennanSchwartzFactor matches direct solve on both sides
+    let sz = 12usize;
+    let tri = TridiagonalMatrix::new(
+        (0..sz).map(|i| if i == 0 { 0.0 } else { -1.2 }).collect(),
+        vec![4.5; sz],
+        (0..sz)
+            .map(|i| if i + 1 == sz { 0.0 } else { -0.8 })
+            .collect(),
+    )
+    .unwrap();
+    let rhs: Vec<f64> = (0..sz).map(|i| (i as f64) * 0.7 - 2.0).collect();
+    let pay_up: Vec<f64> = (0..sz)
+        .map(|i| if i > 7 { (i - 7) as f64 } else { 0.0 })
+        .collect();
+    let pay_lo: Vec<f64> = (0..sz)
+        .map(|i| if i < 4 { (4 - i) as f64 } else { 0.0 })
+        .collect();
+    let mut fac_up = BrennanSchwartzFactor::new(&tri, ExerciseRegionSide::UpperTail).unwrap();
+    let mut fac_lo = BrennanSchwartzFactor::new(&tri, ExerciseRegionSide::LowerTail).unwrap();
+    let mut out_up = vec![0.0; sz];
+    let mut out_lo = vec![0.0; sz];
+    fac_up.solve_into(&rhs, &pay_up, &mut out_up).unwrap();
+    fac_lo.solve_into(&rhs, &pay_lo, &mut out_lo).unwrap();
+    let ref_up =
+        solve_brennan_schwartz(&tri, &rhs, &pay_up, ExerciseRegionSide::UpperTail).unwrap();
+    let ref_lo =
+        solve_brennan_schwartz(&tri, &rhs, &pay_lo, ExerciseRegionSide::LowerTail).unwrap();
+    for i in 0..sz {
+        assert!((out_up[i] - ref_up[i]).abs() < 1e-13);
+        assert!((out_lo[i] - ref_lo[i]).abs() < 1e-13);
+    }
+
+    // Uniform PchipSpline matches non-uniform binary-search path to machine precision
+    let xs: Vec<f64> = (0..51).map(|i| (i as f64) * 0.2).collect();
+    let ys: Vec<f64> = xs.iter().map(|&x| x.sin()).collect();
+    let sp = PchipSpline::new(xs.clone(), ys.clone()).unwrap();
+    let mut xs_nu = xs.clone();
+    xs_nu[25] += 1e-9; // disables uniform fast path while shifting node by 1e-9
+    let sp_nu = PchipSpline::new(xs_nu, ys).unwrap();
+    for k in 0..=100 {
+        let xq = (k as f64) * 0.1;
+        assert!((sp.eval(xq) - sp_nu.eval(xq)).abs() < 1e-8);
+    }
+    for (i, &x) in xs.iter().enumerate() {
+        assert!((sp.eval(x) - x.sin()).abs() < 1e-14, "node {i}");
+    }
+
+    // Single-pass auto loader defaults to Tin on multi-commodity Pink Sheet CSV
+    let fixture = Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("tests/fixtures/wb_pinksheet_exhaustible_slice.csv");
+    let tin_auto = load_pinksheet_series_auto(&fixture, None).unwrap();
+    assert_eq!(tin_auto.commodity, "Tin");
+    assert_eq!(tin_auto.len(), 799);
 }

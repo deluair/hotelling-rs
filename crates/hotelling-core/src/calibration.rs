@@ -614,6 +614,7 @@ fn run_schwartz_smith_kalman(
     }
 
     let log_2pi = (2.0 * PI).ln();
+    let phi_sq = phi * phi;
     let mut ll_sum = NeumaierSum::new();
 
     for &y_t in y.iter().skip(1) {
@@ -621,7 +622,7 @@ fn run_schwartz_smith_kalman(
         let x1_pred = phi * x1;
         let x2_pred = x2 + d_xi;
 
-        let p11_pred = phi * phi * p11 + q11;
+        let p11_pred = phi_sq * p11 + q11;
         let p12_pred = phi * p12 + q12;
         let p22_pred = p22 + q22;
 
@@ -633,12 +634,13 @@ fn run_schwartz_smith_kalman(
                 context: String::from("Kalman innovation variance F_t <= 0"),
             });
         }
+        let inv_f_t = 1.0 / f_t;
 
-        ll_sum.add(-0.5 * (log_2pi + f_t.ln() + (v_t * v_t) / f_t));
+        ll_sum.add(f_t.ln() + (v_t * v_t) * inv_f_t);
 
         // Kalman gain K = P_pred H^T / F_t
-        let k1 = (p11_pred + p12_pred) / f_t;
-        let k2 = (p12_pred + p22_pred) / f_t;
+        let k1 = (p11_pred + p12_pred) * inv_f_t;
+        let k2 = (p12_pred + p22_pred) * inv_f_t;
 
         x1 = x1_pred + k1 * v_t;
         x2 = x2_pred + k2 * v_t;
@@ -663,12 +665,13 @@ fn run_schwartz_smith_kalman(
         if store_series {
             filtered_chi.push(x1);
             filtered_xi.push(x2);
-            std_innovations.push(v_t / f_t.sqrt());
+            std_innovations.push(v_t * inv_f_t.sqrt());
         }
     }
 
+    let log_likelihood = -0.5 * (((n_obs - 1) as f64) * log_2pi + ll_sum.total());
     Ok(KalmanPass {
-        log_likelihood: ll_sum.total(),
+        log_likelihood,
         filtered_chi,
         filtered_xi,
         std_innovations,

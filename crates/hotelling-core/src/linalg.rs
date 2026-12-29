@@ -215,13 +215,37 @@ impl Matrix {
         Ok(())
     }
 
-    /// Compute the transpose $A^\top \in \mathbb{R}^{n \times m}$.
+    /// Compute the transpose $A^\top \in \mathbb{R}^{n \times m}$ with cache tiling
+    /// for larger matrices.
     pub fn transpose(&self) -> Self {
         let mut out = Self::zeros(self.cols, self.rows);
-        for i in 0..self.rows {
-            for j in 0..self.cols {
-                out.data[j * self.rows + i] = self.data[i * self.cols + j];
+        let rows = self.rows;
+        let cols = self.cols;
+        if rows.saturating_mul(cols) < 1024 {
+            for i in 0..rows {
+                let src_row = &self.data[i * cols..(i + 1) * cols];
+                for (j, &val) in src_row.iter().enumerate() {
+                    out.data[j * rows + i] = val;
+                }
             }
+            return out;
+        }
+        const TILE: usize = 32;
+        let mut ii = 0usize;
+        while ii < rows {
+            let i_end = (ii + TILE).min(rows);
+            let mut jj = 0usize;
+            while jj < cols {
+                let j_end = (jj + TILE).min(cols);
+                for i in ii..i_end {
+                    let src_off = i * cols;
+                    for j in jj..j_end {
+                        out.data[j * rows + i] = self.data[src_off + j];
+                    }
+                }
+                jj += TILE;
+            }
+            ii += TILE;
         }
         out
     }
@@ -273,7 +297,8 @@ impl Matrix {
         Ok(out)
     }
 
-    /// Matrix-matrix product $C = A B$ with 4-way unrolled inner accumulation.
+    /// Matrix-matrix product $C = A B$ using a cache-blocked 4x4 register-tiled
+    /// micro-kernel for medium/large matrices and 4-way unrolled AXPY for small ones.
     pub fn matmul(&self, rhs: &Self) -> Result<Self> {
         if self.cols != rhs.rows {
             return Err(HotellingError::InvalidDimension {
@@ -281,19 +306,166 @@ impl Matrix {
                 actual: format!("rhs rows = {}", rhs.rows),
             });
         }
-        let mut out = Self::zeros(self.rows, rhs.cols);
-        let n = self.cols;
-        let p = rhs.cols;
-        for i in 0..self.rows {
-            let a_row = &self.data[i * n..(i + 1) * n];
-            let c_row = &mut out.data[i * p..(i + 1) * p];
-            for (k, &a_ik) in a_row.iter().enumerate() {
-                if a_ik == 0.0 {
-                    continue;
+        let m = self.rows;
+        let k_dim = self.cols;
+        let n = rhs.cols;
+        let mut out = Self::zeros(m, n);
+        if m == 0 || k_dim == 0 || n == 0 {
+            return Ok(out);
+        }
+
+        // Small matrices: avoid blocking loop overhead while keeping stride-1 writes
+        if m < 8 || n < 8 || k_dim < 8 {
+            for i in 0..m {
+                let a_row = &self.data[i * k_dim..(i + 1) * k_dim];
+                let c_row = &mut out.data[i * n..(i + 1) * n];
+                for (k, &a_ik) in a_row.iter().enumerate() {
+                    if a_ik == 0.0 {
+                        continue;
+                    }
+                    let b_row = &rhs.data[k * n..(k + 1) * n];
+                    axpy_unrolled4(c_row, a_ik, b_row);
                 }
-                let b_row = &rhs.data[k * p..(k + 1) * p];
-                axpy_unrolled4(c_row, a_ik, b_row);
             }
+            return Ok(out);
+        }
+
+        // Cache-blocked (KC=64, NC=64) 4x4 register-tiled kernel: preserves exact
+        // k = 0..k_dim summation order while keeping B panels resident in L1d.
+        const KC: usize = 64;
+        const NC: usize = 64;
+        let a_data = &self.data;
+        let b_data = &rhs.data;
+        let c_data = &mut out.data;
+
+        let mut kb = 0usize;
+        while kb < k_dim {
+            let k_end = (kb + KC).min(k_dim);
+            let mut jb = 0usize;
+            while jb < n {
+                let j_end = (jb + NC).min(n);
+                let mut i = 0usize;
+                let i_lim = m & !3;
+                while i < i_lim {
+                    let a0 = i * k_dim;
+                    let a1 = a0 + k_dim;
+                    let a2 = a1 + k_dim;
+                    let a3 = a2 + k_dim;
+                    let c0 = i * n;
+                    let c1 = c0 + n;
+                    let c2 = c1 + n;
+                    let c3 = c2 + n;
+
+                    let mut j = jb;
+                    let j_lim = jb + ((j_end - jb) & !3);
+                    while j < j_lim {
+                        let mut s00 = 0.0_f64;
+                        let mut s01 = 0.0_f64;
+                        let mut s02 = 0.0_f64;
+                        let mut s03 = 0.0_f64;
+                        let mut s10 = 0.0_f64;
+                        let mut s11 = 0.0_f64;
+                        let mut s12 = 0.0_f64;
+                        let mut s13 = 0.0_f64;
+                        let mut s20 = 0.0_f64;
+                        let mut s21 = 0.0_f64;
+                        let mut s22 = 0.0_f64;
+                        let mut s23 = 0.0_f64;
+                        let mut s30 = 0.0_f64;
+                        let mut s31 = 0.0_f64;
+                        let mut s32 = 0.0_f64;
+                        let mut s33 = 0.0_f64;
+
+                        for k in kb..k_end {
+                            let b_off = k * n + j;
+                            let b0 = b_data[b_off];
+                            let b1 = b_data[b_off + 1];
+                            let b2 = b_data[b_off + 2];
+                            let b3 = b_data[b_off + 3];
+
+                            let x0 = a_data[a0 + k];
+                            s00 += x0 * b0;
+                            s01 += x0 * b1;
+                            s02 += x0 * b2;
+                            s03 += x0 * b3;
+
+                            let x1 = a_data[a1 + k];
+                            s10 += x1 * b0;
+                            s11 += x1 * b1;
+                            s12 += x1 * b2;
+                            s13 += x1 * b3;
+
+                            let x2 = a_data[a2 + k];
+                            s20 += x2 * b0;
+                            s21 += x2 * b1;
+                            s22 += x2 * b2;
+                            s23 += x2 * b3;
+
+                            let x3 = a_data[a3 + k];
+                            s30 += x3 * b0;
+                            s31 += x3 * b1;
+                            s32 += x3 * b2;
+                            s33 += x3 * b3;
+                        }
+
+                        c_data[c0 + j] += s00;
+                        c_data[c0 + j + 1] += s01;
+                        c_data[c0 + j + 2] += s02;
+                        c_data[c0 + j + 3] += s03;
+                        c_data[c1 + j] += s10;
+                        c_data[c1 + j + 1] += s11;
+                        c_data[c1 + j + 2] += s12;
+                        c_data[c1 + j + 3] += s13;
+                        c_data[c2 + j] += s20;
+                        c_data[c2 + j + 1] += s21;
+                        c_data[c2 + j + 2] += s22;
+                        c_data[c2 + j + 3] += s23;
+                        c_data[c3 + j] += s30;
+                        c_data[c3 + j + 1] += s31;
+                        c_data[c3 + j + 2] += s32;
+                        c_data[c3 + j + 3] += s33;
+                        j += 4;
+                    }
+
+                    // Column tail within tile
+                    while j < j_end {
+                        let mut s0 = 0.0_f64;
+                        let mut s1 = 0.0_f64;
+                        let mut s2 = 0.0_f64;
+                        let mut s3 = 0.0_f64;
+                        for k in kb..k_end {
+                            let bj = b_data[k * n + j];
+                            s0 += a_data[a0 + k] * bj;
+                            s1 += a_data[a1 + k] * bj;
+                            s2 += a_data[a2 + k] * bj;
+                            s3 += a_data[a3 + k] * bj;
+                        }
+                        c_data[c0 + j] += s0;
+                        c_data[c1 + j] += s1;
+                        c_data[c2 + j] += s2;
+                        c_data[c3 + j] += s3;
+                        j += 1;
+                    }
+                    i += 4;
+                }
+
+                // Row tail
+                while i < m {
+                    let a_off = i * k_dim;
+                    let c_slice = &mut c_data[i * n + jb..i * n + j_end];
+                    for k in kb..k_end {
+                        let a_ik = a_data[a_off + k];
+                        if a_ik == 0.0 {
+                            continue;
+                        }
+                        let b_slice = &b_data[k * n + jb..k * n + j_end];
+                        axpy_unrolled4(c_slice, a_ik, b_slice);
+                    }
+                    i += 1;
+                }
+                jb += NC;
+            }
+            kb += KC;
         }
         Ok(out)
     }
@@ -586,11 +758,12 @@ fn factorize_lu_ws(n: usize, a_data: &[f64], context: &str, ws: &mut LuWorkspace
 
         let pivot = ws.lu[k * n + k];
         if k + 1 < n {
+            let inv_pivot = 1.0 / pivot;
             let (top, bot) = ws.lu.split_at_mut((k + 1) * n);
             let piv_row = &top[k * n + (k + 1)..(k + 1) * n];
             for r in 0..(n - k - 1) {
                 let row_i = &mut bot[r * n..(r + 1) * n];
-                let mult = row_i[k] / pivot;
+                let mult = row_i[k] * inv_pivot;
                 row_i[k] = mult;
                 if mult != 0.0 {
                     axpy_unrolled4(&mut row_i[(k + 1)..], -mult, piv_row);
@@ -845,8 +1018,73 @@ fn householder_qr_col_major_ws(
         };
         let beta = 2.0 / v_norm_sq;
 
-        // Apply reflection to trailing columns j = k+1..p (contiguous stride-1 slices)
-        for j in (k + 1)..p {
+        // Apply reflection to trailing columns j = k+1..p in pairs so `v` stays hot in L1d
+        let mut j = k + 1;
+        while j + 1 < p {
+            let (_, rest) = r_col.split_at_mut(j * m);
+            let (col_j_full, col_j1_full) = rest.split_at_mut(m);
+            let col_j = &mut col_j_full[k..m];
+            let col_j1 = &mut col_j1_full[k..m];
+            let mut d0 = 0.0_f64;
+            let mut d1 = 0.0_f64;
+            let mut d2 = 0.0_f64;
+            let mut d3 = 0.0_f64;
+            let mut e0 = 0.0_f64;
+            let mut e1 = 0.0_f64;
+            let mut e2 = 0.0_f64;
+            let mut e3 = 0.0_f64;
+            let mut i = 0usize;
+            let lim = len & !3;
+            while i < lim {
+                let v0 = v[i];
+                let v1 = v[i + 1];
+                let v2 = v[i + 2];
+                let v3 = v[i + 3];
+                d0 += v0 * col_j[i];
+                d1 += v1 * col_j[i + 1];
+                d2 += v2 * col_j[i + 2];
+                d3 += v3 * col_j[i + 3];
+                e0 += v0 * col_j1[i];
+                e1 += v1 * col_j1[i + 1];
+                e2 += v2 * col_j1[i + 2];
+                e3 += v3 * col_j1[i + 3];
+                i += 4;
+            }
+            let mut dot0 = (d0 + d1) + (d2 + d3);
+            let mut dot1 = (e0 + e1) + (e2 + e3);
+            while i < len {
+                let vi = v[i];
+                dot0 += vi * col_j[i];
+                dot1 += vi * col_j1[i];
+                i += 1;
+            }
+            let s0 = -beta * dot0;
+            let s1 = -beta * dot1;
+            i = 0;
+            while i < lim {
+                let v0 = v[i];
+                let v1 = v[i + 1];
+                let v2 = v[i + 2];
+                let v3 = v[i + 3];
+                col_j[i] += s0 * v0;
+                col_j[i + 1] += s0 * v1;
+                col_j[i + 2] += s0 * v2;
+                col_j[i + 3] += s0 * v3;
+                col_j1[i] += s1 * v0;
+                col_j1[i + 1] += s1 * v1;
+                col_j1[i + 2] += s1 * v2;
+                col_j1[i + 3] += s1 * v3;
+                i += 4;
+            }
+            while i < len {
+                let vi = v[i];
+                col_j[i] += s0 * vi;
+                col_j1[i] += s1 * vi;
+                i += 1;
+            }
+            j += 2;
+        }
+        if j < p {
             let col_j = &mut r_col[j * m + k..(j + 1) * m];
             let dot = dot_unrolled4(v, col_j);
             axpy_unrolled4(col_j, -beta * dot, v);
@@ -1549,6 +1787,196 @@ impl BrennanSchwartzWorkspace {
     /// Allocate an empty Brennan-Schwartz workspace.
     pub fn new() -> Self {
         Self::default()
+    }
+}
+
+/// Pre-factored $O(n)$ Brennan-Schwartz elimination operator for a constant
+/// tridiagonal matrix $A$, amortizing forward LU factorization and validation
+/// across all time steps of a parabolic PDE solve.
+#[derive(Debug, Clone, PartialEq)]
+pub struct BrennanSchwartzFactor {
+    n: usize,
+    side: ExerciseRegionSide,
+    m_fac: Vec<f64>,
+    inv_d_mod: Vec<f64>,
+    off_back: Vec<f64>,
+    r_mod: Vec<f64>,
+}
+
+impl BrennanSchwartzFactor {
+    /// Validate and pre-factor tridiagonal matrix `a` for the given exercise side.
+    pub fn new(a: &TridiagonalMatrix, side: ExerciseRegionSide) -> Result<Self> {
+        let n = a.len();
+        for i in 0..n {
+            if (i > 0 && !a.lower[i].is_finite())
+                || (i + 1 < n && !a.upper[i].is_finite())
+                || !a.diag[i].is_finite()
+            {
+                return Err(HotellingError::invalid_param(
+                    "brennan_schwartz_inputs",
+                    format!("non-finite matrix entry at index {i}"),
+                ));
+            }
+        }
+        let mut m_fac = vec![0.0_f64; n];
+        let mut inv_d_mod = vec![0.0_f64; n];
+        let mut off_back = vec![0.0_f64; n];
+        let d_prev;
+
+        if n == 1 {
+            let d0 = a.diag[0];
+            if d0.abs() <= 1e-15 || !d0.is_finite() {
+                return Err(HotellingError::SingularMatrix {
+                    context: String::from("linalg::BrennanSchwartzFactor::new"),
+                    pivot: d0.abs(),
+                });
+            }
+            inv_d_mod[0] = 1.0 / d0;
+            return Ok(Self {
+                n,
+                side,
+                m_fac,
+                inv_d_mod,
+                off_back,
+                r_mod: vec![0.0_f64; 1],
+            });
+        }
+
+        match side {
+            ExerciseRegionSide::UpperTail => {
+                d_prev = a.diag[0];
+                if d_prev.abs() <= 1e-15 || !d_prev.is_finite() {
+                    return Err(HotellingError::SingularMatrix {
+                        context: String::from("linalg::BrennanSchwartzFactor::new"),
+                        pivot: d_prev.abs(),
+                    });
+                }
+                inv_d_mod[0] = 1.0 / d_prev;
+                for i in 1..n {
+                    let m = a.lower[i] * inv_d_mod[i - 1];
+                    let dm = a.diag[i] - m * a.upper[i - 1];
+                    if dm.abs() <= 1e-15 || !dm.is_finite() {
+                        return Err(HotellingError::SingularMatrix {
+                            context: String::from("linalg::BrennanSchwartzFactor::new"),
+                            pivot: dm.abs(),
+                        });
+                    }
+                    m_fac[i] = m;
+                    inv_d_mod[i] = 1.0 / dm;
+                    off_back[i - 1] = a.upper[i - 1];
+                }
+            }
+            ExerciseRegionSide::LowerTail => {
+                d_prev = a.diag[n - 1];
+                if d_prev.abs() <= 1e-15 || !d_prev.is_finite() {
+                    return Err(HotellingError::SingularMatrix {
+                        context: String::from("linalg::BrennanSchwartzFactor::new"),
+                        pivot: d_prev.abs(),
+                    });
+                }
+                inv_d_mod[n - 1] = 1.0 / d_prev;
+                for i in (0..(n - 1)).rev() {
+                    let m = a.upper[i] * inv_d_mod[i + 1];
+                    let dm = a.diag[i] - m * a.lower[i + 1];
+                    if dm.abs() <= 1e-15 || !dm.is_finite() {
+                        return Err(HotellingError::SingularMatrix {
+                            context: String::from("linalg::BrennanSchwartzFactor::new"),
+                            pivot: dm.abs(),
+                        });
+                    }
+                    m_fac[i] = m;
+                    inv_d_mod[i] = 1.0 / dm;
+                    off_back[i + 1] = a.lower[i + 1];
+                }
+            }
+        }
+
+        Ok(Self {
+            n,
+            side,
+            m_fac,
+            inv_d_mod,
+            off_back,
+            r_mod: vec![0.0_f64; n],
+        })
+    }
+
+    /// Solve the pre-factored single-connected tridiagonal LCP into `out` with zero
+    /// heap allocations and zero redundant matrix factorization.
+    pub fn solve_into(&mut self, rhs: &[f64], payoff: &[f64], out: &mut [f64]) -> Result<()> {
+        let n = self.n;
+        if rhs.len() != n || payoff.len() != n || out.len() != n {
+            return Err(HotellingError::InvalidDimension {
+                expected: format!("rhs, payoff, and out of length {n}"),
+                actual: format!(
+                    "rhs={}, payoff={}, out={}",
+                    rhs.len(),
+                    payoff.len(),
+                    out.len()
+                ),
+            });
+        }
+        if n == 1 {
+            let r0 = rhs[0];
+            let p0 = payoff[0];
+            if !r0.is_finite() || !p0.is_finite() {
+                return Err(HotellingError::invalid_param(
+                    "brennan_schwartz_inputs",
+                    "non-finite entry at index 0",
+                ));
+            }
+            out[0] = (r0 * self.inv_d_mod[0]).max(p0);
+            return Ok(());
+        }
+
+        let m_fac = &self.m_fac;
+        let inv_d = &self.inv_d_mod;
+        let off_back = &self.off_back;
+        let r_mod = &mut self.r_mod;
+
+        match self.side {
+            ExerciseRegionSide::UpperTail => {
+                r_mod[0] = rhs[0];
+                let mut prev = rhs[0];
+                for i in 1..n {
+                    let rm = rhs[i] - m_fac[i] * prev;
+                    r_mod[i] = rm;
+                    prev = rm;
+                }
+                let mut v_next = (r_mod[n - 1] * inv_d[n - 1]).max(payoff[n - 1]);
+                out[n - 1] = v_next;
+                for i in (0..(n - 1)).rev() {
+                    let cand = (r_mod[i] - off_back[i] * v_next) * inv_d[i];
+                    let vi = cand.max(payoff[i]);
+                    out[i] = vi;
+                    v_next = vi;
+                }
+            }
+            ExerciseRegionSide::LowerTail => {
+                r_mod[n - 1] = rhs[n - 1];
+                let mut prev = rhs[n - 1];
+                for i in (0..(n - 1)).rev() {
+                    let rm = rhs[i] - m_fac[i] * prev;
+                    r_mod[i] = rm;
+                    prev = rm;
+                }
+                let mut v_prev = (r_mod[0] * inv_d[0]).max(payoff[0]);
+                out[0] = v_prev;
+                for i in 1..n {
+                    let cand = (r_mod[i] - off_back[i] * v_prev) * inv_d[i];
+                    let vi = cand.max(payoff[i]);
+                    out[i] = vi;
+                    v_prev = vi;
+                }
+            }
+        }
+        if !out.iter().all(|v| v.is_finite()) {
+            return Err(HotellingError::invalid_param(
+                "brennan_schwartz_inputs",
+                "non-finite output encountered in pre-factored LCP solve",
+            ));
+        }
+        Ok(())
     }
 }
 

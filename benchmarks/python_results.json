@@ -3,8 +3,9 @@
   "python_version": "3.12.3",
   "numpy_version": "2.6.0",
   "scipy_version": "1.18.1",
-  "peak_rss_mb": 272.47265625,
-  "total_wall_ms": 39924.385460006306,
+  "peak_rss_mb": 272.2578125,
+  "total_wall_ms": 43799.416342022596,
+  "scale_ms_median": 1671.525746001862,
   "parity": {
     "input": "/tmp/rust-econ-fleet/repos/hotelling-rs/benchmarks/data/parity.csv",
     "commodity": "Tin",
@@ -136,22 +137,22 @@
       "kalman_jarque_bera": 364.9663157206915,
       "kalman_durbin_watson": 1.3378686025631892
     },
-    "elapsed_ms": 10305.625302979024
+    "elapsed_ms": 11076.393855008064
   },
   "parity_bench": {
     "input": "/tmp/rust-econ-fleet/repos/hotelling-rs/benchmarks/data/parity.csv",
     "runs": 1,
     "lsmc_paths": 50000,
-    "cold_elapsed_ms": 1222.4566559889354,
+    "cold_elapsed_ms": 1663.8352579902858,
     "warm_runs_ms": [
-      1218.557633983437
+      1817.5559189985506
     ],
-    "median_warm_ms": 1218.557633983437,
-    "hotelling_ms": 428.5380679939408,
-    "pde_ms": 49.68172000371851,
-    "lsmc_ms": 736.5491899836343,
-    "salant_ms": 0.5069230101071298,
-    "empirical_ms": 3.278658026829362,
+    "median_warm_ms": 1817.5559189985506,
+    "hotelling_ms": 449.4219280022662,
+    "pde_ms": 51.38909799279645,
+    "lsmc_ms": 1314.1457870078739,
+    "salant_ms": 0.4154439957346767,
+    "empirical_ms": 2.1808250166941434,
     "hotelling_chebyshev_rent_rel_err": 1.7598227958493423e-10,
     "hotelling_100p_vfi_pv": 7368.955393699847,
     "dixit_pindyck_trigger": 28.30860928851405,
@@ -297,24 +298,24 @@
       "kalman_jarque_bera": 1.1480301010550296,
       "kalman_durbin_watson": 1.9800738223559855
     },
-    "elapsed_ms": 22291.735086997505
+    "elapsed_ms": 22692.922592977993
   },
   "scale_bench": {
     "input": "/tmp/rust-econ-fleet/repos/hotelling-rs/benchmarks/data/scale.csv",
     "runs": 3,
     "lsmc_paths": 50000,
-    "cold_elapsed_ms": 1226.4656510087661,
+    "cold_elapsed_ms": 1380.9554429899435,
     "warm_runs_ms": [
-      1212.1502039954066,
-      1219.3674580194056,
-      1226.1436629923992
+      1344.192248012405,
+      1671.525746001862,
+      2149.3525379919447
     ],
-    "median_warm_ms": 1219.3674580194056,
-    "hotelling_ms": 426.8727820017375,
-    "pde_ms": 49.13600301370025,
-    "lsmc_ms": 715.1585099927615,
-    "salant_ms": 0.3960070025641471,
-    "empirical_ms": 26.257499994244426,
+    "median_warm_ms": 1671.525746001862,
+    "hotelling_ms": 462.1768209908623,
+    "pde_ms": 52.2765519854147,
+    "lsmc_ms": 1122.634430998005,
+    "salant_ms": 0.405936996685341,
+    "empirical_ms": 29.837165988283232,
     "hotelling_chebyshev_rent_rel_err": 1.7598227958493423e-10,
     "hotelling_100p_vfi_pv": 7368.955393699847,
     "dixit_pindyck_trigger": 28.30860928851405,

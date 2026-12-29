@@ -22,7 +22,8 @@ use hotelling_core::hotelling::{
     HotellingVfiConfig, MarketStructure,
 };
 use hotelling_core::io::{
-    list_pinksheet_commodities, load_pinksheet_series, CommoditySeries, CsvTable, JsonValue,
+    list_pinksheet_commodities, load_pinksheet_series, load_pinksheet_series_auto, CommoditySeries,
+    CsvTable, JsonValue,
 };
 use hotelling_core::lsmc::{
     schwartz_smith_european_call, solve_lsmc_schwartz_smith, LsmcConfig, RealOptionPayoffSpec,
@@ -251,22 +252,12 @@ fn load_input_series(
     commodity_opt: Option<&str>,
     dt_override: Option<f64>,
 ) -> Result<CommoditySeries> {
-    if let Ok(items) = list_pinksheet_commodities(path) {
-        if !items.is_empty() {
-            let chosen = if let Some(req) = commodity_opt {
-                req.to_string()
-            } else if let Some((c, _, _)) = items.iter().find(|(c, _, _)| c == "Tin") {
-                c.clone()
-            } else {
-                items[0].0.clone()
-            };
-            let mut series = load_pinksheet_series(path, &chosen)?;
-            if let Some(dt) = dt_override {
-                HotellingError::check_positive("dt", dt)?;
-                series.dt_years = dt;
-            }
-            return Ok(series);
+    if let Ok(mut series) = load_pinksheet_series_auto(path, commodity_opt) {
+        if let Some(dt) = dt_override {
+            HotellingError::check_positive("dt", dt)?;
+            series.dt_years = dt;
         }
+        return Ok(series);
     }
 
     let table = CsvTable::from_path(path)?;
@@ -1717,6 +1708,19 @@ fn cmd_bench(opts: &CliFlags) -> Result<()> {
     }
 
     let median_warm_ms = median_f64(&warm_totals);
+    let (threads_1_ms, threads_n_ms) = if threads == 1 {
+        (median_warm_ms, median_warm_ms)
+    } else {
+        let mut t1_totals = Vec::with_capacity(runs);
+        for _ in 0..runs {
+            let p1 =
+                run_single_bench_pass(input_path.as_deref(), comm, dt_override, lsmc_paths, 1)?;
+            t1_totals.push(p1.total_ms);
+        }
+        (median_f64(&t1_totals), median_warm_ms)
+    };
+    let scaling_speedup = threads_1_ms / threads_n_ms.max(1e-9);
+
     let obj = JsonValue::Object(vec![
         (
             String::from("subcommand"),
@@ -1739,6 +1743,31 @@ fn cmd_bench(opts: &CliFlags) -> Result<()> {
         (
             String::from("median_warm_ms"),
             JsonValue::Number(median_warm_ms),
+        ),
+        (
+            String::from("scale_ms_median"),
+            JsonValue::Number(median_warm_ms),
+        ),
+        (
+            String::from("threads_scaling"),
+            JsonValue::Object(vec![
+                (
+                    String::from("threads_1_ms"),
+                    JsonValue::Number(threads_1_ms),
+                ),
+                (
+                    String::from("threads_n"),
+                    JsonValue::Number(ref_pass.lsmc_threads as f64),
+                ),
+                (
+                    String::from("threads_n_ms"),
+                    JsonValue::Number(threads_n_ms),
+                ),
+                (
+                    String::from("speedup_x"),
+                    JsonValue::Number(scaling_speedup),
+                ),
+            ]),
         ),
         (
             String::from("elapsed_ms"),

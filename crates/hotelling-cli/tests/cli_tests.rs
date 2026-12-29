@@ -174,6 +174,8 @@ fn cli_bench_runs_and_reports_timings() {
     assert!(stdout.contains("\"subcommand\": \"bench\""));
     assert!(stdout.contains("\"cold_elapsed_ms\""));
     assert!(stdout.contains("\"median_warm_ms\""));
+    assert!(stdout.contains("\"scale_ms_median\""));
+    assert!(stdout.contains("\"threads_scaling\""));
     assert!(stdout.contains("\"empirical_obs\": 799"));
     assert!(out_file.exists());
     let _ = fs::remove_file(&out_file);

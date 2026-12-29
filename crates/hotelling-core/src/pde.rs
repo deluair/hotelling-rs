@@ -4,9 +4,8 @@
 
 use crate::error::{HotellingError, Result};
 use crate::linalg::{
-    dot_unrolled4, solve_brennan_schwartz_into, solve_lu_into, solve_tridiagonal_psor,
-    BrennanSchwartzWorkspace, ExerciseRegionSide, LuWorkspace, Matrix, PsorConfig,
-    TridiagonalMatrix,
+    dot_unrolled4, solve_lu_into, solve_tridiagonal_psor, BrennanSchwartzFactor,
+    ExerciseRegionSide, LuWorkspace, Matrix, PsorConfig, TridiagonalMatrix,
 };
 use crate::numerics::{brent_root, ChebyshevBasis, ChebyshevNodeKind, QuadratureRule};
 use crate::real_options::{fundamental_quadratic_roots, HysteresisParams};
@@ -643,35 +642,45 @@ pub fn solve_crank_nicolson_free_boundary(
     let mut max_lcp_residual = 0.0_f64;
     let mut tau = 0.0_f64;
 
+    // Pre-factor Brennan-Schwartz operators once per constant phase matrix
+    let mut bs_rann = if matches!(grid.lcp_method, LcpMethod::BrennanSchwartz) {
+        Some(BrennanSchwartzFactor::new(&a_rann, side)?)
+    } else {
+        None
+    };
+    let mut bs_cn = if matches!(grid.lcp_method, LcpMethod::BrennanSchwartz) {
+        Some(BrennanSchwartzFactor::new(&a_cn, side)?)
+    } else {
+        None
+    };
+
     // Reusable step workspace (zero heap allocations across all time steps)
     let mut rhs_buf = vec![0.0_f64; m];
     let mut v_next_buf = vec![0.0_f64; m];
-    let mut bs_ws = BrennanSchwartzWorkspace::new();
     let pay_int = &payoff[1..nx];
+    let has_flow = matches!(option, PdeOptionSpec::PerpetualFlowAbandon { .. });
 
     let mut step_once = |a_mat: &TridiagonalMatrix,
                          b_mat: &TridiagonalMatrix,
+                         mut bs_fac: Option<&mut BrennanSchwartzFactor>,
                          dt_step: f64,
                          v_state: &mut [f64]|
      -> Result<()> {
         let v_int = &v_state[1..nx];
         b_mat.matvec_into(v_int, &mut rhs_buf)?;
-        for idx in 0..m {
-            rhs_buf[idx] += dt_step * flow_int[idx];
+        if has_flow {
+            for idx in 0..m {
+                rhs_buf[idx] += dt_step * flow_int[idx];
+            }
         }
         rhs_buf[0] += dt_step * op.lower[0] * bc_left;
         rhs_buf[m - 1] += dt_step * op.upper[m - 1] * bc_right;
 
         match grid.lcp_method {
             LcpMethod::BrennanSchwartz => {
-                solve_brennan_schwartz_into(
-                    a_mat,
-                    &rhs_buf,
-                    pay_int,
-                    side,
-                    &mut bs_ws,
-                    &mut v_next_buf,
-                )?;
+                if let Some(fac) = bs_fac.as_deref_mut() {
+                    fac.solve_into(&rhs_buf, pay_int, &mut v_next_buf)?;
+                }
             }
             LcpMethod::Psor(psor_cfg) => {
                 v_next_buf.copy_from_slice(v_int);
@@ -691,14 +700,14 @@ pub fn solve_crank_nicolson_free_boundary(
     };
 
     for _ in 0..n_rann_half {
-        step_once(&a_rann, &b_rann, 0.5 * dt_full, &mut v)?;
+        step_once(&a_rann, &b_rann, bs_rann.as_mut(), 0.5 * dt_full, &mut v)?;
         tau += 0.5 * dt_full;
         boundary_times.push(tau);
         free_boundary_path.push(extract_free_boundary(&x_grid, &v, &payoff, side));
     }
 
     for _ in 0..n_cn_steps {
-        step_once(&a_cn, &b_cn, dt_full, &mut v)?;
+        step_once(&a_cn, &b_cn, bs_cn.as_mut(), dt_full, &mut v)?;
         tau += dt_full;
         boundary_times.push(tau);
         free_boundary_path.push(extract_free_boundary(&x_grid, &v, &payoff, side));
@@ -1177,10 +1186,16 @@ pub fn solve_hysteresis_pde(
     let mut obs0 = vec![0.0_f64; m];
     let mut obs1 = vec![0.0_f64; m];
     let mut obsm = vec![0.0_f64; m];
-    let mut bs_ws = BrennanSchwartzWorkspace::new();
+    // Pre-factor Brennan-Schwartz operators once per phase and regime side
+    let mut bs_rann_lo = BrennanSchwartzFactor::new(&a_rann, ExerciseRegionSide::LowerTail)?;
+    let mut bs_rann_hi = BrennanSchwartzFactor::new(&a_rann, ExerciseRegionSide::UpperTail)?;
+    let mut bs_cn_lo = BrennanSchwartzFactor::new(&a_cn, ExerciseRegionSide::LowerTail)?;
+    let mut bs_cn_hi = BrennanSchwartzFactor::new(&a_cn, ExerciseRegionSide::UpperTail)?;
 
     let mut step_coupled = |a_mat: &TridiagonalMatrix,
                             b_mat: &TridiagonalMatrix,
+                            bs_lo: &mut BrennanSchwartzFactor,
+                            bs_hi: &mut BrennanSchwartzFactor,
                             dt_step: f64,
                             v0: &mut [f64],
                             v1: &mut [f64],
@@ -1213,14 +1228,7 @@ pub fn solve_hysteresis_pde(
             for idx in 0..m {
                 obs1[idx] = (vm_cur[idx] - params.mothball_cost).max(-params.abandonment_cost);
             }
-            solve_brennan_schwartz_into(
-                a_mat,
-                &r1,
-                &obs1,
-                ExerciseRegionSide::LowerTail,
-                &mut bs_ws,
-                &mut v1_new,
-            )?;
+            bs_lo.solve_into(&r1, &obs1, &mut v1_new)?;
 
             for idx in 0..m {
                 obsm[idx] = (v1_new[idx] - params.reactivation_cost).max(-params.abandonment_cost);
@@ -1254,14 +1262,7 @@ pub fn solve_hysteresis_pde(
         for idx in 0..m {
             obs0[idx] = (v1_cur[idx] - params.investment_cost).max(0.0);
         }
-        solve_brennan_schwartz_into(
-            a_mat,
-            &r0,
-            &obs0,
-            ExerciseRegionSide::UpperTail,
-            &mut bs_ws,
-            &mut v0_new,
-        )?;
+        bs_hi.solve_into(&r0, &obs0, &mut v0_new)?;
 
         v0[0] = bc_idle_l;
         v0[1..nx].copy_from_slice(&v0_new);
@@ -1281,6 +1282,8 @@ pub fn solve_hysteresis_pde(
         step_coupled(
             &a_rann,
             &b_rann,
+            &mut bs_rann_lo,
+            &mut bs_rann_hi,
             0.5 * dt_full,
             &mut v_idle,
             &mut v_active,
@@ -1291,6 +1294,8 @@ pub fn solve_hysteresis_pde(
         step_coupled(
             &a_cn,
             &b_cn,
+            &mut bs_cn_lo,
+            &mut bs_cn_hi,
             dt_full,
             &mut v_idle,
             &mut v_active,

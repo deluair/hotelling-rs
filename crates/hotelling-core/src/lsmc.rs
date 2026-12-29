@@ -9,7 +9,9 @@ use crate::error::{HotellingError, Result};
 use crate::linalg::{
     axpy_unrolled4, dot_unrolled4, solve_qr_ols_col_major_into, sum_sq_unrolled4, QrWorkspace,
 };
-use crate::numerics::{norm_cdf, NeumaierSum, QuadratureRule, WelfordStats};
+use crate::numerics::{
+    norm_cdf, ChebyshevBasis, ChebyshevNodeKind, NeumaierSum, QuadratureRule, WelfordStats,
+};
 use crate::rng::Xoshiro256StarStar;
 
 /// Two-factor Schwartz & Smith (2000) commodity model parameters:
@@ -146,6 +148,27 @@ impl RegressionBasis {
         b1: &mut [f64],
         b2: &mut [f64],
     ) {
+        if let Self::ChebyshevTotalDegree(3) = *self {
+            let z1 = (x1 * (1.0 / 3.0)).clamp(-1.5, 1.5);
+            let z2 = (x2 * (1.0 / 3.0)).clamp(-1.5, 1.5);
+            let z1_2 = 2.0 * z1;
+            let z2_2 = 2.0 * z2;
+            let t1_2 = z1_2 * z1 - 1.0;
+            let t2_2 = z2_2 * z2 - 1.0;
+            let t1_3 = z1_2 * t1_2 - z1;
+            let t2_3 = z2_2 * t2_2 - z2;
+            col_mat[row_i] = 1.0;
+            col_mat[n_rows + row_i] = z1;
+            col_mat[2 * n_rows + row_i] = z2;
+            col_mat[3 * n_rows + row_i] = t1_2;
+            col_mat[4 * n_rows + row_i] = z1 * z2;
+            col_mat[5 * n_rows + row_i] = t2_2;
+            col_mat[6 * n_rows + row_i] = t1_3;
+            col_mat[7 * n_rows + row_i] = t1_2 * z2;
+            col_mat[8 * n_rows + row_i] = z1 * t2_2;
+            col_mat[9 * n_rows + row_i] = t2_3;
+            return;
+        }
         let d = self.degree();
         self.eval_1d(d, x1, b1);
         self.eval_1d(d, x2, b2);
@@ -157,6 +180,36 @@ impl RegressionBasis {
                 col_idx += 1;
             }
         }
+    }
+
+    /// Evaluate the continuation-value basis dot product `phi(x1, x2) · beta` directly
+    /// with a register-only fast path for the default 2D Chebyshev degree-3 basis.
+    #[inline]
+    fn eval_dot(
+        &self,
+        x1: f64,
+        x2: f64,
+        beta: &[f64],
+        row_buf: &mut [f64],
+        b1_buf: &mut [f64],
+        b2_buf: &mut [f64],
+    ) -> f64 {
+        if let Self::ChebyshevTotalDegree(3) = *self {
+            let z1 = (x1 * (1.0 / 3.0)).clamp(-1.5, 1.5);
+            let z2 = (x2 * (1.0 / 3.0)).clamp(-1.5, 1.5);
+            let z1_2 = 2.0 * z1;
+            let z2_2 = 2.0 * z2;
+            let t1_2 = z1_2 * z1 - 1.0;
+            let t2_2 = z2_2 * z2 - 1.0;
+            let t1_3 = z1_2 * t1_2 - z1;
+            let t2_3 = z2_2 * t2_2 - z2;
+            let a = beta[0] + beta[1] * z1 + beta[2] * z2 + beta[3] * t1_2;
+            let b = beta[4] * (z1 * z2) + beta[5] * t2_2 + beta[6] * t1_3;
+            let c = beta[7] * (t1_2 * z2) + beta[8] * (z1 * t2_2) + beta[9] * t2_3;
+            return (a + b) + c;
+        }
+        self.fill_row(x1, x2, row_buf, b1_buf, b2_buf);
+        dot_unrolled4(row_buf, beta)
     }
 }
 
@@ -372,16 +425,26 @@ pub fn schwartz_smith_european_call(
     Ok(df * (forward * norm_cdf(d1)? - strike * norm_cdf(d2)?))
 }
 
+const PROJ_CHEB_NODES: usize = 15; // degree 14 on width <= 1.0 => truncation < 1e-20
+
 /// Precomputed evaluator for immediate exercise payoff $h(\chi, \xi) \ge 0$.
 enum PrecomputedPayoff {
     SpotCall {
         strike: f64,
     },
     Project {
-        /// Precomputed $e^{-\kappa s_q}$ at Gauss-Legendre nodes.
+        /// Precomputed $e^{-\kappa s_q}$ at Gauss-Legendre nodes (exact tail fallback).
         exp_k_nodes: Vec<f64>,
-        /// Precomputed $\frac{L}{2} w_q e^{-r s_q + A(s_q)}$.
+        /// Precomputed $\frac{L}{2} w_q e^{-r s_q + A(s_q)}$ (exact tail fallback).
         weighted_a: Vec<f64>,
+        /// Lower bound of piecewise Chebyshev panel table for $R(\chi)$.
+        chi_lo: f64,
+        /// Upper bound of piecewise Chebyshev panel table for $R(\chi)$.
+        chi_hi: f64,
+        /// Inverse panel width `n_panels / (chi_hi - chi_lo)`.
+        inv_panel_w: f64,
+        /// L1-resident degree-14 Chebyshev coefficients per panel for $R(\chi)$.
+        panels: Vec<[f64; PROJ_CHEB_NODES]>,
         /// Total discounted operating cost + lump-sum investment cost.
         pv_cost_plus_invest: f64,
     },
@@ -409,13 +472,71 @@ impl PrecomputedPayoff {
                 }
                 let pv_op_cost =
                     operating_cost * project_life * one_minus_exp_over_x(params.r * project_life);
+
+                // Build piecewise degree-14 Chebyshev-Lobatto table for the smooth 1D
+                // revenue factor R(chi) = sum_q w_q * exp(e^{-kappa s_q} * chi).
+                // On panels of width <= 1.0, degree 14 achieves < 1e-15 relative accuracy
+                // (1-2 ULPs) while replacing 16 exp() calls per path-step with 14 FMAs.
+                let chi_std = params.sigma_chi / (2.0 * params.kappa).sqrt();
+                let drift_shift = (params.lambda_chi / params.kappa).abs().min(4.0);
+                let half_span = (8.0 * chi_std.max(0.25) + drift_shift).clamp(3.0, 8.0);
+                let n_panels = (2.0 * half_span).ceil().clamp(6.0, 16.0) as usize;
+                let chi_lo = params.chi0 - half_span;
+                let chi_hi = params.chi0 + half_span;
+                let panel_w = (chi_hi - chi_lo) / (n_panels as f64);
+                let inv_panel_w = 1.0 / panel_w;
+                let ref_basis =
+                    ChebyshevBasis::new(-1.0, 1.0, PROJ_CHEB_NODES, ChebyshevNodeKind::Lobatto)?;
+                let mut panels = Vec::with_capacity(n_panels);
+                let mut f_vals = [0.0_f64; PROJ_CHEB_NODES];
+                let mut coeffs = [0.0_f64; PROJ_CHEB_NODES];
+                for p in 0..n_panels {
+                    let a = chi_lo + (p as f64) * panel_w;
+                    let mid = a + 0.5 * panel_w;
+                    let h = 0.5 * panel_w;
+                    for (i, &xi) in ref_basis.xi_nodes.iter().enumerate() {
+                        let chi_i = mid + h * xi;
+                        f_vals[i] = Self::eval_exact_rev_factor(&exp_k_nodes, &weighted_a, chi_i);
+                    }
+                    ref_basis.fit_coefficients_into(&f_vals, &mut coeffs)?;
+                    panels.push(coeffs);
+                }
+
                 Ok(Self::Project {
                     exp_k_nodes,
                     weighted_a,
+                    chi_lo,
+                    chi_hi,
+                    inv_panel_w,
+                    panels,
                     pv_cost_plus_invest: pv_op_cost + investment_cost,
                 })
             }
         }
+    }
+
+    #[inline]
+    fn eval_exact_rev_factor(exp_k_nodes: &[f64], weighted_a: &[f64], chi: f64) -> f64 {
+        let n = exp_k_nodes.len();
+        let mut s0 = 0.0_f64;
+        let mut s1 = 0.0_f64;
+        let mut s2 = 0.0_f64;
+        let mut s3 = 0.0_f64;
+        let mut i = 0usize;
+        let limit = n & !3;
+        while i < limit {
+            s0 += weighted_a[i] * (exp_k_nodes[i] * chi).exp();
+            s1 += weighted_a[i + 1] * (exp_k_nodes[i + 1] * chi).exp();
+            s2 += weighted_a[i + 2] * (exp_k_nodes[i + 2] * chi).exp();
+            s3 += weighted_a[i + 3] * (exp_k_nodes[i + 3] * chi).exp();
+            i += 4;
+        }
+        let mut tail = 0.0_f64;
+        while i < n {
+            tail += weighted_a[i] * (exp_k_nodes[i] * chi).exp();
+            i += 1;
+        }
+        ((s0 + s1) + (s2 + s3)) + tail
     }
 
     #[inline]
@@ -425,28 +546,34 @@ impl PrecomputedPayoff {
             Self::Project {
                 exp_k_nodes,
                 weighted_a,
+                chi_lo,
+                chi_hi,
+                inv_panel_w,
+                panels,
                 pv_cost_plus_invest,
             } => {
-                let n = exp_k_nodes.len();
-                let mut s0 = 0.0_f64;
-                let mut s1 = 0.0_f64;
-                let mut s2 = 0.0_f64;
-                let mut s3 = 0.0_f64;
-                let mut i = 0usize;
-                let limit = n & !3;
-                while i < limit {
-                    s0 += weighted_a[i] * (exp_k_nodes[i] * chi).exp();
-                    s1 += weighted_a[i + 1] * (exp_k_nodes[i + 1] * chi).exp();
-                    s2 += weighted_a[i + 2] * (exp_k_nodes[i + 2] * chi).exp();
-                    s3 += weighted_a[i + 3] * (exp_k_nodes[i + 3] * chi).exp();
-                    i += 4;
-                }
-                let mut tail = 0.0_f64;
-                while i < n {
-                    tail += weighted_a[i] * (exp_k_nodes[i] * chi).exp();
-                    i += 1;
-                }
-                let rev_factor = ((s0 + s1) + (s2 + s3)) + tail;
+                let rev_factor = if chi >= *chi_lo && chi < *chi_hi {
+                    let pos = (chi - *chi_lo) * *inv_panel_w;
+                    let idx = (pos as usize).min(panels.len() - 1);
+                    let u = 2.0 * (pos - (idx as f64)) - 1.0;
+                    let two_u = 2.0 * u;
+                    let c = &panels[idx];
+                    let mut b1 = c[14];
+                    let mut b2 = 0.0_f64;
+                    let mut k = 13usize;
+                    loop {
+                        let b0 = two_u * b1 - b2 + c[k];
+                        b2 = b1;
+                        b1 = b0;
+                        if k == 1 {
+                            break;
+                        }
+                        k -= 1;
+                    }
+                    u * b1 - b2 + c[0]
+                } else {
+                    Self::eval_exact_rev_factor(exp_k_nodes, weighted_a, chi)
+                };
                 let pv_rev = xi.exp() * rev_factor;
                 (pv_rev - pv_cost_plus_invest).max(0.0)
             }
@@ -621,7 +748,72 @@ fn tsqr_compress_shard(
         };
         let beta = 2.0 / v_norm_sq;
 
-        for j in (k + 1)..p {
+        let mut j = k + 1;
+        while j + 1 < p {
+            let (_, rest) = x_col.split_at_mut(j * m);
+            let (col_j_full, col_j1_full) = rest.split_at_mut(m);
+            let col_j = &mut col_j_full[k..m];
+            let col_j1 = &mut col_j1_full[k..m];
+            let mut d0 = 0.0_f64;
+            let mut d1 = 0.0_f64;
+            let mut d2 = 0.0_f64;
+            let mut d3 = 0.0_f64;
+            let mut e0 = 0.0_f64;
+            let mut e1 = 0.0_f64;
+            let mut e2 = 0.0_f64;
+            let mut e3 = 0.0_f64;
+            let mut i = 0usize;
+            let lim = len & !3;
+            while i < lim {
+                let v0 = v[i];
+                let v1 = v[i + 1];
+                let v2 = v[i + 2];
+                let v3 = v[i + 3];
+                d0 += v0 * col_j[i];
+                d1 += v1 * col_j[i + 1];
+                d2 += v2 * col_j[i + 2];
+                d3 += v3 * col_j[i + 3];
+                e0 += v0 * col_j1[i];
+                e1 += v1 * col_j1[i + 1];
+                e2 += v2 * col_j1[i + 2];
+                e3 += v3 * col_j1[i + 3];
+                i += 4;
+            }
+            let mut dot0 = (d0 + d1) + (d2 + d3);
+            let mut dot1 = (e0 + e1) + (e2 + e3);
+            while i < len {
+                let vi = v[i];
+                dot0 += vi * col_j[i];
+                dot1 += vi * col_j1[i];
+                i += 1;
+            }
+            let s0 = -beta * dot0;
+            let s1 = -beta * dot1;
+            i = 0;
+            while i < lim {
+                let v0 = v[i];
+                let v1 = v[i + 1];
+                let v2 = v[i + 2];
+                let v3 = v[i + 3];
+                col_j[i] += s0 * v0;
+                col_j[i + 1] += s0 * v1;
+                col_j[i + 2] += s0 * v2;
+                col_j[i + 3] += s0 * v3;
+                col_j1[i] += s1 * v0;
+                col_j1[i + 1] += s1 * v1;
+                col_j1[i + 2] += s1 * v2;
+                col_j1[i + 3] += s1 * v3;
+                i += 4;
+            }
+            while i < len {
+                let vi = v[i];
+                col_j[i] += s0 * vi;
+                col_j1[i] += s1 * vi;
+                i += 1;
+            }
+            j += 2;
+        }
+        if j < p {
             let col_j = &mut x_col[j * m + k..(j + 1) * m];
             let dot = dot_unrolled4(v, col_j);
             axpy_unrolled4(col_j, -beta * dot, v);
@@ -686,6 +878,10 @@ struct LsmcSharedState {
     shard_stats: Vec<WelfordStats>,
     shard_exercised: Vec<usize>,
     shard_stop_time_sum: Vec<f64>,
+    stack_x_col: Vec<f64>,
+    stack_y: Vec<f64>,
+    qr_ws: QrWorkspace,
+    beta_buf: Vec<f64>,
     error: Option<HotellingError>,
 }
 
@@ -772,14 +968,15 @@ fn evaluate_oos_streaming_parallel(
                                     if ha > 0.0 {
                                         let ca_s = (c_a - reg.mean_chi) * reg.inv_std_chi;
                                         let xa_s = (x_a - reg.mean_xi) * reg.inv_std_xi;
-                                        basis.fill_row(
+                                        let cont_a = basis.eval_dot(
                                             ca_s,
                                             xa_s,
+                                            &reg.beta,
                                             &mut row_buf,
                                             &mut b1_buf,
                                             &mut b2_buf,
                                         );
-                                        if ha >= dot_unrolled4(&row_buf, &reg.beta) {
+                                        if ha >= cont_a {
                                             pv_a = disc_k * ha;
                                             stop_a = true;
                                         }
@@ -790,14 +987,15 @@ fn evaluate_oos_streaming_parallel(
                                     if hb > 0.0 {
                                         let cb_s = (c_b - reg.mean_chi) * reg.inv_std_chi;
                                         let xb_s = (x_b - reg.mean_xi) * reg.inv_std_xi;
-                                        basis.fill_row(
+                                        let cont_b = basis.eval_dot(
                                             cb_s,
                                             xb_s,
+                                            &reg.beta,
                                             &mut row_buf,
                                             &mut b1_buf,
                                             &mut b2_buf,
                                         );
-                                        if hb >= dot_unrolled4(&row_buf, &reg.beta) {
+                                        if hb >= cont_b {
                                             pv_b = disc_k * hb;
                                             stop_b = true;
                                         }
@@ -844,14 +1042,15 @@ fn evaluate_oos_streaming_parallel(
                                 if h > 0.0 {
                                     let c_s = (c - reg.mean_chi) * reg.inv_std_chi;
                                     let x_s = (x - reg.mean_xi) * reg.inv_std_xi;
-                                    basis.fill_row(
+                                    let cont = basis.eval_dot(
                                         c_s,
                                         x_s,
+                                        &reg.beta,
                                         &mut row_buf,
                                         &mut b1_buf,
                                         &mut b2_buf,
                                     );
-                                    if h >= dot_unrolled4(&row_buf, &reg.beta) {
+                                    if h >= cont {
                                         pv = disc_k * h;
                                         stopped = true;
                                         break;
@@ -959,6 +1158,10 @@ pub fn solve_lsmc_schwartz_smith(
         shard_stats: vec![WelfordStats::new(); active_threads],
         shard_exercised: vec![0usize; active_threads],
         shard_stop_time_sum: vec![0.0_f64; active_threads],
+        stack_x_col: Vec::with_capacity(active_threads * n_basis * n_basis),
+        stack_y: Vec::with_capacity(active_threads * n_basis),
+        qr_ws: QrWorkspace::new(),
+        beta_buf: vec![0.0_f64; n_basis],
         error: None,
     });
     let barrier = Barrier::new(active_threads);
@@ -1004,19 +1207,24 @@ pub fn solve_lsmc_schwartz_smith(
                     }
                 }
 
-                // Reusable per-thread workspace (zero allocations across all backward steps)
+                // Reusable per-thread L1/L2-resident workspace (zero allocations across steps)
+                const TILE_ROWS: usize = 1024;
                 let mut itm_idx = Vec::with_capacity(local_paths);
                 let mut itm_pay = Vec::with_capacity(local_paths);
-                let mut x_col_buf = Vec::with_capacity(local_paths.min(4096) * n_basis);
-                let mut x_saved_buf = Vec::with_capacity(local_paths.min(4096) * n_basis);
+                let mut x_col_buf = Vec::with_capacity(local_paths.min(TILE_ROWS * 2) * n_basis);
                 let mut beta_local_buf = vec![0.0_f64; n_basis];
-                let mut y_buf = Vec::with_capacity(local_paths.min(4096));
-                let mut cont_buf = Vec::with_capacity(local_paths.min(4096));
-                let mut v_buf = Vec::with_capacity(local_paths.min(4096));
+                let mut y_buf = Vec::with_capacity(local_paths.min(TILE_ROWS * 2));
+                let mut row_buf = vec![0.0_f64; n_basis];
+                let mut v_buf = Vec::with_capacity(local_paths.min(TILE_ROWS * 2));
                 let mut b1_buf = vec![0.0_f64; deg + 1];
                 let mut b2_buf = vec![0.0_f64; deg + 1];
                 let mut r_local = vec![0.0_f64; n_basis * n_basis];
                 let mut z_local = vec![0.0_f64; n_basis];
+                let mut local_stack_x =
+                    Vec::with_capacity(local_paths.div_ceil(TILE_ROWS).max(1) * n_basis * n_basis);
+                let mut local_stack_y =
+                    Vec::with_capacity(local_paths.div_ceil(TILE_ROWS).max(1) * n_basis);
+                let mut local_qr_ws = QrWorkspace::new();
 
                 // 2. Parallel backward induction k = n_steps - 1 ..= 1
                 for k in (1..n_steps).rev() {
@@ -1139,35 +1347,116 @@ pub fn solve_lsmc_schwartz_smith(
                         continue;
                     }
 
-                    // Build local column-major design matrix (reusing flat buffers)
+                    // Cache-tiled local TSQR compression: builds L2-resident tiles of up to
+                    // TILE_ROWS rows (avoiding giant strided columns and eliminating x_saved_buf).
                     let n_itm_local = itm_idx.len();
-                    x_col_buf.resize(n_itm_local * n_basis, 0.0);
-                    y_buf.resize(n_itm_local, 0.0);
-                    for (row_i, &m) in itm_idx.iter().enumerate() {
-                        let c_std = (chi_row[m] - mean_chi) * inv_std_chi;
-                        let x_std = (xi_row[m] - mean_xi) * inv_std_xi;
-                        basis.fill_col_major_row(
-                            c_std,
-                            x_std,
+                    let compress_local_tiled =
+                        |x_buf: &mut Vec<f64>,
+                         y_local: &mut Vec<f64>,
+                         v_scratch: &mut Vec<f64>,
+                         b1: &mut [f64],
+                         b2: &mut [f64],
+                         st_x: &mut Vec<f64>,
+                         st_y: &mut Vec<f64>,
+                         r_out: &mut [f64],
+                         z_out: &mut [f64]| {
+                            let max_single = TILE_ROWS + n_basis;
+                            if n_itm_local <= max_single {
+                                x_buf.resize(n_itm_local * n_basis, 0.0);
+                                y_local.resize(n_itm_local, 0.0);
+                                for (row_i, &m) in itm_idx.iter().enumerate() {
+                                    let c_std = (chi_row[m] - mean_chi) * inv_std_chi;
+                                    let x_std = (xi_row[m] - mean_xi) * inv_std_xi;
+                                    basis.fill_col_major_row(
+                                        c_std,
+                                        x_std,
+                                        x_buf,
+                                        n_itm_local,
+                                        row_i,
+                                        b1,
+                                        b2,
+                                    );
+                                    y_local[row_i] = cashflow[m];
+                                }
+                                tsqr_compress_shard(
+                                    x_buf,
+                                    y_local,
+                                    n_itm_local,
+                                    n_basis,
+                                    v_scratch,
+                                    r_out,
+                                    z_out,
+                                );
+                                return;
+                            }
+
+                            // Compute exact tile count absorbing any tail < n_basis into last tile
+                            let mut n_tiles = 0usize;
+                            let mut probe = 0usize;
+                            while probe < n_itm_local {
+                                n_tiles += 1;
+                                if n_itm_local - probe <= max_single {
+                                    break;
+                                }
+                                probe += TILE_ROWS;
+                            }
+                            let stack_rows = n_tiles * n_basis;
+                            st_x.resize(stack_rows * n_basis, 0.0);
+                            st_y.resize(stack_rows, 0.0);
+
+                            let mut off = 0usize;
+                            for t_idx in 0..n_tiles {
+                                let rem = n_itm_local - off;
+                                let count = if rem <= max_single { rem } else { TILE_ROWS };
+                                x_buf.resize(count * n_basis, 0.0);
+                                y_local.resize(count, 0.0);
+                                for (row_i, &m) in itm_idx[off..off + count].iter().enumerate() {
+                                    let c_std = (chi_row[m] - mean_chi) * inv_std_chi;
+                                    let x_std = (xi_row[m] - mean_xi) * inv_std_xi;
+                                    basis.fill_col_major_row(
+                                        c_std, x_std, x_buf, count, row_i, b1, b2,
+                                    );
+                                    y_local[row_i] = cashflow[m];
+                                }
+                                tsqr_compress_shard(
+                                    x_buf, y_local, count, n_basis, v_scratch, r_out, z_out,
+                                );
+                                let row_off = t_idx * n_basis;
+                                for j in 0..n_basis {
+                                    let src = &r_out[j * n_basis..(j + 1) * n_basis];
+                                    let dst = &mut st_x[j * stack_rows + row_off
+                                        ..j * stack_rows + row_off + n_basis];
+                                    dst.copy_from_slice(src);
+                                }
+                                st_y[row_off..row_off + n_basis].copy_from_slice(z_out);
+                                off += count;
+                            }
+
+                            tsqr_compress_shard(
+                                st_x, st_y, stack_rows, n_basis, v_scratch, r_out, z_out,
+                            );
+                        };
+
+                    // Fast-path single-thread: tiled TSQR keeps every buffer L2-resident
+                    if active_threads == 1 {
+                        compress_local_tiled(
                             &mut x_col_buf,
-                            n_itm_local,
-                            row_i,
+                            &mut y_buf,
+                            &mut v_buf,
                             &mut b1_buf,
                             &mut b2_buf,
+                            &mut local_stack_x,
+                            &mut local_stack_y,
+                            &mut r_local,
+                            &mut z_local,
                         );
-                        y_buf[row_i] = cashflow[m];
-                    }
-
-                    // Fast-path single-thread solves directly on full column-major matrix
-                    if active_threads == 1 {
-                        let mut qr_ws = QrWorkspace::new();
                         if let Err(err) = solve_qr_ols_col_major_into(
-                            &x_col_buf,
-                            n_itm_local,
+                            &r_local,
                             n_basis,
-                            &y_buf,
+                            n_basis,
+                            &z_local,
                             ridge_lambda,
-                            &mut qr_ws,
+                            &mut local_qr_ws,
                             &mut beta_local_buf,
                         ) {
                             if let Ok(mut guard) = shared_ref.lock() {
@@ -1175,17 +1464,18 @@ pub fn solve_lsmc_schwartz_smith(
                             }
                             return;
                         }
-                        cont_buf.resize(n_itm_local, 0.0);
-                        cont_buf.fill(0.0);
-                        for (j, &bj) in beta_local_buf.iter().enumerate() {
-                            axpy_unrolled4(
-                                &mut cont_buf,
-                                bj,
-                                &x_col_buf[j * n_itm_local..(j + 1) * n_itm_local],
+                        for (&m, &h) in itm_idx.iter().zip(itm_pay.iter()) {
+                            let c_std = (chi_row[m] - mean_chi) * inv_std_chi;
+                            let x_std = (xi_row[m] - mean_xi) * inv_std_xi;
+                            let cont = basis.eval_dot(
+                                c_std,
+                                x_std,
+                                &beta_local_buf,
+                                &mut row_buf,
+                                &mut b1_buf,
+                                &mut b2_buf,
                             );
-                        }
-                        for (row_i, (&m, &h)) in itm_idx.iter().zip(itm_pay.iter()).enumerate() {
-                            if h >= cont_buf[row_i] {
+                            if h >= cont {
                                 cashflow[m] = h;
                                 stop_step[m] = k;
                             }
@@ -1204,14 +1494,14 @@ pub fn solve_lsmc_schwartz_smith(
 
                     // Multi-thread TSQR reduction: compress local shard before copying to leader
                     if n_itm_local >= n_basis {
-                        x_saved_buf.resize(n_itm_local * n_basis, 0.0);
-                        x_saved_buf.copy_from_slice(&x_col_buf);
-                        tsqr_compress_shard(
+                        compress_local_tiled(
                             &mut x_col_buf,
                             &mut y_buf,
-                            n_itm_local,
-                            n_basis,
                             &mut v_buf,
+                            &mut b1_buf,
+                            &mut b2_buf,
+                            &mut local_stack_x,
+                            &mut local_stack_y,
                             &mut r_local,
                             &mut z_local,
                         );
@@ -1224,8 +1514,22 @@ pub fn solve_lsmc_schwartz_smith(
                             slot.z_local.copy_from_slice(&z_local);
                         }
                     } else if n_itm_local > 0 {
-                        x_saved_buf.resize(n_itm_local * n_basis, 0.0);
-                        x_saved_buf.copy_from_slice(&x_col_buf);
+                        x_col_buf.resize(n_itm_local * n_basis, 0.0);
+                        y_buf.resize(n_itm_local, 0.0);
+                        for (row_i, &m) in itm_idx.iter().enumerate() {
+                            let c_std = (chi_row[m] - mean_chi) * inv_std_chi;
+                            let x_std = (xi_row[m] - mean_xi) * inv_std_xi;
+                            basis.fill_col_major_row(
+                                c_std,
+                                x_std,
+                                &mut x_col_buf,
+                                n_itm_local,
+                                row_i,
+                                &mut b1_buf,
+                                &mut b2_buf,
+                            );
+                            y_buf[row_i] = cashflow[m];
+                        }
                         if let Ok(mut guard) = shared_ref.lock() {
                             let slot = &mut guard.summaries[tid];
                             slot.compressed = false;
@@ -1237,68 +1541,68 @@ pub fn solve_lsmc_schwartz_smith(
                     }
                     barrier_ref.wait();
 
-                    // Thread 0 stacks small R_t (at most 16*10 = 160 rows!) and solves exact QR
+                    // Thread 0 stacks small R_t (at most threads*10 rows) using reusable buffers
                     if tid == 0 {
                         if let Ok(mut guard) = shared_ref.lock() {
+                            let g = &mut *guard;
                             let mut total_stack_rows = 0usize;
-                            for s in &guard.summaries {
+                            for s in &g.summaries {
                                 if s.compressed {
                                     total_stack_rows += n_basis;
                                 } else {
                                     total_stack_rows += s.n_itm;
                                 }
                             }
-                            let mut stack_x_col = vec![0.0_f64; total_stack_rows * n_basis];
-                            let mut stack_y = vec![0.0_f64; total_stack_rows];
+                            g.stack_x_col.resize(total_stack_rows * n_basis, 0.0);
+                            g.stack_y.resize(total_stack_rows, 0.0);
                             let mut row_off = 0usize;
-                            for s in &guard.summaries {
+                            for s in &g.summaries {
                                 if s.compressed {
                                     for j in 0..n_basis {
                                         let src = &s.r_local[j * n_basis..(j + 1) * n_basis];
-                                        let dst = &mut stack_x_col[j * total_stack_rows + row_off
+                                        let dst = &mut g.stack_x_col[j * total_stack_rows + row_off
                                             ..j * total_stack_rows + row_off + n_basis];
                                         dst.copy_from_slice(src);
                                     }
-                                    stack_y[row_off..row_off + n_basis].copy_from_slice(&s.z_local);
+                                    g.stack_y[row_off..row_off + n_basis]
+                                        .copy_from_slice(&s.z_local);
                                     row_off += n_basis;
                                 } else if s.n_itm > 0 {
                                     let r_cnt = s.n_itm;
                                     for j in 0..n_basis {
                                         let src = &s.raw_x_col[j * r_cnt..(j + 1) * r_cnt];
-                                        let dst = &mut stack_x_col[j * total_stack_rows + row_off
+                                        let dst = &mut g.stack_x_col[j * total_stack_rows + row_off
                                             ..j * total_stack_rows + row_off + r_cnt];
                                         dst.copy_from_slice(src);
                                     }
-                                    stack_y[row_off..row_off + r_cnt].copy_from_slice(&s.raw_y);
+                                    g.stack_y[row_off..row_off + r_cnt].copy_from_slice(&s.raw_y);
                                     row_off += r_cnt;
                                 }
                             }
 
-                            let mut qr_ws = QrWorkspace::new();
-                            let mut beta = vec![0.0_f64; n_basis];
                             match solve_qr_ols_col_major_into(
-                                &stack_x_col,
+                                &g.stack_x_col,
                                 total_stack_rows,
                                 n_basis,
-                                &stack_y,
+                                &g.stack_y,
                                 ridge_lambda,
-                                &mut qr_ws,
-                                &mut beta,
+                                &mut g.qr_ws,
+                                &mut g.beta_buf,
                             ) {
                                 Ok(()) => {
-                                    guard.broadcast.beta.copy_from_slice(&beta);
-                                    guard.broadcast.qr_ok = true;
-                                    guard.step_models[step_idx] = Some(StepRegression {
+                                    g.broadcast.beta.copy_from_slice(&g.beta_buf);
+                                    g.broadcast.qr_ok = true;
+                                    g.step_models[step_idx] = Some(StepRegression {
                                         mean_chi,
                                         inv_std_chi,
                                         mean_xi,
                                         inv_std_xi,
-                                        beta,
+                                        beta: g.beta_buf.clone(),
                                     });
                                 }
                                 Err(err) => {
-                                    guard.broadcast.qr_ok = false;
-                                    guard.error = Some(err);
+                                    g.broadcast.qr_ok = false;
+                                    g.error = Some(err);
                                 }
                             }
                         }
@@ -1321,17 +1625,18 @@ pub fn solve_lsmc_schwartz_smith(
                     }
 
                     if n_itm_local > 0 {
-                        cont_buf.resize(n_itm_local, 0.0);
-                        cont_buf.fill(0.0);
-                        for (j, &bj) in beta_local_buf.iter().enumerate() {
-                            axpy_unrolled4(
-                                &mut cont_buf,
-                                bj,
-                                &x_saved_buf[j * n_itm_local..(j + 1) * n_itm_local],
+                        for (&m, &h) in itm_idx.iter().zip(itm_pay.iter()) {
+                            let c_std = (chi_row[m] - mean_chi) * inv_std_chi;
+                            let x_std = (xi_row[m] - mean_xi) * inv_std_xi;
+                            let cont = basis.eval_dot(
+                                c_std,
+                                x_std,
+                                &beta_local_buf,
+                                &mut row_buf,
+                                &mut b1_buf,
+                                &mut b2_buf,
                             );
-                        }
-                        for (row_i, (&m, &h)) in itm_idx.iter().zip(itm_pay.iter()).enumerate() {
-                            if h >= cont_buf[row_i] {
+                            if h >= cont {
                                 cashflow[m] = h;
                                 stop_step[m] = k;
                             }

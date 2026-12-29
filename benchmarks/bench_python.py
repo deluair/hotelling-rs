@@ -2092,6 +2092,7 @@ def main() -> None:
         "scipy_version": __import__("scipy").__version__,
         "peak_rss_mb": peak_rss_mb(),
         "total_wall_ms": total_wall_ms,
+        "scale_ms_median": float(scale_bench["median_warm_ms"]),
         "parity": parity_res,
         "parity_bench": parity_bench,
         "scale_parity": scale_parity,

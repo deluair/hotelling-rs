@@ -362,6 +362,8 @@ pub fn load_pinksheet_csv(path: &Path) -> Result<Vec<PinkSheetRow>> {
 ///
 /// Filters rows matching `commodity` (exact match, trimmed), validates positive
 /// finite prices, and sorts chronologically by ISO-8601 `date`.
+/// Reuses a single line buffer and borrows unquoted fields directly to avoid
+/// per-row heap allocations.
 pub fn load_pinksheet_series(path: &Path, commodity: &str) -> Result<CommoditySeries> {
     let target = commodity.trim();
     if target.is_empty() {
@@ -370,63 +372,185 @@ pub fn load_pinksheet_series(path: &Path, commodity: &str) -> Result<CommoditySe
             "commodity name must be non-empty",
         ));
     }
+    load_pinksheet_series_inner(path, Some(target))
+}
+
+/// Load a commodity series from a World Bank Pink Sheet CSV in a single pass.
+/// When `commodity` is `None`, selects `"Tin"` if present, otherwise the
+/// alphabetically first commodity (matching `list_pinksheet_commodities` +
+/// `load_pinksheet_series` without reading the file twice).
+pub fn load_pinksheet_series_auto(path: &Path, commodity: Option<&str>) -> Result<CommoditySeries> {
+    let target = match commodity {
+        Some(c) => {
+            let trimmed = c.trim();
+            if trimmed.is_empty() {
+                return Err(HotellingError::invalid_param(
+                    "commodity",
+                    "commodity name must be non-empty",
+                ));
+            }
+            Some(trimmed)
+        }
+        None => None,
+    };
+    load_pinksheet_series_inner(path, target)
+}
+
+fn load_pinksheet_series_inner(path: &Path, target: Option<&str>) -> Result<CommoditySeries> {
     let file = File::open(path).map_err(|e| HotellingError::IoError {
         context: path.display().to_string(),
         message: e.to_string(),
     })?;
-    let reader = BufReader::new(file);
-    let mut lines = reader.lines();
+    let mut reader = BufReader::with_capacity(64 * 1024, file);
+    let mut line_buf = String::with_capacity(256);
 
-    let header_line = match lines.next() {
-        Some(Ok(l)) => l,
-        Some(Err(e)) => {
-            return Err(HotellingError::IoError {
-                context: path.display().to_string(),
-                message: e.to_string(),
-            });
-        }
-        None => {
-            return Err(HotellingError::EmptySeries {
-                name: path.display().to_string(),
-            });
-        }
-    };
-    let hidx = parse_pinksheet_header(&header_line)?;
-
-    let mut pairs: Vec<(String, f64)> = Vec::new();
-    let mut unit = String::new();
-    let mut freq = String::new();
-    let mut variant = String::new();
-
-    for (idx, line_res) in lines.enumerate() {
-        let line_no = idx + 2;
-        let line = line_res.map_err(|e| HotellingError::IoError {
+    let first_bytes = reader
+        .read_line(&mut line_buf)
+        .map_err(|e| HotellingError::IoError {
             context: path.display().to_string(),
             message: e.to_string(),
         })?;
+    if first_bytes == 0 {
+        return Err(HotellingError::EmptySeries {
+            name: path.display().to_string(),
+        });
+    }
+    let header_line = line_buf.trim_end_matches(['\r', '\n']);
+    let hidx = parse_pinksheet_header(header_line)?;
+
+    let mut pairs: Vec<(String, f64)> = Vec::new();
+    let mut chosen = String::new();
+    let mut locked_tin = false;
+    let mut unit = String::new();
+    let mut freq = String::new();
+    let mut variant = String::new();
+    let mut is_sorted = true;
+    let mut raw_spans: Vec<(usize, usize)> = Vec::with_capacity(hidx.total_cols);
+    let mut quoted_fields: Vec<String>;
+    let mut line_no = 1usize;
+
+    loop {
+        line_buf.clear();
+        let n_bytes = reader
+            .read_line(&mut line_buf)
+            .map_err(|e| HotellingError::IoError {
+                context: path.display().to_string(),
+                message: e.to_string(),
+            })?;
+        if n_bytes == 0 {
+            break;
+        }
+        line_no += 1;
+        let line = line_buf.trim_end_matches(['\r', '\n']);
         if line.trim().is_empty() {
             continue;
         }
-        let fields = parse_csv_line(&line).map_err(|e| match e {
-            HotellingError::ParseError { message, .. } => HotellingError::ParseError {
-                line: line_no,
-                message,
-            },
-            other => other,
-        })?;
-        if fields.len() != hidx.total_cols {
-            return Err(HotellingError::ParseError {
-                line: line_no,
-                message: format!("expected {} columns, got {}", hidx.total_cols, fields.len()),
-            });
+
+        let (f_comm, f_date, f_val, f_unit, f_freq, f_var): (&str, &str, &str, &str, &str, &str) =
+            if !line.as_bytes().contains(&b'"') {
+                raw_spans.clear();
+                let bytes = line.as_bytes();
+                let mut start = 0usize;
+                for (pos, &b) in bytes.iter().enumerate() {
+                    if b == b',' {
+                        raw_spans.push((start, pos));
+                        start = pos + 1;
+                    }
+                }
+                raw_spans.push((start, bytes.len()));
+                if raw_spans.len() != hidx.total_cols {
+                    return Err(HotellingError::ParseError {
+                        line: line_no,
+                        message: format!(
+                            "expected {} columns, got {}",
+                            hidx.total_cols,
+                            raw_spans.len()
+                        ),
+                    });
+                }
+                let cell = |col: usize| -> &str {
+                    let (s, e) = raw_spans[col];
+                    line[s..e].trim()
+                };
+                (
+                    cell(hidx.commodity),
+                    cell(hidx.date),
+                    cell(hidx.value),
+                    cell(hidx.unit),
+                    cell(hidx.freq),
+                    cell(hidx.variant),
+                )
+            } else {
+                quoted_fields = parse_csv_line(line).map_err(|e| match e {
+                    HotellingError::ParseError { message, .. } => HotellingError::ParseError {
+                        line: line_no,
+                        message,
+                    },
+                    other => other,
+                })?;
+                if quoted_fields.len() != hidx.total_cols {
+                    return Err(HotellingError::ParseError {
+                        line: line_no,
+                        message: format!(
+                            "expected {} columns, got {}",
+                            hidx.total_cols,
+                            quoted_fields.len()
+                        ),
+                    });
+                }
+                (
+                    quoted_fields[hidx.commodity].trim(),
+                    quoted_fields[hidx.date].trim(),
+                    quoted_fields[hidx.value].trim(),
+                    quoted_fields[hidx.unit].trim(),
+                    quoted_fields[hidx.freq].trim(),
+                    quoted_fields[hidx.variant].trim(),
+                )
+            };
+
+        match target {
+            Some(req) => {
+                if f_comm != req {
+                    continue;
+                }
+                if chosen.is_empty() {
+                    chosen.push_str(req);
+                }
+            }
+            None => {
+                if f_comm.is_empty() {
+                    continue;
+                }
+                if locked_tin {
+                    if f_comm != "Tin" {
+                        continue;
+                    }
+                } else if f_comm == "Tin" {
+                    pairs.clear();
+                    chosen.clear();
+                    chosen.push_str("Tin");
+                    unit.clear();
+                    freq.clear();
+                    variant.clear();
+                    is_sorted = true;
+                    locked_tin = true;
+                } else if chosen.is_empty() || f_comm < chosen.as_str() {
+                    pairs.clear();
+                    chosen.clear();
+                    chosen.push_str(f_comm);
+                    unit.clear();
+                    freq.clear();
+                    variant.clear();
+                    is_sorted = true;
+                } else if f_comm != chosen.as_str() {
+                    continue;
+                }
+            }
         }
-        if fields[hidx.commodity].trim() != target {
-            continue;
-        }
-        let val_str = fields[hidx.value].trim();
-        let val: f64 = val_str.parse().map_err(|_| HotellingError::ParseError {
+
+        let val: f64 = f_val.parse().map_err(|_| HotellingError::ParseError {
             line: line_no,
-            message: format!("invalid numeric value `{val_str}`"),
+            message: format!("invalid numeric value `{f_val}`"),
         })?;
         if !val.is_finite() || val <= 0.0 {
             return Err(HotellingError::ParseError {
@@ -435,20 +559,29 @@ pub fn load_pinksheet_series(path: &Path, commodity: &str) -> Result<CommoditySe
             });
         }
         if unit.is_empty() {
-            unit = fields[hidx.unit].trim().to_string();
-            freq = fields[hidx.freq].trim().to_string();
-            variant = fields[hidx.variant].trim().to_string();
+            unit.push_str(f_unit);
+            freq.push_str(f_freq);
+            variant.push_str(f_var);
         }
-        pairs.push((fields[hidx.date].trim().to_string(), val));
+        if is_sorted {
+            if let Some((prev_d, _)) = pairs.last() {
+                if f_date < prev_d.as_str() {
+                    is_sorted = false;
+                }
+            }
+        }
+        pairs.push((f_date.to_string(), val));
     }
 
     if pairs.is_empty() {
         return Err(HotellingError::EmptySeries {
-            name: target.to_string(),
+            name: target.unwrap_or(&chosen).to_string(),
         });
     }
 
-    pairs.sort_by(|a, b| a.0.cmp(&b.0));
+    if !is_sorted {
+        pairs.sort_by(|a, b| a.0.cmp(&b.0));
+    }
     let mut dates = Vec::with_capacity(pairs.len());
     let mut prices = Vec::with_capacity(pairs.len());
     for (d, p) in pairs {
@@ -458,7 +591,7 @@ pub fn load_pinksheet_series(path: &Path, commodity: &str) -> Result<CommoditySe
 
     let dt_years = infer_dt_years(&freq);
     Ok(CommoditySeries {
-        commodity: target.to_string(),
+        commodity: chosen,
         unit,
         freq,
         variant,

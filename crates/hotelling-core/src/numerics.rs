@@ -1497,6 +1497,8 @@ pub struct PchipSpline {
     y: Vec<f64>,
     /// Shape-preserving nodal derivatives $d_i$.
     d: Vec<f64>,
+    /// Optional `(x0, h, inv_h)` metadata enabling $O(1)$ lookup on uniform grids.
+    uniform_grid: Option<(f64, f64, f64)>,
 }
 
 impl PchipSpline {
@@ -1521,8 +1523,23 @@ impl PchipSpline {
                 ));
             }
         }
+        let span = x[n - 1] - x[0];
+        let h_uni = span / ((n - 1) as f64);
+        let tol_uni = 1e-12 * (1.0 + span);
+        let is_uniform = h_uni > 0.0
+            && (1..(n - 1)).all(|i| ((x[i] - x[0]) - (i as f64) * h_uni).abs() <= tol_uni);
+        let uniform_grid = if is_uniform {
+            Some((x[0], h_uni, 1.0 / h_uni))
+        } else {
+            None
+        };
         let d = vec![0.0; n];
-        let mut spline = Self { x, y, d };
+        let mut spline = Self {
+            x,
+            y,
+            d,
+            uniform_grid,
+        };
         spline.recompute_derivatives();
         Ok(spline)
     }
@@ -1601,7 +1618,9 @@ impl PchipSpline {
         }
     }
 
-    /// Evaluate the PCHIP interpolant at `xq` (clamping smoothly to endpoints).
+    /// Evaluate the PCHIP interpolant at `xq` (clamping smoothly to endpoints),
+    /// using an $O(1)$ direct index path on uniform grids.
+    #[inline]
     pub fn eval(&self, xq: f64) -> f64 {
         let n = self.x.len();
         if xq <= self.x[0] {
@@ -1610,22 +1629,36 @@ impl PchipSpline {
         if xq >= self.x[n - 1] {
             return self.y[n - 1];
         }
-        let idx = match self.x.binary_search_by(|v| v.total_cmp(&xq)) {
-            Ok(i) => return self.y[i],
-            Err(i) => i.saturating_sub(1).min(n - 2),
+        let (idx, h, t) = if let Some((x0, h_uni, inv_h)) = self.uniform_grid {
+            let mut i = ((xq - x0) * inv_h) as usize;
+            if i >= n - 1 {
+                i = n - 2;
+            }
+            if xq < self.x[i] {
+                i = i.saturating_sub(1);
+            } else if i + 1 < n - 1 && xq >= self.x[i + 1] {
+                i += 1;
+            }
+            let h_loc = self.x[i + 1] - self.x[i];
+            let t_loc = if h_loc == h_uni {
+                (xq - self.x[i]) * inv_h
+            } else {
+                (xq - self.x[i]) / h_loc
+            };
+            (i, h_loc, t_loc)
+        } else {
+            let i = match self.x.binary_search_by(|v| v.total_cmp(&xq)) {
+                Ok(hit) => return self.y[hit],
+                Err(ins) => ins.saturating_sub(1).min(n - 2),
+            };
+            let h_loc = self.x[i + 1] - self.x[i];
+            (i, h_loc, (xq - self.x[i]) / h_loc)
         };
-        let h = self.x[idx + 1] - self.x[idx];
-        let t = (xq - self.x[idx]) / h;
+        let om = 1.0 - t;
         let t2 = t * t;
-        let t3 = t2 * t;
-        let h00 = 2.0 * t3 - 3.0 * t2 + 1.0;
-        let h10 = t3 - 2.0 * t2 + t;
-        let h01 = -2.0 * t3 + 3.0 * t2;
-        let h11 = t3 - t2;
-        h00 * self.y[idx]
-            + h10 * h * self.d[idx]
-            + h01 * self.y[idx + 1]
-            + h11 * h * self.d[idx + 1]
+        let om2 = om * om;
+        ((1.0 + 2.0 * t) * self.y[idx] + t * h * self.d[idx]) * om2
+            + ((3.0 - 2.0 * t) * self.y[idx + 1] + (t - 1.0) * h * self.d[idx + 1]) * t2
     }
 
     /// Return the nodal derivatives $d_i$.
