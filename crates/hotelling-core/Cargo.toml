@@ -9,4 +9,8 @@ keywords.workspace = true
 categories.workspace = true
 description = "Pure base Rust core library for Hotelling/Pindyck exhaustible resource dynamics, Dixit-Pindyck real options, and Salant OPEC dominant-firm fringe equilibrium"
 
+[[example]]
+name = "phd_replication"
+path = "../../examples/phd_replication.rs"
+
 [dependencies]
