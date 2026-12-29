@@ -1,0 +1,12 @@
+[package]
+name = "hotelling-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+description = "Pure base Rust core library for Hotelling/Pindyck exhaustible resource dynamics, Dixit-Pindyck real options, and Salant OPEC dominant-firm fringe equilibrium"
+
+[dependencies]

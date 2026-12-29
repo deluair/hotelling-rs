@@ -1,0 +1,17 @@
+[package]
+name = "hotelling-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+description = "Zero-dependency command-line interface for hotelling-core energy and resource economics solvers"
+
+[[bin]]
+name = "hotelling"
+path = "src/main.rs"
+
+[dependencies]
+hotelling-core = { path = "../hotelling-core" }

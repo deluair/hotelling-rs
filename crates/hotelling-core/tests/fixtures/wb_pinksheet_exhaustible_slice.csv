@@ -1,0 +1,3756 @@
+freq,variant,date,commodity,unit,value
+monthly,price_nominal,1980-01-01,Silver,$/troy oz,38.9
+monthly,price_nominal,1980-02-01,Silver,$/troy oz,35.2
+monthly,price_nominal,1980-03-01,Silver,$/troy oz,24.7
+monthly,price_nominal,1980-04-01,Silver,$/troy oz,14.9
+monthly,price_nominal,1980-05-01,Silver,$/troy oz,12.7
+monthly,price_nominal,1980-06-01,Silver,$/troy oz,15.8
+monthly,price_nominal,1980-07-01,Silver,$/troy oz,16.3
+monthly,price_nominal,1980-08-01,Silver,$/troy oz,15.9
+monthly,price_nominal,1980-09-01,Silver,$/troy oz,19.9
+monthly,price_nominal,1980-10-01,Silver,$/troy oz,20.2
+monthly,price_nominal,1980-11-01,Silver,$/troy oz,18.6
+monthly,price_nominal,1980-12-01,Silver,$/troy oz,16.5
+monthly,price_nominal,1981-01-01,Silver,$/troy oz,14.8
+monthly,price_nominal,1981-02-01,Silver,$/troy oz,13.1
+monthly,price_nominal,1981-03-01,Silver,$/troy oz,12.3
+monthly,price_nominal,1981-04-01,Silver,$/troy oz,11.5
+monthly,price_nominal,1981-05-01,Silver,$/troy oz,10.9
+monthly,price_nominal,1981-06-01,Silver,$/troy oz,10.0
+monthly,price_nominal,1981-07-01,Silver,$/troy oz,8.6
+monthly,price_nominal,1981-08-01,Silver,$/troy oz,8.9
+monthly,price_nominal,1981-09-01,Silver,$/troy oz,10.1
+monthly,price_nominal,1981-10-01,Silver,$/troy oz,9.2
+monthly,price_nominal,1981-11-01,Silver,$/troy oz,8.5
+monthly,price_nominal,1981-12-01,Silver,$/troy oz,8.4
+monthly,price_nominal,1982-01-01,Silver,$/troy oz,8.0
+monthly,price_nominal,1982-02-01,Silver,$/troy oz,8.3
+monthly,price_nominal,1982-03-01,Silver,$/troy oz,7.2
+monthly,price_nominal,1982-04-01,Silver,$/troy oz,7.3
+monthly,price_nominal,1982-05-01,Silver,$/troy oz,6.7
+monthly,price_nominal,1982-06-01,Silver,$/troy oz,5.6
+monthly,price_nominal,1982-07-01,Silver,$/troy oz,6.5
+monthly,price_nominal,1982-08-01,Silver,$/troy oz,7.1
+monthly,price_nominal,1982-09-01,Silver,$/troy oz,8.8
+monthly,price_nominal,1982-10-01,Silver,$/troy oz,9.4
+monthly,price_nominal,1982-11-01,Silver,$/troy oz,9.8
+monthly,price_nominal,1982-12-01,Silver,$/troy oz,10.6
+monthly,price_nominal,1983-01-01,Silver,$/troy oz,12.3
+monthly,price_nominal,1983-02-01,Silver,$/troy oz,14.0
+monthly,price_nominal,1983-03-01,Silver,$/troy oz,10.6
+monthly,price_nominal,1983-04-01,Silver,$/troy oz,11.6
+monthly,price_nominal,1983-05-01,Silver,$/troy oz,12.9
+monthly,price_nominal,1983-06-01,Silver,$/troy oz,11.7
+monthly,price_nominal,1983-07-01,Silver,$/troy oz,12.0
+monthly,price_nominal,1983-08-01,Silver,$/troy oz,12.1
+monthly,price_nominal,1983-09-01,Silver,$/troy oz,12.0
+monthly,price_nominal,1983-10-01,Silver,$/troy oz,9.9
+monthly,price_nominal,1983-11-01,Silver,$/troy oz,8.8
+monthly,price_nominal,1983-12-01,Silver,$/troy oz,9.1
+monthly,price_nominal,1984-01-01,Silver,$/troy oz,8.3
+monthly,price_nominal,1984-02-01,Silver,$/troy oz,9.1
+monthly,price_nominal,1984-03-01,Silver,$/troy oz,9.6
+monthly,price_nominal,1984-04-01,Silver,$/troy oz,9.2
+monthly,price_nominal,1984-05-01,Silver,$/troy oz,9.0
+monthly,price_nominal,1984-06-01,Silver,$/troy oz,8.8
+monthly,price_nominal,1984-07-01,Silver,$/troy oz,7.5
+monthly,price_nominal,1984-08-01,Silver,$/troy oz,7.6
+monthly,price_nominal,1984-09-01,Silver,$/troy oz,7.3
+monthly,price_nominal,1984-10-01,Silver,$/troy oz,7.3
+monthly,price_nominal,1984-11-01,Silver,$/troy oz,7.5
+monthly,price_nominal,1984-12-01,Silver,$/troy oz,6.6
+monthly,price_nominal,1985-01-01,Silver,$/troy oz,6.1
+monthly,price_nominal,1985-02-01,Silver,$/troy oz,6.1
+monthly,price_nominal,1985-03-01,Silver,$/troy oz,6.0
+monthly,price_nominal,1985-04-01,Silver,$/troy oz,6.4
+monthly,price_nominal,1985-05-01,Silver,$/troy oz,6.3
+monthly,price_nominal,1985-06-01,Silver,$/troy oz,6.2
+monthly,price_nominal,1985-07-01,Silver,$/troy oz,6.0
+monthly,price_nominal,1985-08-01,Silver,$/troy oz,6.2
+monthly,price_nominal,1985-09-01,Silver,$/troy oz,6.1
+monthly,price_nominal,1985-10-01,Silver,$/troy oz,6.2
+monthly,price_nominal,1985-11-01,Silver,$/troy oz,6.1
+monthly,price_nominal,1985-12-01,Silver,$/troy oz,5.9
+monthly,price_nominal,1986-01-01,Silver,$/troy oz,6.0
+monthly,price_nominal,1986-02-01,Silver,$/troy oz,5.9
+monthly,price_nominal,1986-03-01,Silver,$/troy oz,5.6
+monthly,price_nominal,1986-04-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1986-05-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1986-06-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1986-07-01,Silver,$/troy oz,5.0
+monthly,price_nominal,1986-08-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1986-09-01,Silver,$/troy oz,5.6
+monthly,price_nominal,1986-10-01,Silver,$/troy oz,5.6
+monthly,price_nominal,1986-11-01,Silver,$/troy oz,5.6
+monthly,price_nominal,1986-12-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1987-01-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1987-02-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1987-03-01,Silver,$/troy oz,5.7
+monthly,price_nominal,1987-04-01,Silver,$/troy oz,7.3
+monthly,price_nominal,1987-05-01,Silver,$/troy oz,8.5
+monthly,price_nominal,1987-06-01,Silver,$/troy oz,7.4
+monthly,price_nominal,1987-07-01,Silver,$/troy oz,7.6
+monthly,price_nominal,1987-08-01,Silver,$/troy oz,7.8
+monthly,price_nominal,1987-09-01,Silver,$/troy oz,7.6
+monthly,price_nominal,1987-10-01,Silver,$/troy oz,7.6
+monthly,price_nominal,1987-11-01,Silver,$/troy oz,6.8
+monthly,price_nominal,1987-12-01,Silver,$/troy oz,6.8
+monthly,price_nominal,1988-01-01,Silver,$/troy oz,6.7
+monthly,price_nominal,1988-02-01,Silver,$/troy oz,6.3
+monthly,price_nominal,1988-03-01,Silver,$/troy oz,6.4
+monthly,price_nominal,1988-04-01,Silver,$/troy oz,6.5
+monthly,price_nominal,1988-05-01,Silver,$/troy oz,6.5
+monthly,price_nominal,1988-06-01,Silver,$/troy oz,7.0
+monthly,price_nominal,1988-07-01,Silver,$/troy oz,7.0
+monthly,price_nominal,1988-08-01,Silver,$/troy oz,6.7
+monthly,price_nominal,1988-09-01,Silver,$/troy oz,6.4
+monthly,price_nominal,1988-10-01,Silver,$/troy oz,6.3
+monthly,price_nominal,1988-11-01,Silver,$/troy oz,6.3
+monthly,price_nominal,1988-12-01,Silver,$/troy oz,6.1
+monthly,price_nominal,1989-01-01,Silver,$/troy oz,6.0
+monthly,price_nominal,1989-02-01,Silver,$/troy oz,5.9
+monthly,price_nominal,1989-03-01,Silver,$/troy oz,6.0
+monthly,price_nominal,1989-04-01,Silver,$/troy oz,5.8
+monthly,price_nominal,1989-05-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1989-06-01,Silver,$/troy oz,5.3
+monthly,price_nominal,1989-07-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1989-08-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1989-09-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1989-10-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1989-11-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1989-12-01,Silver,$/troy oz,5.6
+monthly,price_nominal,1990-01-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1990-02-01,Silver,$/troy oz,5.3
+monthly,price_nominal,1990-03-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1990-04-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1990-05-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1990-06-01,Silver,$/troy oz,4.9
+monthly,price_nominal,1990-07-01,Silver,$/troy oz,4.9
+monthly,price_nominal,1990-08-01,Silver,$/troy oz,5.0
+monthly,price_nominal,1990-09-01,Silver,$/troy oz,4.8
+monthly,price_nominal,1990-10-01,Silver,$/troy oz,4.4
+monthly,price_nominal,1990-11-01,Silver,$/troy oz,4.2
+monthly,price_nominal,1990-12-01,Silver,$/troy oz,4.1
+monthly,price_nominal,1991-01-01,Silver,$/troy oz,4.1
+monthly,price_nominal,1991-02-01,Silver,$/troy oz,3.7
+monthly,price_nominal,1991-03-01,Silver,$/troy oz,3.9
+monthly,price_nominal,1991-04-01,Silver,$/troy oz,4.0
+monthly,price_nominal,1991-05-01,Silver,$/troy oz,4.0
+monthly,price_nominal,1991-06-01,Silver,$/troy oz,4.4
+monthly,price_nominal,1991-07-01,Silver,$/troy oz,4.3
+monthly,price_nominal,1991-08-01,Silver,$/troy oz,4.0
+monthly,price_nominal,1991-09-01,Silver,$/troy oz,4.0
+monthly,price_nominal,1991-10-01,Silver,$/troy oz,4.1
+monthly,price_nominal,1991-11-01,Silver,$/troy oz,4.1
+monthly,price_nominal,1991-12-01,Silver,$/troy oz,3.9
+monthly,price_nominal,1992-01-01,Silver,$/troy oz,4.1
+monthly,price_nominal,1992-02-01,Silver,$/troy oz,4.1
+monthly,price_nominal,1992-03-01,Silver,$/troy oz,4.1
+monthly,price_nominal,1992-04-01,Silver,$/troy oz,4.1
+monthly,price_nominal,1992-05-01,Silver,$/troy oz,4.1
+monthly,price_nominal,1992-06-01,Silver,$/troy oz,4.1
+monthly,price_nominal,1992-07-01,Silver,$/troy oz,4.0
+monthly,price_nominal,1992-08-01,Silver,$/troy oz,3.8
+monthly,price_nominal,1992-09-01,Silver,$/troy oz,3.8
+monthly,price_nominal,1992-10-01,Silver,$/troy oz,3.8
+monthly,price_nominal,1992-11-01,Silver,$/troy oz,3.8
+monthly,price_nominal,1992-12-01,Silver,$/troy oz,3.7
+monthly,price_nominal,1993-01-01,Silver,$/troy oz,3.7
+monthly,price_nominal,1993-02-01,Silver,$/troy oz,3.7
+monthly,price_nominal,1993-03-01,Silver,$/troy oz,3.6
+monthly,price_nominal,1993-04-01,Silver,$/troy oz,4.0
+monthly,price_nominal,1993-05-01,Silver,$/troy oz,4.5
+monthly,price_nominal,1993-06-01,Silver,$/troy oz,4.4
+monthly,price_nominal,1993-07-01,Silver,$/troy oz,5.0
+monthly,price_nominal,1993-08-01,Silver,$/troy oz,4.8
+monthly,price_nominal,1993-09-01,Silver,$/troy oz,4.2
+monthly,price_nominal,1993-10-01,Silver,$/troy oz,4.3
+monthly,price_nominal,1993-11-01,Silver,$/troy oz,4.5
+monthly,price_nominal,1993-12-01,Silver,$/troy oz,5.0
+monthly,price_nominal,1994-01-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1994-02-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1994-03-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1994-04-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1994-05-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1994-06-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1994-07-01,Silver,$/troy oz,5.3
+monthly,price_nominal,1994-08-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1994-09-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1994-10-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1994-11-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1994-12-01,Silver,$/troy oz,4.8
+monthly,price_nominal,1995-01-01,Silver,$/troy oz,4.8
+monthly,price_nominal,1995-02-01,Silver,$/troy oz,4.7
+monthly,price_nominal,1995-03-01,Silver,$/troy oz,4.6
+monthly,price_nominal,1995-04-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1995-05-01,Silver,$/troy oz,5.6
+monthly,price_nominal,1995-06-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1995-07-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1995-08-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1995-09-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1995-10-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1995-11-01,Silver,$/troy oz,5.3
+monthly,price_nominal,1995-12-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1996-01-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1996-02-01,Silver,$/troy oz,5.7
+monthly,price_nominal,1996-03-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1996-04-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1996-05-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1996-06-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1996-07-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1996-08-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1996-09-01,Silver,$/troy oz,5.0
+monthly,price_nominal,1996-10-01,Silver,$/troy oz,4.9
+monthly,price_nominal,1996-11-01,Silver,$/troy oz,4.8
+monthly,price_nominal,1996-12-01,Silver,$/troy oz,4.8
+monthly,price_nominal,1997-01-01,Silver,$/troy oz,4.8
+monthly,price_nominal,1997-02-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1997-03-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1997-04-01,Silver,$/troy oz,4.8
+monthly,price_nominal,1997-05-01,Silver,$/troy oz,4.7
+monthly,price_nominal,1997-06-01,Silver,$/troy oz,4.8
+monthly,price_nominal,1997-07-01,Silver,$/troy oz,4.4
+monthly,price_nominal,1997-08-01,Silver,$/troy oz,4.5
+monthly,price_nominal,1997-09-01,Silver,$/troy oz,4.7
+monthly,price_nominal,1997-10-01,Silver,$/troy oz,5.0
+monthly,price_nominal,1997-11-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1997-12-01,Silver,$/troy oz,5.8
+monthly,price_nominal,1998-01-01,Silver,$/troy oz,5.9
+monthly,price_nominal,1998-02-01,Silver,$/troy oz,6.8
+monthly,price_nominal,1998-03-01,Silver,$/troy oz,6.2
+monthly,price_nominal,1998-04-01,Silver,$/troy oz,6.3
+monthly,price_nominal,1998-05-01,Silver,$/troy oz,5.6
+monthly,price_nominal,1998-06-01,Silver,$/troy oz,5.3
+monthly,price_nominal,1998-07-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1998-08-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1998-09-01,Silver,$/troy oz,5.0
+monthly,price_nominal,1998-10-01,Silver,$/troy oz,5.0
+monthly,price_nominal,1998-11-01,Silver,$/troy oz,5.0
+monthly,price_nominal,1998-12-01,Silver,$/troy oz,4.9
+monthly,price_nominal,1999-01-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1999-02-01,Silver,$/troy oz,5.5
+monthly,price_nominal,1999-03-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1999-04-01,Silver,$/troy oz,5.1
+monthly,price_nominal,1999-05-01,Silver,$/troy oz,5.3
+monthly,price_nominal,1999-06-01,Silver,$/troy oz,5.0
+monthly,price_nominal,1999-07-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1999-08-01,Silver,$/troy oz,5.3
+monthly,price_nominal,1999-09-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1999-10-01,Silver,$/troy oz,5.4
+monthly,price_nominal,1999-11-01,Silver,$/troy oz,5.2
+monthly,price_nominal,1999-12-01,Silver,$/troy oz,5.2
+monthly,price_nominal,2000-01-01,Silver,$/troy oz,5.2
+monthly,price_nominal,2000-02-01,Silver,$/troy oz,5.2
+monthly,price_nominal,2000-03-01,Silver,$/troy oz,5.1
+monthly,price_nominal,2000-04-01,Silver,$/troy oz,5.1
+monthly,price_nominal,2000-05-01,Silver,$/troy oz,5.0
+monthly,price_nominal,2000-06-01,Silver,$/troy oz,5.0
+monthly,price_nominal,2000-07-01,Silver,$/troy oz,5.0
+monthly,price_nominal,2000-08-01,Silver,$/troy oz,4.9
+monthly,price_nominal,2000-09-01,Silver,$/troy oz,4.9
+monthly,price_nominal,2000-10-01,Silver,$/troy oz,4.8
+monthly,price_nominal,2000-11-01,Silver,$/troy oz,4.7
+monthly,price_nominal,2000-12-01,Silver,$/troy oz,4.6
+monthly,price_nominal,2001-01-01,Silver,$/troy oz,4.7
+monthly,price_nominal,2001-02-01,Silver,$/troy oz,4.6
+monthly,price_nominal,2001-03-01,Silver,$/troy oz,4.4
+monthly,price_nominal,2001-04-01,Silver,$/troy oz,4.4
+monthly,price_nominal,2001-05-01,Silver,$/troy oz,4.4
+monthly,price_nominal,2001-06-01,Silver,$/troy oz,4.4
+monthly,price_nominal,2001-07-01,Silver,$/troy oz,4.3
+monthly,price_nominal,2001-08-01,Silver,$/troy oz,4.2
+monthly,price_nominal,2001-09-01,Silver,$/troy oz,4.4
+monthly,price_nominal,2001-10-01,Silver,$/troy oz,4.4
+monthly,price_nominal,2001-11-01,Silver,$/troy oz,4.1
+monthly,price_nominal,2001-12-01,Silver,$/troy oz,4.4
+monthly,price_nominal,2002-01-01,Silver,$/troy oz,4.5
+monthly,price_nominal,2002-02-01,Silver,$/troy oz,4.4
+monthly,price_nominal,2002-03-01,Silver,$/troy oz,4.5
+monthly,price_nominal,2002-04-01,Silver,$/troy oz,4.6
+monthly,price_nominal,2002-05-01,Silver,$/troy oz,4.7
+monthly,price_nominal,2002-06-01,Silver,$/troy oz,4.9
+monthly,price_nominal,2002-07-01,Silver,$/troy oz,4.9
+monthly,price_nominal,2002-08-01,Silver,$/troy oz,4.5
+monthly,price_nominal,2002-09-01,Silver,$/troy oz,4.6
+monthly,price_nominal,2002-10-01,Silver,$/troy oz,4.4
+monthly,price_nominal,2002-11-01,Silver,$/troy oz,4.5
+monthly,price_nominal,2002-12-01,Silver,$/troy oz,4.6
+monthly,price_nominal,2003-01-01,Silver,$/troy oz,4.8
+monthly,price_nominal,2003-02-01,Silver,$/troy oz,4.7
+monthly,price_nominal,2003-03-01,Silver,$/troy oz,4.5
+monthly,price_nominal,2003-04-01,Silver,$/troy oz,4.5
+monthly,price_nominal,2003-05-01,Silver,$/troy oz,4.7
+monthly,price_nominal,2003-06-01,Silver,$/troy oz,4.5
+monthly,price_nominal,2003-07-01,Silver,$/troy oz,4.8
+monthly,price_nominal,2003-08-01,Silver,$/troy oz,5.0
+monthly,price_nominal,2003-09-01,Silver,$/troy oz,5.2
+monthly,price_nominal,2003-10-01,Silver,$/troy oz,5.0
+monthly,price_nominal,2003-11-01,Silver,$/troy oz,5.2
+monthly,price_nominal,2003-12-01,Silver,$/troy oz,5.6
+monthly,price_nominal,2004-01-01,Silver,$/troy oz,6.3
+monthly,price_nominal,2004-02-01,Silver,$/troy oz,6.4
+monthly,price_nominal,2004-03-01,Silver,$/troy oz,7.2
+monthly,price_nominal,2004-04-01,Silver,$/troy oz,7.1
+monthly,price_nominal,2004-05-01,Silver,$/troy oz,5.9
+monthly,price_nominal,2004-06-01,Silver,$/troy oz,5.9
+monthly,price_nominal,2004-07-01,Silver,$/troy oz,6.3
+monthly,price_nominal,2004-08-01,Silver,$/troy oz,6.7
+monthly,price_nominal,2004-09-01,Silver,$/troy oz,6.4
+monthly,price_nominal,2004-10-01,Silver,$/troy oz,7.1
+monthly,price_nominal,2004-11-01,Silver,$/troy oz,7.5
+monthly,price_nominal,2004-12-01,Silver,$/troy oz,7.1
+monthly,price_nominal,2005-01-01,Silver,$/troy oz,6.6
+monthly,price_nominal,2005-02-01,Silver,$/troy oz,7.0
+monthly,price_nominal,2005-03-01,Silver,$/troy oz,7.2
+monthly,price_nominal,2005-04-01,Silver,$/troy oz,7.1
+monthly,price_nominal,2005-05-01,Silver,$/troy oz,7.0
+monthly,price_nominal,2005-06-01,Silver,$/troy oz,7.3
+monthly,price_nominal,2005-07-01,Silver,$/troy oz,7.0
+monthly,price_nominal,2005-08-01,Silver,$/troy oz,7.0
+monthly,price_nominal,2005-09-01,Silver,$/troy oz,7.2
+monthly,price_nominal,2005-10-01,Silver,$/troy oz,7.7
+monthly,price_nominal,2005-11-01,Silver,$/troy oz,7.9
+monthly,price_nominal,2005-12-01,Silver,$/troy oz,8.6
+monthly,price_nominal,2006-01-01,Silver,$/troy oz,9.1
+monthly,price_nominal,2006-02-01,Silver,$/troy oz,9.5
+monthly,price_nominal,2006-03-01,Silver,$/troy oz,10.4
+monthly,price_nominal,2006-04-01,Silver,$/troy oz,12.6
+monthly,price_nominal,2006-05-01,Silver,$/troy oz,13.4
+monthly,price_nominal,2006-06-01,Silver,$/troy oz,10.8
+monthly,price_nominal,2006-07-01,Silver,$/troy oz,11.2
+monthly,price_nominal,2006-08-01,Silver,$/troy oz,12.2
+monthly,price_nominal,2006-09-01,Silver,$/troy oz,11.7
+monthly,price_nominal,2006-10-01,Silver,$/troy oz,11.6
+monthly,price_nominal,2006-11-01,Silver,$/troy oz,12.9
+monthly,price_nominal,2006-12-01,Silver,$/troy oz,13.3
+monthly,price_nominal,2007-01-01,Silver,$/troy oz,12.8
+monthly,price_nominal,2007-02-01,Silver,$/troy oz,13.9
+monthly,price_nominal,2007-03-01,Silver,$/troy oz,13.2
+monthly,price_nominal,2007-04-01,Silver,$/troy oz,13.7
+monthly,price_nominal,2007-05-01,Silver,$/troy oz,13.1
+monthly,price_nominal,2007-06-01,Silver,$/troy oz,13.1
+monthly,price_nominal,2007-07-01,Silver,$/troy oz,12.9
+monthly,price_nominal,2007-08-01,Silver,$/troy oz,12.3
+monthly,price_nominal,2007-09-01,Silver,$/troy oz,12.8
+monthly,price_nominal,2007-10-01,Silver,$/troy oz,13.7
+monthly,price_nominal,2007-11-01,Silver,$/troy oz,14.7
+monthly,price_nominal,2007-12-01,Silver,$/troy oz,14.3
+monthly,price_nominal,2008-01-01,Silver,$/troy oz,15.9
+monthly,price_nominal,2008-02-01,Silver,$/troy oz,17.6
+monthly,price_nominal,2008-03-01,Silver,$/troy oz,19.3
+monthly,price_nominal,2008-04-01,Silver,$/troy oz,17.5
+monthly,price_nominal,2008-05-01,Silver,$/troy oz,17.1
+monthly,price_nominal,2008-06-01,Silver,$/troy oz,17.0
+monthly,price_nominal,2008-07-01,Silver,$/troy oz,18.0
+monthly,price_nominal,2008-08-01,Silver,$/troy oz,14.6
+monthly,price_nominal,2008-09-01,Silver,$/troy oz,12.4
+monthly,price_nominal,2008-10-01,Silver,$/troy oz,10.4
+monthly,price_nominal,2008-11-01,Silver,$/troy oz,9.9
+monthly,price_nominal,2008-12-01,Silver,$/troy oz,10.3
+monthly,price_nominal,2009-01-01,Silver,$/troy oz,11.3
+monthly,price_nominal,2009-02-01,Silver,$/troy oz,13.4
+monthly,price_nominal,2009-03-01,Silver,$/troy oz,13.1
+monthly,price_nominal,2009-04-01,Silver,$/troy oz,12.5
+monthly,price_nominal,2009-05-01,Silver,$/troy oz,14.0
+monthly,price_nominal,2009-06-01,Silver,$/troy oz,14.7
+monthly,price_nominal,2009-07-01,Silver,$/troy oz,13.4
+monthly,price_nominal,2009-08-01,Silver,$/troy oz,14.4
+monthly,price_nominal,2009-09-01,Silver,$/troy oz,16.4
+monthly,price_nominal,2009-10-01,Silver,$/troy oz,17.2
+monthly,price_nominal,2009-11-01,Silver,$/troy oz,17.8
+monthly,price_nominal,2009-12-01,Silver,$/troy oz,17.6
+monthly,price_nominal,2010-01-01,Silver,$/troy oz,17.7
+monthly,price_nominal,2010-02-01,Silver,$/troy oz,15.9
+monthly,price_nominal,2010-03-01,Silver,$/troy oz,17.1
+monthly,price_nominal,2010-04-01,Silver,$/troy oz,18.1
+monthly,price_nominal,2010-05-01,Silver,$/troy oz,18.4
+monthly,price_nominal,2010-06-01,Silver,$/troy oz,18.5
+monthly,price_nominal,2010-07-01,Silver,$/troy oz,18.0
+monthly,price_nominal,2010-08-01,Silver,$/troy oz,18.4
+monthly,price_nominal,2010-09-01,Silver,$/troy oz,20.5
+monthly,price_nominal,2010-10-01,Silver,$/troy oz,23.4
+monthly,price_nominal,2010-11-01,Silver,$/troy oz,26.5
+monthly,price_nominal,2010-12-01,Silver,$/troy oz,29.3
+monthly,price_nominal,2011-01-01,Silver,$/troy oz,28.5
+monthly,price_nominal,2011-02-01,Silver,$/troy oz,30.8
+monthly,price_nominal,2011-03-01,Silver,$/troy oz,35.8
+monthly,price_nominal,2011-04-01,Silver,$/troy oz,42.7
+monthly,price_nominal,2011-05-01,Silver,$/troy oz,37.3
+monthly,price_nominal,2011-06-01,Silver,$/troy oz,35.8
+monthly,price_nominal,2011-07-01,Silver,$/troy oz,37.9
+monthly,price_nominal,2011-08-01,Silver,$/troy oz,40.3
+monthly,price_nominal,2011-09-01,Silver,$/troy oz,38.2
+monthly,price_nominal,2011-10-01,Silver,$/troy oz,32.0
+monthly,price_nominal,2011-11-01,Silver,$/troy oz,33.1
+monthly,price_nominal,2011-12-01,Silver,$/troy oz,30.3
+monthly,price_nominal,2012-01-01,Silver,$/troy oz,30.7
+monthly,price_nominal,2012-02-01,Silver,$/troy oz,34.1
+monthly,price_nominal,2012-03-01,Silver,$/troy oz,33.0
+monthly,price_nominal,2012-04-01,Silver,$/troy oz,31.5
+monthly,price_nominal,2012-05-01,Silver,$/troy oz,28.7
+monthly,price_nominal,2012-06-01,Silver,$/troy oz,28.0
+monthly,price_nominal,2012-07-01,Silver,$/troy oz,27.4
+monthly,price_nominal,2012-08-01,Silver,$/troy oz,28.8
+monthly,price_nominal,2012-09-01,Silver,$/troy oz,33.6
+monthly,price_nominal,2012-10-01,Silver,$/troy oz,33.2
+monthly,price_nominal,2012-11-01,Silver,$/troy oz,32.8
+monthly,price_nominal,2012-12-01,Silver,$/troy oz,31.9
+monthly,price_nominal,2013-01-01,Silver,$/troy oz,31.1
+monthly,price_nominal,2013-02-01,Silver,$/troy oz,30.3
+monthly,price_nominal,2013-03-01,Silver,$/troy oz,28.8
+monthly,price_nominal,2013-04-01,Silver,$/troy oz,25.4
+monthly,price_nominal,2013-05-01,Silver,$/troy oz,23.0
+monthly,price_nominal,2013-06-01,Silver,$/troy oz,21.1
+monthly,price_nominal,2013-07-01,Silver,$/troy oz,19.7
+monthly,price_nominal,2013-08-01,Silver,$/troy oz,21.9
+monthly,price_nominal,2013-09-01,Silver,$/troy oz,22.6
+monthly,price_nominal,2013-10-01,Silver,$/troy oz,21.9
+monthly,price_nominal,2013-11-01,Silver,$/troy oz,20.8
+monthly,price_nominal,2013-12-01,Silver,$/troy oz,19.7
+monthly,price_nominal,2014-01-01,Silver,$/troy oz,19.9
+monthly,price_nominal,2014-02-01,Silver,$/troy oz,20.8
+monthly,price_nominal,2014-03-01,Silver,$/troy oz,20.7
+monthly,price_nominal,2014-04-01,Silver,$/troy oz,19.7
+monthly,price_nominal,2014-05-01,Silver,$/troy oz,19.3
+monthly,price_nominal,2014-06-01,Silver,$/troy oz,19.9
+monthly,price_nominal,2014-07-01,Silver,$/troy oz,20.9
+monthly,price_nominal,2014-08-01,Silver,$/troy oz,19.7
+monthly,price_nominal,2014-09-01,Silver,$/troy oz,18.4
+monthly,price_nominal,2014-10-01,Silver,$/troy oz,17.2
+monthly,price_nominal,2014-11-01,Silver,$/troy oz,16.0
+monthly,price_nominal,2014-12-01,Silver,$/troy oz,16.3
+monthly,price_nominal,2015-01-01,Silver,$/troy oz,17.2
+monthly,price_nominal,2015-02-01,Silver,$/troy oz,16.8
+monthly,price_nominal,2015-03-01,Silver,$/troy oz,16.2
+monthly,price_nominal,2015-04-01,Silver,$/troy oz,16.3
+monthly,price_nominal,2015-05-01,Silver,$/troy oz,16.8
+monthly,price_nominal,2015-06-01,Silver,$/troy oz,16.1
+monthly,price_nominal,2015-07-01,Silver,$/troy oz,15.1
+monthly,price_nominal,2015-08-01,Silver,$/troy oz,14.9
+monthly,price_nominal,2015-09-01,Silver,$/troy oz,14.8
+monthly,price_nominal,2015-10-01,Silver,$/troy oz,15.8
+monthly,price_nominal,2015-11-01,Silver,$/troy oz,14.5
+monthly,price_nominal,2015-12-01,Silver,$/troy oz,14.1
+monthly,price_nominal,2016-01-01,Silver,$/troy oz,14.1
+monthly,price_nominal,2016-02-01,Silver,$/troy oz,15.2
+monthly,price_nominal,2016-03-01,Silver,$/troy oz,15.5
+monthly,price_nominal,2016-04-01,Silver,$/troy oz,16.4
+monthly,price_nominal,2016-05-01,Silver,$/troy oz,16.9
+monthly,price_nominal,2016-06-01,Silver,$/troy oz,17.3
+monthly,price_nominal,2016-07-01,Silver,$/troy oz,20.0
+monthly,price_nominal,2016-08-01,Silver,$/troy oz,19.6
+monthly,price_nominal,2016-09-01,Silver,$/troy oz,19.4
+monthly,price_nominal,2016-10-01,Silver,$/troy oz,17.7
+monthly,price_nominal,2016-11-01,Silver,$/troy oz,17.4
+monthly,price_nominal,2016-12-01,Silver,$/troy oz,16.4
+monthly,price_nominal,2017-01-01,Silver,$/troy oz,16.9
+monthly,price_nominal,2017-02-01,Silver,$/troy oz,17.9
+monthly,price_nominal,2017-03-01,Silver,$/troy oz,17.6
+monthly,price_nominal,2017-04-01,Silver,$/troy oz,18.0
+monthly,price_nominal,2017-05-01,Silver,$/troy oz,16.7
+monthly,price_nominal,2017-06-01,Silver,$/troy oz,16.9
+monthly,price_nominal,2017-07-01,Silver,$/troy oz,16.2
+monthly,price_nominal,2017-08-01,Silver,$/troy oz,17.0
+monthly,price_nominal,2017-09-01,Silver,$/troy oz,17.4
+monthly,price_nominal,2017-10-01,Silver,$/troy oz,16.9
+monthly,price_nominal,2017-11-01,Silver,$/troy oz,17.0
+monthly,price_nominal,2017-12-01,Silver,$/troy oz,16.2
+monthly,price_nominal,2018-01-01,Silver,$/troy oz,17.1
+monthly,price_nominal,2018-02-01,Silver,$/troy oz,16.6
+monthly,price_nominal,2018-03-01,Silver,$/troy oz,16.5
+monthly,price_nominal,2018-04-01,Silver,$/troy oz,16.6
+monthly,price_nominal,2018-05-01,Silver,$/troy oz,16.5
+monthly,price_nominal,2018-06-01,Silver,$/troy oz,16.5
+monthly,price_nominal,2018-07-01,Silver,$/troy oz,15.7
+monthly,price_nominal,2018-08-01,Silver,$/troy oz,15.0
+monthly,price_nominal,2018-09-01,Silver,$/troy oz,14.3
+monthly,price_nominal,2018-10-01,Silver,$/troy oz,14.6
+monthly,price_nominal,2018-11-01,Silver,$/troy oz,14.4
+monthly,price_nominal,2018-12-01,Silver,$/troy oz,14.8
+monthly,price_nominal,2019-01-01,Silver,$/troy oz,15.6
+monthly,price_nominal,2019-02-01,Silver,$/troy oz,15.8
+monthly,price_nominal,2019-03-01,Silver,$/troy oz,15.3
+monthly,price_nominal,2019-04-01,Silver,$/troy oz,15.1
+monthly,price_nominal,2019-05-01,Silver,$/troy oz,14.7
+monthly,price_nominal,2019-06-01,Silver,$/troy oz,15.0
+monthly,price_nominal,2019-07-01,Silver,$/troy oz,15.8
+monthly,price_nominal,2019-08-01,Silver,$/troy oz,17.2
+monthly,price_nominal,2019-09-01,Silver,$/troy oz,18.2
+monthly,price_nominal,2019-10-01,Silver,$/troy oz,17.6
+monthly,price_nominal,2019-11-01,Silver,$/troy oz,17.2
+monthly,price_nominal,2019-12-01,Silver,$/troy oz,17.1
+monthly,price_nominal,2020-01-01,Silver,$/troy oz,18.0
+monthly,price_nominal,2020-02-01,Silver,$/troy oz,17.9
+monthly,price_nominal,2020-03-01,Silver,$/troy oz,14.9
+monthly,price_nominal,2020-04-01,Silver,$/troy oz,15.1
+monthly,price_nominal,2020-05-01,Silver,$/troy oz,16.3
+monthly,price_nominal,2020-06-01,Silver,$/troy oz,17.7
+monthly,price_nominal,2020-07-01,Silver,$/troy oz,20.6
+monthly,price_nominal,2020-08-01,Silver,$/troy oz,27.0
+monthly,price_nominal,2020-09-01,Silver,$/troy oz,25.7
+monthly,price_nominal,2020-10-01,Silver,$/troy oz,24.2
+monthly,price_nominal,2020-11-01,Silver,$/troy oz,24.1
+monthly,price_nominal,2020-12-01,Silver,$/troy oz,25.0
+monthly,price_nominal,2021-01-01,Silver,$/troy oz,25.9
+monthly,price_nominal,2021-02-01,Silver,$/troy oz,27.3
+monthly,price_nominal,2021-03-01,Silver,$/troy oz,25.6
+monthly,price_nominal,2021-04-01,Silver,$/troy oz,25.7
+monthly,price_nominal,2021-05-01,Silver,$/troy oz,27.5
+monthly,price_nominal,2021-06-01,Silver,$/troy oz,27.0
+monthly,price_nominal,2021-07-01,Silver,$/troy oz,25.7
+monthly,price_nominal,2021-08-01,Silver,$/troy oz,24.0
+monthly,price_nominal,2021-09-01,Silver,$/troy oz,23.2
+monthly,price_nominal,2021-10-01,Silver,$/troy oz,23.4
+monthly,price_nominal,2021-11-01,Silver,$/troy oz,24.2
+monthly,price_nominal,2021-12-01,Silver,$/troy oz,22.5
+monthly,price_nominal,2022-01-01,Silver,$/troy oz,23.2
+monthly,price_nominal,2022-02-01,Silver,$/troy oz,23.5
+monthly,price_nominal,2022-03-01,Silver,$/troy oz,25.3
+monthly,price_nominal,2022-04-01,Silver,$/troy oz,24.5
+monthly,price_nominal,2022-05-01,Silver,$/troy oz,21.9
+monthly,price_nominal,2022-06-01,Silver,$/troy oz,21.6
+monthly,price_nominal,2022-07-01,Silver,$/troy oz,19.1
+monthly,price_nominal,2022-08-01,Silver,$/troy oz,19.7
+monthly,price_nominal,2022-09-01,Silver,$/troy oz,18.9
+monthly,price_nominal,2022-10-01,Silver,$/troy oz,19.4
+monthly,price_nominal,2022-11-01,Silver,$/troy oz,21.0
+monthly,price_nominal,2022-12-01,Silver,$/troy oz,23.3
+monthly,price_nominal,2023-01-01,Silver,$/troy oz,23.7
+monthly,price_nominal,2023-02-01,Silver,$/troy oz,21.9
+monthly,price_nominal,2023-03-01,Silver,$/troy oz,22.0
+monthly,price_nominal,2023-04-01,Silver,$/troy oz,25.0
+monthly,price_nominal,2023-05-01,Silver,$/troy oz,24.3
+monthly,price_nominal,2023-06-01,Silver,$/troy oz,23.4
+monthly,price_nominal,2023-07-01,Silver,$/troy oz,24.3
+monthly,price_nominal,2023-08-01,Silver,$/troy oz,23.4
+monthly,price_nominal,2023-09-01,Silver,$/troy oz,23.1
+monthly,price_nominal,2023-10-01,Silver,$/troy oz,22.4
+monthly,price_nominal,2023-11-01,Silver,$/troy oz,23.5
+monthly,price_nominal,2023-12-01,Silver,$/troy oz,23.9
+monthly,price_nominal,2024-01-01,Silver,$/troy oz,22.9
+monthly,price_nominal,2024-02-01,Silver,$/troy oz,22.7
+monthly,price_nominal,2024-03-01,Silver,$/troy oz,24.5
+monthly,price_nominal,2024-04-01,Silver,$/troy oz,27.5
+monthly,price_nominal,2024-05-01,Silver,$/troy oz,29.4
+monthly,price_nominal,2024-06-01,Silver,$/troy oz,29.6
+monthly,price_nominal,2024-07-01,Silver,$/troy oz,29.8
+monthly,price_nominal,2024-08-01,Silver,$/troy oz,28.5
+monthly,price_nominal,2024-09-01,Silver,$/troy oz,30.1
+monthly,price_nominal,2024-10-01,Silver,$/troy oz,32.4
+monthly,price_nominal,2024-11-01,Silver,$/troy oz,31.1
+monthly,price_nominal,2024-12-01,Silver,$/troy oz,30.8
+monthly,price_nominal,2025-01-01,Silver,$/troy oz,30.4
+monthly,price_nominal,2025-02-01,Silver,$/troy oz,32.2
+monthly,price_nominal,2025-03-01,Silver,$/troy oz,33.2
+monthly,price_nominal,2025-04-01,Silver,$/troy oz,32.2
+monthly,price_nominal,2025-05-01,Silver,$/troy oz,32.8
+monthly,price_nominal,2025-06-01,Silver,$/troy oz,36.0
+monthly,price_nominal,2025-07-01,Silver,$/troy oz,37.7
+monthly,price_nominal,2025-08-01,Silver,$/troy oz,38.2
+monthly,price_nominal,2025-09-01,Silver,$/troy oz,42.8
+monthly,price_nominal,2025-10-01,Silver,$/troy oz,49.4
+monthly,price_nominal,2025-11-01,Silver,$/troy oz,50.4
+monthly,price_nominal,2025-12-01,Silver,$/troy oz,62.3
+monthly,price_nominal,2026-01-01,Silver,$/troy oz,92.1
+monthly,price_nominal,2026-02-01,Silver,$/troy oz,81.9
+monthly,price_nominal,2026-03-01,Silver,$/troy oz,77.9
+monthly,price_nominal,2026-04-01,Silver,$/troy oz,75.9
+monthly,price_nominal,2026-05-01,Silver,$/troy oz,78.0
+monthly,price_nominal,2026-06-01,Silver,$/troy oz,66.7
+monthly,price_nominal,2026-07-01,Silver,$/troy oz,58.8
+monthly,price_nominal,1960-01-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-02-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-03-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-04-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-05-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-06-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-07-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-08-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-09-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-10-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-11-01,TSP,$/mt,53.0
+monthly,price_nominal,1960-12-01,TSP,$/mt,53.0
+monthly,price_nominal,1961-01-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-02-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-03-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-04-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-05-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-06-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-07-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-08-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-09-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-10-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-11-01,TSP,$/mt,52.0
+monthly,price_nominal,1961-12-01,TSP,$/mt,52.0
+monthly,price_nominal,1962-01-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-02-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-03-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-04-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-05-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-06-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-07-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-08-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-09-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-10-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-11-01,TSP,$/mt,51.0
+monthly,price_nominal,1962-12-01,TSP,$/mt,51.0
+monthly,price_nominal,1963-01-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-02-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-03-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-04-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-05-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-06-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-07-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-08-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-09-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-10-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-11-01,TSP,$/mt,52.0
+monthly,price_nominal,1963-12-01,TSP,$/mt,52.0
+monthly,price_nominal,1964-01-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-02-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-03-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-04-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-05-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-06-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-07-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-08-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-09-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-10-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-11-01,TSP,$/mt,53.0
+monthly,price_nominal,1964-12-01,TSP,$/mt,53.0
+monthly,price_nominal,1965-01-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-02-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-03-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-04-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-05-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-06-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-07-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-08-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-09-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-10-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-11-01,TSP,$/mt,54.0
+monthly,price_nominal,1965-12-01,TSP,$/mt,54.0
+monthly,price_nominal,1966-01-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-02-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-03-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-04-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-05-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-06-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-07-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-08-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-09-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-10-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-11-01,TSP,$/mt,50.0
+monthly,price_nominal,1966-12-01,TSP,$/mt,50.0
+monthly,price_nominal,1967-01-01,TSP,$/mt,46.5
+monthly,price_nominal,1967-02-01,TSP,$/mt,46.5
+monthly,price_nominal,1967-03-01,TSP,$/mt,46.5
+monthly,price_nominal,1967-04-01,TSP,$/mt,46.5
+monthly,price_nominal,1967-05-01,TSP,$/mt,46.5
+monthly,price_nominal,1967-06-01,TSP,$/mt,46.5
+monthly,price_nominal,1967-07-01,TSP,$/mt,43.5
+monthly,price_nominal,1967-08-01,TSP,$/mt,43.5
+monthly,price_nominal,1967-09-01,TSP,$/mt,43.5
+monthly,price_nominal,1967-10-01,TSP,$/mt,43.5
+monthly,price_nominal,1967-11-01,TSP,$/mt,43.5
+monthly,price_nominal,1967-12-01,TSP,$/mt,43.5
+monthly,price_nominal,1968-01-01,TSP,$/mt,39.0
+monthly,price_nominal,1968-02-01,TSP,$/mt,39.0
+monthly,price_nominal,1968-03-01,TSP,$/mt,39.0
+monthly,price_nominal,1968-04-01,TSP,$/mt,39.0
+monthly,price_nominal,1968-05-01,TSP,$/mt,39.0
+monthly,price_nominal,1968-06-01,TSP,$/mt,39.0
+monthly,price_nominal,1968-07-01,TSP,$/mt,36.0
+monthly,price_nominal,1968-08-01,TSP,$/mt,36.0
+monthly,price_nominal,1968-09-01,TSP,$/mt,36.0
+monthly,price_nominal,1968-10-01,TSP,$/mt,36.0
+monthly,price_nominal,1968-11-01,TSP,$/mt,36.0
+monthly,price_nominal,1968-12-01,TSP,$/mt,36.0
+monthly,price_nominal,1969-01-01,TSP,$/mt,38.5
+monthly,price_nominal,1969-02-01,TSP,$/mt,38.5
+monthly,price_nominal,1969-03-01,TSP,$/mt,38.5
+monthly,price_nominal,1969-04-01,TSP,$/mt,38.5
+monthly,price_nominal,1969-05-01,TSP,$/mt,38.5
+monthly,price_nominal,1969-06-01,TSP,$/mt,38.5
+monthly,price_nominal,1969-07-01,TSP,$/mt,40.0
+monthly,price_nominal,1969-08-01,TSP,$/mt,40.0
+monthly,price_nominal,1969-09-01,TSP,$/mt,40.0
+monthly,price_nominal,1969-10-01,TSP,$/mt,40.0
+monthly,price_nominal,1969-11-01,TSP,$/mt,40.0
+monthly,price_nominal,1969-12-01,TSP,$/mt,40.0
+monthly,price_nominal,1970-01-01,TSP,$/mt,44.0
+monthly,price_nominal,1970-02-01,TSP,$/mt,44.0
+monthly,price_nominal,1970-03-01,TSP,$/mt,44.0
+monthly,price_nominal,1970-04-01,TSP,$/mt,44.0
+monthly,price_nominal,1970-05-01,TSP,$/mt,44.0
+monthly,price_nominal,1970-06-01,TSP,$/mt,44.0
+monthly,price_nominal,1970-07-01,TSP,$/mt,41.0
+monthly,price_nominal,1970-08-01,TSP,$/mt,41.0
+monthly,price_nominal,1970-09-01,TSP,$/mt,41.0
+monthly,price_nominal,1970-10-01,TSP,$/mt,41.0
+monthly,price_nominal,1970-11-01,TSP,$/mt,41.0
+monthly,price_nominal,1970-12-01,TSP,$/mt,41.0
+monthly,price_nominal,1971-01-01,TSP,$/mt,40.0
+monthly,price_nominal,1971-02-01,TSP,$/mt,40.0
+monthly,price_nominal,1971-03-01,TSP,$/mt,40.0
+monthly,price_nominal,1971-04-01,TSP,$/mt,40.0
+monthly,price_nominal,1971-05-01,TSP,$/mt,40.0
+monthly,price_nominal,1971-06-01,TSP,$/mt,40.0
+monthly,price_nominal,1971-07-01,TSP,$/mt,46.5
+monthly,price_nominal,1971-08-01,TSP,$/mt,46.5
+monthly,price_nominal,1971-09-01,TSP,$/mt,46.5
+monthly,price_nominal,1971-10-01,TSP,$/mt,46.5
+monthly,price_nominal,1971-11-01,TSP,$/mt,46.5
+monthly,price_nominal,1971-12-01,TSP,$/mt,46.5
+monthly,price_nominal,1972-01-01,TSP,$/mt,60.0
+monthly,price_nominal,1972-02-01,TSP,$/mt,60.0
+monthly,price_nominal,1972-03-01,TSP,$/mt,60.0
+monthly,price_nominal,1972-04-01,TSP,$/mt,60.0
+monthly,price_nominal,1972-05-01,TSP,$/mt,60.0
+monthly,price_nominal,1972-06-01,TSP,$/mt,60.0
+monthly,price_nominal,1972-07-01,TSP,$/mt,75.0
+monthly,price_nominal,1972-08-01,TSP,$/mt,75.0
+monthly,price_nominal,1972-09-01,TSP,$/mt,75.0
+monthly,price_nominal,1972-10-01,TSP,$/mt,75.0
+monthly,price_nominal,1972-11-01,TSP,$/mt,75.0
+monthly,price_nominal,1972-12-01,TSP,$/mt,75.0
+monthly,price_nominal,1973-01-01,TSP,$/mt,84.0
+monthly,price_nominal,1973-02-01,TSP,$/mt,84.0
+monthly,price_nominal,1973-03-01,TSP,$/mt,84.0
+monthly,price_nominal,1973-04-01,TSP,$/mt,84.0
+monthly,price_nominal,1973-05-01,TSP,$/mt,84.0
+monthly,price_nominal,1973-06-01,TSP,$/mt,84.0
+monthly,price_nominal,1973-07-01,TSP,$/mt,115.0
+monthly,price_nominal,1973-08-01,TSP,$/mt,115.0
+monthly,price_nominal,1973-09-01,TSP,$/mt,115.0
+monthly,price_nominal,1973-10-01,TSP,$/mt,115.0
+monthly,price_nominal,1973-11-01,TSP,$/mt,115.0
+monthly,price_nominal,1973-12-01,TSP,$/mt,115.0
+monthly,price_nominal,1974-01-01,TSP,$/mt,180.0
+monthly,price_nominal,1974-02-01,TSP,$/mt,220.0
+monthly,price_nominal,1974-03-01,TSP,$/mt,242.0
+monthly,price_nominal,1974-04-01,TSP,$/mt,281.0
+monthly,price_nominal,1974-05-01,TSP,$/mt,294.0
+monthly,price_nominal,1974-06-01,TSP,$/mt,336.0
+monthly,price_nominal,1974-07-01,TSP,$/mt,341.0
+monthly,price_nominal,1974-08-01,TSP,$/mt,337.0
+monthly,price_nominal,1974-09-01,TSP,$/mt,361.0
+monthly,price_nominal,1974-10-01,TSP,$/mt,355.0
+monthly,price_nominal,1974-11-01,TSP,$/mt,355.0
+monthly,price_nominal,1974-12-01,TSP,$/mt,341.0
+monthly,price_nominal,1975-01-01,TSP,$/mt,335.0
+monthly,price_nominal,1975-02-01,TSP,$/mt,320.0
+monthly,price_nominal,1975-03-01,TSP,$/mt,297.0
+monthly,price_nominal,1975-04-01,TSP,$/mt,249.0
+monthly,price_nominal,1975-05-01,TSP,$/mt,206.0
+monthly,price_nominal,1975-06-01,TSP,$/mt,172.0
+monthly,price_nominal,1975-07-01,TSP,$/mt,158.0
+monthly,price_nominal,1975-08-01,TSP,$/mt,158.0
+monthly,price_nominal,1975-09-01,TSP,$/mt,158.0
+monthly,price_nominal,1975-10-01,TSP,$/mt,131.0
+monthly,price_nominal,1975-11-01,TSP,$/mt,123.0
+monthly,price_nominal,1975-12-01,TSP,$/mt,123.0
+monthly,price_nominal,1976-01-01,TSP,$/mt,105.0
+monthly,price_nominal,1976-02-01,TSP,$/mt,98.0
+monthly,price_nominal,1976-03-01,TSP,$/mt,98.0
+monthly,price_nominal,1976-04-01,TSP,$/mt,90.0
+monthly,price_nominal,1976-05-01,TSP,$/mt,80.0
+monthly,price_nominal,1976-06-01,TSP,$/mt,80.0
+monthly,price_nominal,1976-07-01,TSP,$/mt,85.0
+monthly,price_nominal,1976-08-01,TSP,$/mt,93.0
+monthly,price_nominal,1976-09-01,TSP,$/mt,100.0
+monthly,price_nominal,1976-10-01,TSP,$/mt,93.0
+monthly,price_nominal,1976-11-01,TSP,$/mt,86.0
+monthly,price_nominal,1976-12-01,TSP,$/mt,83.0
+monthly,price_nominal,1977-01-01,TSP,$/mt,95.0
+monthly,price_nominal,1977-02-01,TSP,$/mt,95.0
+monthly,price_nominal,1977-03-01,TSP,$/mt,99.0
+monthly,price_nominal,1977-04-01,TSP,$/mt,98.0
+monthly,price_nominal,1977-05-01,TSP,$/mt,92.0
+monthly,price_nominal,1977-06-01,TSP,$/mt,96.0
+monthly,price_nominal,1977-07-01,TSP,$/mt,95.0
+monthly,price_nominal,1977-08-01,TSP,$/mt,104.0
+monthly,price_nominal,1977-09-01,TSP,$/mt,108.0
+monthly,price_nominal,1977-10-01,TSP,$/mt,107.0
+monthly,price_nominal,1977-11-01,TSP,$/mt,93.0
+monthly,price_nominal,1977-12-01,TSP,$/mt,93.0
+monthly,price_nominal,1978-01-01,TSP,$/mt,98.0
+monthly,price_nominal,1978-02-01,TSP,$/mt,93.0
+monthly,price_nominal,1978-03-01,TSP,$/mt,97.0
+monthly,price_nominal,1978-04-01,TSP,$/mt,97.0
+monthly,price_nominal,1978-05-01,TSP,$/mt,93.0
+monthly,price_nominal,1978-06-01,TSP,$/mt,92.0
+monthly,price_nominal,1978-07-01,TSP,$/mt,95.0
+monthly,price_nominal,1978-08-01,TSP,$/mt,102.0
+monthly,price_nominal,1978-09-01,TSP,$/mt,105.5
+monthly,price_nominal,1978-10-01,TSP,$/mt,105.5
+monthly,price_nominal,1978-11-01,TSP,$/mt,101.0
+monthly,price_nominal,1978-12-01,TSP,$/mt,97.5
+monthly,price_nominal,1979-01-01,TSP,$/mt,109.5
+monthly,price_nominal,1979-02-01,TSP,$/mt,116.5
+monthly,price_nominal,1979-03-01,TSP,$/mt,132.0
+monthly,price_nominal,1979-04-01,TSP,$/mt,134.2
+monthly,price_nominal,1979-05-01,TSP,$/mt,130.5
+monthly,price_nominal,1979-06-01,TSP,$/mt,131.5
+monthly,price_nominal,1979-07-01,TSP,$/mt,141.5
+monthly,price_nominal,1979-08-01,TSP,$/mt,151.5
+monthly,price_nominal,1979-09-01,TSP,$/mt,153.0
+monthly,price_nominal,1979-10-01,TSP,$/mt,177.5
+monthly,price_nominal,1979-11-01,TSP,$/mt,187.0
+monthly,price_nominal,1979-12-01,TSP,$/mt,190.0
+monthly,price_nominal,1980-01-01,TSP,$/mt,197.5
+monthly,price_nominal,1980-02-01,TSP,$/mt,195.0
+monthly,price_nominal,1980-03-01,TSP,$/mt,200.0
+monthly,price_nominal,1980-04-01,TSP,$/mt,182.5
+monthly,price_nominal,1980-05-01,TSP,$/mt,171.0
+monthly,price_nominal,1980-06-01,TSP,$/mt,170.0
+monthly,price_nominal,1980-07-01,TSP,$/mt,173.0
+monthly,price_nominal,1980-08-01,TSP,$/mt,167.5
+monthly,price_nominal,1980-09-01,TSP,$/mt,165.0
+monthly,price_nominal,1980-10-01,TSP,$/mt,164.5
+monthly,price_nominal,1980-11-01,TSP,$/mt,175.5
+monthly,price_nominal,1980-12-01,TSP,$/mt,201.5
+monthly,price_nominal,1981-01-01,TSP,$/mt,202.5
+monthly,price_nominal,1981-02-01,TSP,$/mt,204.5
+monthly,price_nominal,1981-03-01,TSP,$/mt,187.5
+monthly,price_nominal,1981-04-01,TSP,$/mt,177.5
+monthly,price_nominal,1981-05-01,TSP,$/mt,161.0
+monthly,price_nominal,1981-06-01,TSP,$/mt,157.5
+monthly,price_nominal,1981-07-01,TSP,$/mt,146.5
+monthly,price_nominal,1981-08-01,TSP,$/mt,137.5
+monthly,price_nominal,1981-09-01,TSP,$/mt,139.0
+monthly,price_nominal,1981-10-01,TSP,$/mt,133.5
+monthly,price_nominal,1981-11-01,TSP,$/mt,146.5
+monthly,price_nominal,1981-12-01,TSP,$/mt,142.5
+monthly,price_nominal,1982-01-01,TSP,$/mt,155.0
+monthly,price_nominal,1982-02-01,TSP,$/mt,157.5
+monthly,price_nominal,1982-03-01,TSP,$/mt,140.0
+monthly,price_nominal,1982-04-01,TSP,$/mt,135.5
+monthly,price_nominal,1982-05-01,TSP,$/mt,138.5
+monthly,price_nominal,1982-06-01,TSP,$/mt,133.0
+monthly,price_nominal,1982-07-01,TSP,$/mt,133.5
+monthly,price_nominal,1982-08-01,TSP,$/mt,135.5
+monthly,price_nominal,1982-09-01,TSP,$/mt,135.0
+monthly,price_nominal,1982-10-01,TSP,$/mt,134.0
+monthly,price_nominal,1982-11-01,TSP,$/mt,131.5
+monthly,price_nominal,1982-12-01,TSP,$/mt,132.0
+monthly,price_nominal,1983-01-01,TSP,$/mt,137.5
+monthly,price_nominal,1983-02-01,TSP,$/mt,134.5
+monthly,price_nominal,1983-03-01,TSP,$/mt,145.0
+monthly,price_nominal,1983-04-01,TSP,$/mt,136.0
+monthly,price_nominal,1983-05-01,TSP,$/mt,132.5
+monthly,price_nominal,1983-06-01,TSP,$/mt,127.5
+monthly,price_nominal,1983-07-01,TSP,$/mt,128.0
+monthly,price_nominal,1983-08-01,TSP,$/mt,122.5
+monthly,price_nominal,1983-09-01,TSP,$/mt,124.5
+monthly,price_nominal,1983-10-01,TSP,$/mt,145.0
+monthly,price_nominal,1983-11-01,TSP,$/mt,140.5
+monthly,price_nominal,1983-12-01,TSP,$/mt,142.5
+monthly,price_nominal,1984-01-01,TSP,$/mt,142.5
+monthly,price_nominal,1984-02-01,TSP,$/mt,142.5
+monthly,price_nominal,1984-03-01,TSP,$/mt,132.5
+monthly,price_nominal,1984-04-01,TSP,$/mt,125.0
+monthly,price_nominal,1984-05-01,TSP,$/mt,116.0
+monthly,price_nominal,1984-06-01,TSP,$/mt,120.0
+monthly,price_nominal,1984-07-01,TSP,$/mt,132.5
+monthly,price_nominal,1984-08-01,TSP,$/mt,137.5
+monthly,price_nominal,1984-09-01,TSP,$/mt,137.5
+monthly,price_nominal,1984-10-01,TSP,$/mt,137.5
+monthly,price_nominal,1984-11-01,TSP,$/mt,127.5
+monthly,price_nominal,1984-12-01,TSP,$/mt,124.0
+monthly,price_nominal,1985-01-01,TSP,$/mt,117.5
+monthly,price_nominal,1985-02-01,TSP,$/mt,113.5
+monthly,price_nominal,1985-03-01,TSP,$/mt,114.0
+monthly,price_nominal,1985-04-01,TSP,$/mt,116.0
+monthly,price_nominal,1985-05-01,TSP,$/mt,116.0
+monthly,price_nominal,1985-06-01,TSP,$/mt,112.0
+monthly,price_nominal,1985-07-01,TSP,$/mt,114.5
+monthly,price_nominal,1985-08-01,TSP,$/mt,122.5
+monthly,price_nominal,1985-09-01,TSP,$/mt,126.0
+monthly,price_nominal,1985-10-01,TSP,$/mt,132.5
+monthly,price_nominal,1985-11-01,TSP,$/mt,135.0
+monthly,price_nominal,1985-12-01,TSP,$/mt,137.0
+monthly,price_nominal,1986-01-01,TSP,$/mt,133.0
+monthly,price_nominal,1986-02-01,TSP,$/mt,134.5
+monthly,price_nominal,1986-03-01,TSP,$/mt,139.0
+monthly,price_nominal,1986-04-01,TSP,$/mt,140.0
+monthly,price_nominal,1986-05-01,TSP,$/mt,127.0
+monthly,price_nominal,1986-06-01,TSP,$/mt,118.5
+monthly,price_nominal,1986-07-01,TSP,$/mt,110.5
+monthly,price_nominal,1986-08-01,TSP,$/mt,108.0
+monthly,price_nominal,1986-09-01,TSP,$/mt,111.0
+monthly,price_nominal,1986-10-01,TSP,$/mt,116.0
+monthly,price_nominal,1986-11-01,TSP,$/mt,108.0
+monthly,price_nominal,1986-12-01,TSP,$/mt,108.5
+monthly,price_nominal,1987-01-01,TSP,$/mt,113.5
+monthly,price_nominal,1987-02-01,TSP,$/mt,126.5
+monthly,price_nominal,1987-03-01,TSP,$/mt,131.0
+monthly,price_nominal,1987-04-01,TSP,$/mt,132.5
+monthly,price_nominal,1987-05-01,TSP,$/mt,132.5
+monthly,price_nominal,1987-06-01,TSP,$/mt,139.5
+monthly,price_nominal,1987-07-01,TSP,$/mt,146.5
+monthly,price_nominal,1987-08-01,TSP,$/mt,152.5
+monthly,price_nominal,1987-09-01,TSP,$/mt,149.5
+monthly,price_nominal,1987-10-01,TSP,$/mt,145.5
+monthly,price_nominal,1987-11-01,TSP,$/mt,144.0
+monthly,price_nominal,1987-12-01,TSP,$/mt,142.5
+monthly,price_nominal,1988-01-01,TSP,$/mt,154.5
+monthly,price_nominal,1988-02-01,TSP,$/mt,153.5
+monthly,price_nominal,1988-03-01,TSP,$/mt,154.0
+monthly,price_nominal,1988-04-01,TSP,$/mt,154.0
+monthly,price_nominal,1988-05-01,TSP,$/mt,154.0
+monthly,price_nominal,1988-06-01,TSP,$/mt,157.5
+monthly,price_nominal,1988-07-01,TSP,$/mt,157.5
+monthly,price_nominal,1988-08-01,TSP,$/mt,161.5
+monthly,price_nominal,1988-09-01,TSP,$/mt,162.0
+monthly,price_nominal,1988-10-01,TSP,$/mt,164.0
+monthly,price_nominal,1988-11-01,TSP,$/mt,164.0
+monthly,price_nominal,1988-12-01,TSP,$/mt,164.0
+monthly,price_nominal,1989-01-01,TSP,$/mt,164.0
+monthly,price_nominal,1989-02-01,TSP,$/mt,164.0
+monthly,price_nominal,1989-03-01,TSP,$/mt,158.0
+monthly,price_nominal,1989-04-01,TSP,$/mt,156.5
+monthly,price_nominal,1989-05-01,TSP,$/mt,149.0
+monthly,price_nominal,1989-06-01,TSP,$/mt,140.5
+monthly,price_nominal,1989-07-01,TSP,$/mt,140.5
+monthly,price_nominal,1989-08-01,TSP,$/mt,136.5
+monthly,price_nominal,1989-09-01,TSP,$/mt,136.5
+monthly,price_nominal,1989-10-01,TSP,$/mt,130.5
+monthly,price_nominal,1989-11-01,TSP,$/mt,126.0
+monthly,price_nominal,1989-12-01,TSP,$/mt,126.0
+monthly,price_nominal,1990-01-01,TSP,$/mt,109.5
+monthly,price_nominal,1990-02-01,TSP,$/mt,112.0
+monthly,price_nominal,1990-03-01,TSP,$/mt,112.0
+monthly,price_nominal,1990-04-01,TSP,$/mt,127.5
+monthly,price_nominal,1990-05-01,TSP,$/mt,127.5
+monthly,price_nominal,1990-06-01,TSP,$/mt,130.0
+monthly,price_nominal,1990-07-01,TSP,$/mt,131.0
+monthly,price_nominal,1990-08-01,TSP,$/mt,135.6
+monthly,price_nominal,1990-09-01,TSP,$/mt,144.3
+monthly,price_nominal,1990-10-01,TSP,$/mt,149.5
+monthly,price_nominal,1990-11-01,TSP,$/mt,152.5
+monthly,price_nominal,1990-12-01,TSP,$/mt,150.5
+monthly,price_nominal,1991-01-01,TSP,$/mt,152.5
+monthly,price_nominal,1991-02-01,TSP,$/mt,152.5
+monthly,price_nominal,1991-03-01,TSP,$/mt,147.5
+monthly,price_nominal,1991-04-01,TSP,$/mt,143.3
+monthly,price_nominal,1991-05-01,TSP,$/mt,130.6
+monthly,price_nominal,1991-06-01,TSP,$/mt,129.5
+monthly,price_nominal,1991-07-01,TSP,$/mt,131.0
+monthly,price_nominal,1991-08-01,TSP,$/mt,127.0
+monthly,price_nominal,1991-09-01,TSP,$/mt,122.5
+monthly,price_nominal,1991-10-01,TSP,$/mt,121.1
+monthly,price_nominal,1991-11-01,TSP,$/mt,120.0
+monthly,price_nominal,1991-12-01,TSP,$/mt,120.0
+monthly,price_nominal,1992-01-01,TSP,$/mt,120.0
+monthly,price_nominal,1992-02-01,TSP,$/mt,120.0
+monthly,price_nominal,1992-03-01,TSP,$/mt,120.0
+monthly,price_nominal,1992-04-01,TSP,$/mt,120.2
+monthly,price_nominal,1992-05-01,TSP,$/mt,120.5
+monthly,price_nominal,1992-06-01,TSP,$/mt,120.5
+monthly,price_nominal,1992-07-01,TSP,$/mt,120.5
+monthly,price_nominal,1992-08-01,TSP,$/mt,120.8
+monthly,price_nominal,1992-09-01,TSP,$/mt,121.5
+monthly,price_nominal,1992-10-01,TSP,$/mt,121.5
+monthly,price_nominal,1992-11-01,TSP,$/mt,121.5
+monthly,price_nominal,1992-12-01,TSP,$/mt,121.9
+monthly,price_nominal,1993-01-01,TSP,$/mt,121.9
+monthly,price_nominal,1993-02-01,TSP,$/mt,121.5
+monthly,price_nominal,1993-03-01,TSP,$/mt,111.0
+monthly,price_nominal,1993-04-01,TSP,$/mt,109.6
+monthly,price_nominal,1993-05-01,TSP,$/mt,107.5
+monthly,price_nominal,1993-06-01,TSP,$/mt,105.5
+monthly,price_nominal,1993-07-01,TSP,$/mt,105.1
+monthly,price_nominal,1993-08-01,TSP,$/mt,107.5
+monthly,price_nominal,1993-09-01,TSP,$/mt,107.5
+monthly,price_nominal,1993-10-01,TSP,$/mt,111.3
+monthly,price_nominal,1993-11-01,TSP,$/mt,112.5
+monthly,price_nominal,1993-12-01,TSP,$/mt,122.5
+monthly,price_nominal,1994-01-01,TSP,$/mt,125.0
+monthly,price_nominal,1994-02-01,TSP,$/mt,125.6
+monthly,price_nominal,1994-03-01,TSP,$/mt,127.5
+monthly,price_nominal,1994-04-01,TSP,$/mt,130.0
+monthly,price_nominal,1994-05-01,TSP,$/mt,132.5
+monthly,price_nominal,1994-06-01,TSP,$/mt,132.5
+monthly,price_nominal,1994-07-01,TSP,$/mt,132.5
+monthly,price_nominal,1994-08-01,TSP,$/mt,132.5
+monthly,price_nominal,1994-09-01,TSP,$/mt,132.5
+monthly,price_nominal,1994-10-01,TSP,$/mt,136.6
+monthly,price_nominal,1994-11-01,TSP,$/mt,139.0
+monthly,price_nominal,1994-12-01,TSP,$/mt,139.0
+monthly,price_nominal,1995-01-01,TSP,$/mt,142.4
+monthly,price_nominal,1995-02-01,TSP,$/mt,147.5
+monthly,price_nominal,1995-03-01,TSP,$/mt,147.5
+monthly,price_nominal,1995-04-01,TSP,$/mt,147.5
+monthly,price_nominal,1995-05-01,TSP,$/mt,147.5
+monthly,price_nominal,1995-06-01,TSP,$/mt,147.5
+monthly,price_nominal,1995-07-01,TSP,$/mt,147.5
+monthly,price_nominal,1995-08-01,TSP,$/mt,147.5
+monthly,price_nominal,1995-09-01,TSP,$/mt,147.5
+monthly,price_nominal,1995-10-01,TSP,$/mt,150.0
+monthly,price_nominal,1995-11-01,TSP,$/mt,160.7
+monthly,price_nominal,1995-12-01,TSP,$/mt,162.5
+monthly,price_nominal,1996-01-01,TSP,$/mt,162.5
+monthly,price_nominal,1996-02-01,TSP,$/mt,169.1
+monthly,price_nominal,1996-03-01,TSP,$/mt,173.5
+monthly,price_nominal,1996-04-01,TSP,$/mt,173.5
+monthly,price_nominal,1996-05-01,TSP,$/mt,173.5
+monthly,price_nominal,1996-06-01,TSP,$/mt,174.6
+monthly,price_nominal,1996-07-01,TSP,$/mt,175.6
+monthly,price_nominal,1996-08-01,TSP,$/mt,178.6
+monthly,price_nominal,1996-09-01,TSP,$/mt,181.5
+monthly,price_nominal,1996-10-01,TSP,$/mt,182.5
+monthly,price_nominal,1996-11-01,TSP,$/mt,182.5
+monthly,price_nominal,1996-12-01,TSP,$/mt,182.5
+monthly,price_nominal,1997-01-01,TSP,$/mt,181.9
+monthly,price_nominal,1997-02-01,TSP,$/mt,181.0
+monthly,price_nominal,1997-03-01,TSP,$/mt,181.0
+monthly,price_nominal,1997-04-01,TSP,$/mt,177.6
+monthly,price_nominal,1997-05-01,TSP,$/mt,170.0
+monthly,price_nominal,1997-06-01,TSP,$/mt,170.0
+monthly,price_nominal,1997-07-01,TSP,$/mt,168.2
+monthly,price_nominal,1997-08-01,TSP,$/mt,163.5
+monthly,price_nominal,1997-09-01,TSP,$/mt,163.5
+monthly,price_nominal,1997-10-01,TSP,$/mt,164.3
+monthly,price_nominal,1997-11-01,TSP,$/mt,169.4
+monthly,price_nominal,1997-12-01,TSP,$/mt,172.5
+monthly,price_nominal,1998-01-01,TSP,$/mt,172.5
+monthly,price_nominal,1998-02-01,TSP,$/mt,172.5
+monthly,price_nominal,1998-03-01,TSP,$/mt,172.5
+monthly,price_nominal,1998-04-01,TSP,$/mt,173.7
+monthly,price_nominal,1998-05-01,TSP,$/mt,176.3
+monthly,price_nominal,1998-06-01,TSP,$/mt,177.5
+monthly,price_nominal,1998-07-01,TSP,$/mt,177.5
+monthly,price_nominal,1998-08-01,TSP,$/mt,175.0
+monthly,price_nominal,1998-09-01,TSP,$/mt,172.5
+monthly,price_nominal,1998-10-01,TSP,$/mt,171.6
+monthly,price_nominal,1998-11-01,TSP,$/mt,167.5
+monthly,price_nominal,1998-12-01,TSP,$/mt,167.5
+monthly,price_nominal,1999-01-01,TSP,$/mt,166.4
+monthly,price_nominal,1999-02-01,TSP,$/mt,163.0
+monthly,price_nominal,1999-03-01,TSP,$/mt,163.0
+monthly,price_nominal,1999-04-01,TSP,$/mt,163.0
+monthly,price_nominal,1999-05-01,TSP,$/mt,163.0
+monthly,price_nominal,1999-06-01,TSP,$/mt,161.8
+monthly,price_nominal,1999-07-01,TSP,$/mt,153.9
+monthly,price_nominal,1999-08-01,TSP,$/mt,151.3
+monthly,price_nominal,1999-09-01,TSP,$/mt,147.5
+monthly,price_nominal,1999-10-01,TSP,$/mt,145.1
+monthly,price_nominal,1999-11-01,TSP,$/mt,138.0
+monthly,price_nominal,1999-12-01,TSP,$/mt,138.0
+monthly,price_nominal,2000-01-01,TSP,$/mt,138.0
+monthly,price_nominal,2000-02-01,TSP,$/mt,138.0
+monthly,price_nominal,2000-03-01,TSP,$/mt,138.0
+monthly,price_nominal,2000-04-01,TSP,$/mt,138.0
+monthly,price_nominal,2000-05-01,TSP,$/mt,138.0
+monthly,price_nominal,2000-06-01,TSP,$/mt,138.0
+monthly,price_nominal,2000-07-01,TSP,$/mt,140.3
+monthly,price_nominal,2000-08-01,TSP,$/mt,142.5
+monthly,price_nominal,2000-09-01,TSP,$/mt,142.5
+monthly,price_nominal,2000-10-01,TSP,$/mt,141.3
+monthly,price_nominal,2000-11-01,TSP,$/mt,129.0
+monthly,price_nominal,2000-12-01,TSP,$/mt,129.0
+monthly,price_nominal,2001-01-01,TSP,$/mt,129.0
+monthly,price_nominal,2001-02-01,TSP,$/mt,129.0
+monthly,price_nominal,2001-03-01,TSP,$/mt,129.0
+monthly,price_nominal,2001-04-01,TSP,$/mt,129.0
+monthly,price_nominal,2001-05-01,TSP,$/mt,125.5
+monthly,price_nominal,2001-06-01,TSP,$/mt,122.5
+monthly,price_nominal,2001-07-01,TSP,$/mt,123.8
+monthly,price_nominal,2001-08-01,TSP,$/mt,125.0
+monthly,price_nominal,2001-09-01,TSP,$/mt,124.4
+monthly,price_nominal,2001-10-01,TSP,$/mt,124.4
+monthly,price_nominal,2001-11-01,TSP,$/mt,130.0
+monthly,price_nominal,2001-12-01,TSP,$/mt,131.0
+monthly,price_nominal,2002-01-01,TSP,$/mt,131.0
+monthly,price_nominal,2002-02-01,TSP,$/mt,138.0
+monthly,price_nominal,2002-03-01,TSP,$/mt,138.0
+monthly,price_nominal,2002-04-01,TSP,$/mt,132.0
+monthly,price_nominal,2002-05-01,TSP,$/mt,136.1
+monthly,price_nominal,2002-06-01,TSP,$/mt,128.9
+monthly,price_nominal,2002-07-01,TSP,$/mt,127.4
+monthly,price_nominal,2002-08-01,TSP,$/mt,133.3
+monthly,price_nominal,2002-09-01,TSP,$/mt,135.5
+monthly,price_nominal,2002-10-01,TSP,$/mt,133.1
+monthly,price_nominal,2002-11-01,TSP,$/mt,132.0
+monthly,price_nominal,2002-12-01,TSP,$/mt,131.5
+monthly,price_nominal,2003-01-01,TSP,$/mt,128.6
+monthly,price_nominal,2003-02-01,TSP,$/mt,136.0
+monthly,price_nominal,2003-03-01,TSP,$/mt,143.8
+monthly,price_nominal,2003-04-01,TSP,$/mt,145.0
+monthly,price_nominal,2003-05-01,TSP,$/mt,146.0
+monthly,price_nominal,2003-06-01,TSP,$/mt,148.3
+monthly,price_nominal,2003-07-01,TSP,$/mt,150.9
+monthly,price_nominal,2003-08-01,TSP,$/mt,150.0
+monthly,price_nominal,2003-09-01,TSP,$/mt,153.6
+monthly,price_nominal,2003-10-01,TSP,$/mt,164.0
+monthly,price_nominal,2003-11-01,TSP,$/mt,163.0
+monthly,price_nominal,2003-12-01,TSP,$/mt,162.9
+monthly,price_nominal,2004-01-01,TSP,$/mt,171.6
+monthly,price_nominal,2004-02-01,TSP,$/mt,177.1
+monthly,price_nominal,2004-03-01,TSP,$/mt,177.5
+monthly,price_nominal,2004-04-01,TSP,$/mt,177.5
+monthly,price_nominal,2004-05-01,TSP,$/mt,177.5
+monthly,price_nominal,2004-06-01,TSP,$/mt,177.5
+monthly,price_nominal,2004-07-01,TSP,$/mt,191.5
+monthly,price_nominal,2004-08-01,TSP,$/mt,195.0
+monthly,price_nominal,2004-09-01,TSP,$/mt,195.0
+monthly,price_nominal,2004-10-01,TSP,$/mt,195.0
+monthly,price_nominal,2004-11-01,TSP,$/mt,198.5
+monthly,price_nominal,2004-12-01,TSP,$/mt,202.0
+monthly,price_nominal,2005-01-01,TSP,$/mt,202.0
+monthly,price_nominal,2005-02-01,TSP,$/mt,202.0
+monthly,price_nominal,2005-03-01,TSP,$/mt,202.0
+monthly,price_nominal,2005-04-01,TSP,$/mt,202.0
+monthly,price_nominal,2005-05-01,TSP,$/mt,201.6
+monthly,price_nominal,2005-06-01,TSP,$/mt,201.5
+monthly,price_nominal,2005-07-01,TSP,$/mt,201.3
+monthly,price_nominal,2005-08-01,TSP,$/mt,201.4
+monthly,price_nominal,2005-09-01,TSP,$/mt,201.0
+monthly,price_nominal,2005-10-01,TSP,$/mt,201.0
+monthly,price_nominal,2005-11-01,TSP,$/mt,201.0
+monthly,price_nominal,2005-12-01,TSP,$/mt,201.0
+monthly,price_nominal,2006-01-01,TSP,$/mt,201.0
+monthly,price_nominal,2006-02-01,TSP,$/mt,201.0
+monthly,price_nominal,2006-03-01,TSP,$/mt,200.6
+monthly,price_nominal,2006-04-01,TSP,$/mt,200.5
+monthly,price_nominal,2006-05-01,TSP,$/mt,200.5
+monthly,price_nominal,2006-06-01,TSP,$/mt,200.5
+monthly,price_nominal,2006-07-01,TSP,$/mt,202.0
+monthly,price_nominal,2006-08-01,TSP,$/mt,202.0
+monthly,price_nominal,2006-09-01,TSP,$/mt,202.0
+monthly,price_nominal,2006-10-01,TSP,$/mt,202.0
+monthly,price_nominal,2006-11-01,TSP,$/mt,202.0
+monthly,price_nominal,2006-12-01,TSP,$/mt,205.5
+monthly,price_nominal,2007-01-01,TSP,$/mt,207.5
+monthly,price_nominal,2007-02-01,TSP,$/mt,215.0
+monthly,price_nominal,2007-03-01,TSP,$/mt,254.5
+monthly,price_nominal,2007-04-01,TSP,$/mt,300.0
+monthly,price_nominal,2007-05-01,TSP,$/mt,338.1
+monthly,price_nominal,2007-06-01,TSP,$/mt,355.0
+monthly,price_nominal,2007-07-01,TSP,$/mt,355.0
+monthly,price_nominal,2007-08-01,TSP,$/mt,377.5
+monthly,price_nominal,2007-09-01,TSP,$/mt,392.5
+monthly,price_nominal,2007-10-01,TSP,$/mt,402.9
+monthly,price_nominal,2007-11-01,TSP,$/mt,423.8
+monthly,price_nominal,2007-12-01,TSP,$/mt,446.9
+monthly,price_nominal,2008-01-01,TSP,$/mt,539.2
+monthly,price_nominal,2008-02-01,TSP,$/mt,729.4
+monthly,price_nominal,2008-03-01,TSP,$/mt,875.6
+monthly,price_nominal,2008-04-01,TSP,$/mt,1029.0
+monthly,price_nominal,2008-05-01,TSP,$/mt,1037.0
+monthly,price_nominal,2008-06-01,TSP,$/mt,1043.1
+monthly,price_nominal,2008-07-01,TSP,$/mt,1112.5
+monthly,price_nominal,2008-08-01,TSP,$/mt,1131.5
+monthly,price_nominal,2008-09-01,TSP,$/mt,1079.3
+monthly,price_nominal,2008-10-01,TSP,$/mt,965.0
+monthly,price_nominal,2008-11-01,TSP,$/mt,606.0
+monthly,price_nominal,2008-12-01,TSP,$/mt,405.0
+monthly,price_nominal,2009-01-01,TSP,$/mt,350.0
+monthly,price_nominal,2009-02-01,TSP,$/mt,320.0
+monthly,price_nominal,2009-03-01,TSP,$/mt,295.0
+monthly,price_nominal,2009-04-01,TSP,$/mt,278.0
+monthly,price_nominal,2009-05-01,TSP,$/mt,245.0
+monthly,price_nominal,2009-06-01,TSP,$/mt,220.0
+monthly,price_nominal,2009-07-01,TSP,$/mt,224.0
+monthly,price_nominal,2009-08-01,TSP,$/mt,225.0
+monthly,price_nominal,2009-09-01,TSP,$/mt,225.0
+monthly,price_nominal,2009-10-01,TSP,$/mt,246.5
+monthly,price_nominal,2009-11-01,TSP,$/mt,228.5
+monthly,price_nominal,2009-12-01,TSP,$/mt,232.0
+monthly,price_nominal,2010-01-01,TSP,$/mt,296.3
+monthly,price_nominal,2010-02-01,TSP,$/mt,300.0
+monthly,price_nominal,2010-03-01,TSP,$/mt,354.4
+monthly,price_nominal,2010-04-01,TSP,$/mt,372.5
+monthly,price_nominal,2010-05-01,TSP,$/mt,352.8
+monthly,price_nominal,2010-06-01,TSP,$/mt,346.8
+monthly,price_nominal,2010-07-01,TSP,$/mt,360.0
+monthly,price_nominal,2010-08-01,TSP,$/mt,380.8
+monthly,price_nominal,2010-09-01,TSP,$/mt,428.0
+monthly,price_nominal,2010-10-01,TSP,$/mt,455.0
+monthly,price_nominal,2010-11-01,TSP,$/mt,463.8
+monthly,price_nominal,2010-12-01,TSP,$/mt,472.5
+monthly,price_nominal,2011-01-01,TSP,$/mt,475.0
+monthly,price_nominal,2011-02-01,TSP,$/mt,490.0
+monthly,price_nominal,2011-03-01,TSP,$/mt,494.0
+monthly,price_nominal,2011-04-01,TSP,$/mt,535.6
+monthly,price_nominal,2011-05-01,TSP,$/mt,547.5
+monthly,price_nominal,2011-06-01,TSP,$/mt,549.5
+monthly,price_nominal,2011-07-01,TSP,$/mt,555.0
+monthly,price_nominal,2011-08-01,TSP,$/mt,560.0
+monthly,price_nominal,2011-09-01,TSP,$/mt,560.0
+monthly,price_nominal,2011-10-01,TSP,$/mt,592.5
+monthly,price_nominal,2011-11-01,TSP,$/mt,570.0
+monthly,price_nominal,2011-12-01,TSP,$/mt,530.0
+monthly,price_nominal,2012-01-01,TSP,$/mt,435.0
+monthly,price_nominal,2012-02-01,TSP,$/mt,445.0
+monthly,price_nominal,2012-03-01,TSP,$/mt,441.3
+monthly,price_nominal,2012-04-01,TSP,$/mt,441.3
+monthly,price_nominal,2012-05-01,TSP,$/mt,485.0
+monthly,price_nominal,2012-06-01,TSP,$/mt,485.0
+monthly,price_nominal,2012-07-01,TSP,$/mt,485.0
+monthly,price_nominal,2012-08-01,TSP,$/mt,485.0
+monthly,price_nominal,2012-09-01,TSP,$/mt,485.0
+monthly,price_nominal,2012-10-01,TSP,$/mt,474.0
+monthly,price_nominal,2012-11-01,TSP,$/mt,447.5
+monthly,price_nominal,2012-12-01,TSP,$/mt,435.0
+monthly,price_nominal,2013-01-01,TSP,$/mt,428.0
+monthly,price_nominal,2013-02-01,TSP,$/mt,419.0
+monthly,price_nominal,2013-03-01,TSP,$/mt,415.0
+monthly,price_nominal,2013-04-01,TSP,$/mt,409.0
+monthly,price_nominal,2013-05-01,TSP,$/mt,410.0
+monthly,price_nominal,2013-06-01,TSP,$/mt,410.0
+monthly,price_nominal,2013-07-01,TSP,$/mt,410.0
+monthly,price_nominal,2013-08-01,TSP,$/mt,360.0
+monthly,price_nominal,2013-09-01,TSP,$/mt,344.0
+monthly,price_nominal,2013-10-01,TSP,$/mt,324.0
+monthly,price_nominal,2013-11-01,TSP,$/mt,320.0
+monthly,price_nominal,2013-12-01,TSP,$/mt,320.0
+monthly,price_nominal,2014-01-01,TSP,$/mt,333.0
+monthly,price_nominal,2014-02-01,TSP,$/mt,367.0
+monthly,price_nominal,2014-03-01,TSP,$/mt,384.0
+monthly,price_nominal,2014-04-01,TSP,$/mt,383.0
+monthly,price_nominal,2014-05-01,TSP,$/mt,385.0
+monthly,price_nominal,2014-06-01,TSP,$/mt,389.0
+monthly,price_nominal,2014-07-01,TSP,$/mt,390.0
+monthly,price_nominal,2014-08-01,TSP,$/mt,391.0
+monthly,price_nominal,2014-09-01,TSP,$/mt,398.0
+monthly,price_nominal,2014-10-01,TSP,$/mt,398.0
+monthly,price_nominal,2014-11-01,TSP,$/mt,385.0
+monthly,price_nominal,2014-12-01,TSP,$/mt,381.0
+monthly,price_nominal,2015-01-01,TSP,$/mt,381.5
+monthly,price_nominal,2015-02-01,TSP,$/mt,382.5
+monthly,price_nominal,2015-03-01,TSP,$/mt,383.0
+monthly,price_nominal,2015-04-01,TSP,$/mt,380.0
+monthly,price_nominal,2015-05-01,TSP,$/mt,380.0
+monthly,price_nominal,2015-06-01,TSP,$/mt,380.0
+monthly,price_nominal,2015-07-01,TSP,$/mt,380.0
+monthly,price_nominal,2015-08-01,TSP,$/mt,378.8
+monthly,price_nominal,2015-09-01,TSP,$/mt,379.0
+monthly,price_nominal,2015-10-01,TSP,$/mt,380.0
+monthly,price_nominal,2015-11-01,TSP,$/mt,366.4
+monthly,price_nominal,2015-12-01,TSP,$/mt,360.0
+monthly,price_nominal,2016-01-01,TSP,$/mt,334.0
+monthly,price_nominal,2016-02-01,TSP,$/mt,286.3
+monthly,price_nominal,2016-03-01,TSP,$/mt,291.3
+monthly,price_nominal,2016-04-01,TSP,$/mt,295.0
+monthly,price_nominal,2016-05-01,TSP,$/mt,295.0
+monthly,price_nominal,2016-06-01,TSP,$/mt,285.0
+monthly,price_nominal,2016-07-01,TSP,$/mt,281.0
+monthly,price_nominal,2016-08-01,TSP,$/mt,281.3
+monthly,price_nominal,2016-09-01,TSP,$/mt,287.0
+monthly,price_nominal,2016-10-01,TSP,$/mt,285.0
+monthly,price_nominal,2016-11-01,TSP,$/mt,285.0
+monthly,price_nominal,2016-12-01,TSP,$/mt,277.5
+monthly,price_nominal,2017-01-01,TSP,$/mt,270.0
+monthly,price_nominal,2017-02-01,TSP,$/mt,278.8
+monthly,price_nominal,2017-03-01,TSP,$/mt,288.0
+monthly,price_nominal,2017-04-01,TSP,$/mt,285.0
+monthly,price_nominal,2017-05-01,TSP,$/mt,275.0
+monthly,price_nominal,2017-06-01,TSP,$/mt,275.0
+monthly,price_nominal,2017-07-01,TSP,$/mt,275.8
+monthly,price_nominal,2017-08-01,TSP,$/mt,280.5
+monthly,price_nominal,2017-09-01,TSP,$/mt,283.2
+monthly,price_nominal,2017-10-01,TSP,$/mt,283.5
+monthly,price_nominal,2017-11-01,TSP,$/mt,295.0
+monthly,price_nominal,2017-12-01,TSP,$/mt,308.8
+monthly,price_nominal,2018-01-01,TSP,$/mt,320.0
+monthly,price_nominal,2018-02-01,TSP,$/mt,320.0
+monthly,price_nominal,2018-03-01,TSP,$/mt,324.0
+monthly,price_nominal,2018-04-01,TSP,$/mt,325.0
+monthly,price_nominal,2018-05-01,TSP,$/mt,326.0
+monthly,price_nominal,2018-06-01,TSP,$/mt,335.2
+monthly,price_nominal,2018-07-01,TSP,$/mt,344.3
+monthly,price_nominal,2018-08-01,TSP,$/mt,357.6
+monthly,price_nominal,2018-09-01,TSP,$/mt,376.3
+monthly,price_nominal,2018-10-01,TSP,$/mt,385.0
+monthly,price_nominal,2018-11-01,TSP,$/mt,379.2
+monthly,price_nominal,2018-12-01,TSP,$/mt,368.3
+monthly,price_nominal,2019-01-01,TSP,$/mt,355.0
+monthly,price_nominal,2019-02-01,TSP,$/mt,343.8
+monthly,price_nominal,2019-03-01,TSP,$/mt,321.0
+monthly,price_nominal,2019-04-01,TSP,$/mt,310.0
+monthly,price_nominal,2019-05-01,TSP,$/mt,305.0
+monthly,price_nominal,2019-06-01,TSP,$/mt,293.8
+monthly,price_nominal,2019-07-01,TSP,$/mt,283.8
+monthly,price_nominal,2019-08-01,TSP,$/mt,275.0
+monthly,price_nominal,2019-09-01,TSP,$/mt,270.0
+monthly,price_nominal,2019-10-01,TSP,$/mt,270.0
+monthly,price_nominal,2019-11-01,TSP,$/mt,264.0
+monthly,price_nominal,2019-12-01,TSP,$/mt,243.3
+monthly,price_nominal,2020-01-01,TSP,$/mt,239.0
+monthly,price_nominal,2020-02-01,TSP,$/mt,245.0
+monthly,price_nominal,2020-03-01,TSP,$/mt,245.0
+monthly,price_nominal,2020-04-01,TSP,$/mt,245.0
+monthly,price_nominal,2020-05-01,TSP,$/mt,243.0
+monthly,price_nominal,2020-06-01,TSP,$/mt,240.0
+monthly,price_nominal,2020-07-01,TSP,$/mt,262.2
+monthly,price_nominal,2020-08-01,TSP,$/mt,276.3
+monthly,price_nominal,2020-09-01,TSP,$/mt,282.5
+monthly,price_nominal,2020-10-01,TSP,$/mt,290.0
+monthly,price_nominal,2020-11-01,TSP,$/mt,292.5
+monthly,price_nominal,2020-12-01,TSP,$/mt,320.0
+monthly,price_nominal,2021-01-01,TSP,$/mt,337.6
+monthly,price_nominal,2021-02-01,TSP,$/mt,453.8
+monthly,price_nominal,2021-03-01,TSP,$/mt,458.0
+monthly,price_nominal,2021-04-01,TSP,$/mt,478.0
+monthly,price_nominal,2021-05-01,TSP,$/mt,527.5
+monthly,price_nominal,2021-06-01,TSP,$/mt,550.0
+monthly,price_nominal,2021-07-01,TSP,$/mt,555.0
+monthly,price_nominal,2021-08-01,TSP,$/mt,555.0
+monthly,price_nominal,2021-09-01,TSP,$/mt,573.8
+monthly,price_nominal,2021-10-01,TSP,$/mt,618.0
+monthly,price_nominal,2021-11-01,TSP,$/mt,665.0
+monthly,price_nominal,2021-12-01,TSP,$/mt,686.7
+monthly,price_nominal,2022-01-01,TSP,$/mt,674.4
+monthly,price_nominal,2022-02-01,TSP,$/mt,680.0
+monthly,price_nominal,2022-03-01,TSP,$/mt,792.5
+monthly,price_nominal,2022-04-01,TSP,$/mt,856.0
+monthly,price_nominal,2022-05-01,TSP,$/mt,827.5
+monthly,price_nominal,2022-06-01,TSP,$/mt,730.1
+monthly,price_nominal,2022-07-01,TSP,$/mt,736.0
+monthly,price_nominal,2022-08-01,TSP,$/mt,703.8
+monthly,price_nominal,2022-09-01,TSP,$/mt,708.0
+monthly,price_nominal,2022-10-01,TSP,$/mt,675.0
+monthly,price_nominal,2022-11-01,TSP,$/mt,625.0
+monthly,price_nominal,2022-12-01,TSP,$/mt,584.4
+monthly,price_nominal,2023-01-01,TSP,$/mt,569.4
+monthly,price_nominal,2023-02-01,TSP,$/mt,547.5
+monthly,price_nominal,2023-03-01,TSP,$/mt,537.5
+monthly,price_nominal,2023-04-01,TSP,$/mt,550.0
+monthly,price_nominal,2023-05-01,TSP,$/mt,485.6
+monthly,price_nominal,2023-06-01,TSP,$/mt,390.0
+monthly,price_nominal,2023-07-01,TSP,$/mt,392.3
+monthly,price_nominal,2023-08-01,TSP,$/mt,450.6
+monthly,price_nominal,2023-09-01,TSP,$/mt,461.5
+monthly,price_nominal,2023-10-01,TSP,$/mt,468.1
+monthly,price_nominal,2023-11-01,TSP,$/mt,462.6
+monthly,price_nominal,2023-12-01,TSP,$/mt,447.5
+monthly,price_nominal,2024-01-01,TSP,$/mt,450.6
+monthly,price_nominal,2024-02-01,TSP,$/mt,454.4
+monthly,price_nominal,2024-03-01,TSP,$/mt,449.0
+monthly,price_nominal,2024-04-01,TSP,$/mt,442.5
+monthly,price_nominal,2024-05-01,TSP,$/mt,434.9
+monthly,price_nominal,2024-06-01,TSP,$/mt,473.8
+monthly,price_nominal,2024-07-01,TSP,$/mt,505.8
+monthly,price_nominal,2024-08-01,TSP,$/mt,507.2
+monthly,price_nominal,2024-09-01,TSP,$/mt,504.4
+monthly,price_nominal,2024-10-01,TSP,$/mt,503.8
+monthly,price_nominal,2024-11-01,TSP,$/mt,491.0
+monthly,price_nominal,2024-12-01,TSP,$/mt,477.5
+monthly,price_nominal,2025-01-01,TSP,$/mt,478.0
+monthly,price_nominal,2025-02-01,TSP,$/mt,480.6
+monthly,price_nominal,2025-03-01,TSP,$/mt,478.5
+monthly,price_nominal,2025-04-01,TSP,$/mt,496.0
+monthly,price_nominal,2025-05-01,TSP,$/mt,541.5
+monthly,price_nominal,2025-06-01,TSP,$/mt,641.3
+monthly,price_nominal,2025-07-01,TSP,$/mt,655.0
+monthly,price_nominal,2025-08-01,TSP,$/mt,662.9
+monthly,price_nominal,2025-09-01,TSP,$/mt,664.4
+monthly,price_nominal,2025-10-01,TSP,$/mt,658.5
+monthly,price_nominal,2025-11-01,TSP,$/mt,636.3
+monthly,price_nominal,2025-12-01,TSP,$/mt,538.5
+monthly,price_nominal,2026-01-01,TSP,$/mt,529.2
+monthly,price_nominal,2026-02-01,TSP,$/mt,536.3
+monthly,price_nominal,2026-03-01,TSP,$/mt,558.1
+monthly,price_nominal,2026-04-01,TSP,$/mt,658.1
+monthly,price_nominal,2026-05-01,TSP,$/mt,713.5
+monthly,price_nominal,2026-06-01,TSP,$/mt,735.6
+monthly,price_nominal,2026-07-01,TSP,$/mt,719.5
+monthly,price_nominal,1960-01-01,Tin,$/mt,2180.0
+monthly,price_nominal,1960-02-01,Tin,$/mt,2180.0
+monthly,price_nominal,1960-03-01,Tin,$/mt,2174.0
+monthly,price_nominal,1960-04-01,Tin,$/mt,2178.0
+monthly,price_nominal,1960-05-01,Tin,$/mt,2163.0
+monthly,price_nominal,1960-06-01,Tin,$/mt,2185.0
+monthly,price_nominal,1960-07-01,Tin,$/mt,2249.0
+monthly,price_nominal,1960-08-01,Tin,$/mt,2205.0
+monthly,price_nominal,1960-09-01,Tin,$/mt,2227.0
+monthly,price_nominal,1960-10-01,Tin,$/mt,2227.0
+monthly,price_nominal,1960-11-01,Tin,$/mt,2205.0
+monthly,price_nominal,1960-12-01,Tin,$/mt,2189.0
+monthly,price_nominal,1961-01-01,Tin,$/mt,2163.0
+monthly,price_nominal,1961-02-01,Tin,$/mt,2187.0
+monthly,price_nominal,1961-03-01,Tin,$/mt,2249.0
+monthly,price_nominal,1961-04-01,Tin,$/mt,2308.0
+monthly,price_nominal,1961-05-01,Tin,$/mt,2377.0
+monthly,price_nominal,1961-06-01,Tin,$/mt,2467.0
+monthly,price_nominal,1961-07-01,Tin,$/mt,2520.0
+monthly,price_nominal,1961-08-01,Tin,$/mt,2606.0
+monthly,price_nominal,1961-09-01,Tin,$/mt,2630.0
+monthly,price_nominal,1961-10-01,Tin,$/mt,2606.0
+monthly,price_nominal,1961-11-01,Tin,$/mt,2668.0
+monthly,price_nominal,1961-12-01,Tin,$/mt,2619.0
+monthly,price_nominal,1962-01-01,Tin,$/mt,2610.0
+monthly,price_nominal,1962-02-01,Tin,$/mt,2624.0
+monthly,price_nominal,1962-03-01,Tin,$/mt,2652.0
+monthly,price_nominal,1962-04-01,Tin,$/mt,2615.0
+monthly,price_nominal,1962-05-01,Tin,$/mt,2533.0
+monthly,price_nominal,1962-06-01,Tin,$/mt,2414.0
+monthly,price_nominal,1962-07-01,Tin,$/mt,2377.0
+monthly,price_nominal,1962-08-01,Tin,$/mt,2350.0
+monthly,price_nominal,1962-09-01,Tin,$/mt,2350.0
+monthly,price_nominal,1962-10-01,Tin,$/mt,2359.0
+monthly,price_nominal,1962-11-01,Tin,$/mt,2407.0
+monthly,price_nominal,1962-12-01,Tin,$/mt,2366.0
+monthly,price_nominal,1963-01-01,Tin,$/mt,2350.0
+monthly,price_nominal,1963-02-01,Tin,$/mt,2350.0
+monthly,price_nominal,1963-03-01,Tin,$/mt,2359.0
+monthly,price_nominal,1963-04-01,Tin,$/mt,2427.0
+monthly,price_nominal,1963-05-01,Tin,$/mt,2496.0
+monthly,price_nominal,1963-06-01,Tin,$/mt,2500.0
+monthly,price_nominal,1963-07-01,Tin,$/mt,2482.0
+monthly,price_nominal,1963-08-01,Tin,$/mt,2496.0
+monthly,price_nominal,1963-09-01,Tin,$/mt,2573.0
+monthly,price_nominal,1963-10-01,Tin,$/mt,2590.0
+monthly,price_nominal,1963-11-01,Tin,$/mt,2687.0
+monthly,price_nominal,1963-12-01,Tin,$/mt,2782.0
+monthly,price_nominal,1964-01-01,Tin,$/mt,2873.0
+monthly,price_nominal,1964-02-01,Tin,$/mt,3060.0
+monthly,price_nominal,1964-03-01,Tin,$/mt,2959.0
+monthly,price_nominal,1964-04-01,Tin,$/mt,2879.0
+monthly,price_nominal,1964-05-01,Tin,$/mt,2910.0
+monthly,price_nominal,1964-06-01,Tin,$/mt,3265.0
+monthly,price_nominal,1964-07-01,Tin,$/mt,3452.0
+monthly,price_nominal,1964-08-01,Tin,$/mt,3512.0
+monthly,price_nominal,1964-09-01,Tin,$/mt,3933.0
+monthly,price_nominal,1964-10-01,Tin,$/mt,4372.0
+monthly,price_nominal,1964-11-01,Tin,$/mt,4105.0
+monthly,price_nominal,1964-12-01,Tin,$/mt,3633.0
+monthly,price_nominal,1965-01-01,Tin,$/mt,3457.0
+monthly,price_nominal,1965-02-01,Tin,$/mt,3391.0
+monthly,price_nominal,1965-03-01,Tin,$/mt,3585.0
+monthly,price_nominal,1965-04-01,Tin,$/mt,3944.0
+monthly,price_nominal,1965-05-01,Tin,$/mt,4215.0
+monthly,price_nominal,1965-06-01,Tin,$/mt,4132.0
+monthly,price_nominal,1965-07-01,Tin,$/mt,3966.0
+monthly,price_nominal,1965-08-01,Tin,$/mt,4092.0
+monthly,price_nominal,1965-09-01,Tin,$/mt,4209.0
+monthly,price_nominal,1965-10-01,Tin,$/mt,4010.0
+monthly,price_nominal,1965-11-01,Tin,$/mt,3821.0
+monthly,price_nominal,1965-12-01,Tin,$/mt,3869.0
+monthly,price_nominal,1966-01-01,Tin,$/mt,3926.0
+monthly,price_nominal,1966-02-01,Tin,$/mt,3878.0
+monthly,price_nominal,1966-03-01,Tin,$/mt,3772.0
+monthly,price_nominal,1966-04-01,Tin,$/mt,3763.0
+monthly,price_nominal,1966-05-01,Tin,$/mt,3688.0
+monthly,price_nominal,1966-06-01,Tin,$/mt,3516.0
+monthly,price_nominal,1966-07-01,Tin,$/mt,3514.0
+monthly,price_nominal,1966-08-01,Tin,$/mt,3428.0
+monthly,price_nominal,1966-09-01,Tin,$/mt,3378.0
+monthly,price_nominal,1966-10-01,Tin,$/mt,3362.0
+monthly,price_nominal,1966-11-01,Tin,$/mt,3320.0
+monthly,price_nominal,1966-12-01,Tin,$/mt,3336.0
+monthly,price_nominal,1967-01-01,Tin,$/mt,3303.0
+monthly,price_nominal,1967-02-01,Tin,$/mt,3309.0
+monthly,price_nominal,1967-03-01,Tin,$/mt,3318.0
+monthly,price_nominal,1967-04-01,Tin,$/mt,3351.0
+monthly,price_nominal,1967-05-01,Tin,$/mt,3358.0
+monthly,price_nominal,1967-06-01,Tin,$/mt,3367.0
+monthly,price_nominal,1967-07-01,Tin,$/mt,3362.0
+monthly,price_nominal,1967-08-01,Tin,$/mt,3292.0
+monthly,price_nominal,1967-09-01,Tin,$/mt,3267.0
+monthly,price_nominal,1967-10-01,Tin,$/mt,3281.0
+monthly,price_nominal,1967-11-01,Tin,$/mt,3298.0
+monthly,price_nominal,1967-12-01,Tin,$/mt,3192.0
+monthly,price_nominal,1968-01-01,Tin,$/mt,3126.0
+monthly,price_nominal,1968-02-01,Tin,$/mt,3111.0
+monthly,price_nominal,1968-03-01,Tin,$/mt,3113.0
+monthly,price_nominal,1968-04-01,Tin,$/mt,3106.0
+monthly,price_nominal,1968-05-01,Tin,$/mt,3084.0
+monthly,price_nominal,1968-06-01,Tin,$/mt,3084.0
+monthly,price_nominal,1968-07-01,Tin,$/mt,3075.0
+monthly,price_nominal,1968-08-01,Tin,$/mt,3062.0
+monthly,price_nominal,1968-09-01,Tin,$/mt,3071.0
+monthly,price_nominal,1968-10-01,Tin,$/mt,3111.0
+monthly,price_nominal,1968-11-01,Tin,$/mt,3320.0
+monthly,price_nominal,1968-12-01,Tin,$/mt,3258.0
+monthly,price_nominal,1969-01-01,Tin,$/mt,3228.0
+monthly,price_nominal,1969-02-01,Tin,$/mt,3245.0
+monthly,price_nominal,1969-03-01,Tin,$/mt,3243.0
+monthly,price_nominal,1969-04-01,Tin,$/mt,3305.0
+monthly,price_nominal,1969-05-01,Tin,$/mt,3355.0
+monthly,price_nominal,1969-06-01,Tin,$/mt,3380.0
+monthly,price_nominal,1969-07-01,Tin,$/mt,3439.0
+monthly,price_nominal,1969-08-01,Tin,$/mt,3470.0
+monthly,price_nominal,1969-09-01,Tin,$/mt,3470.0
+monthly,price_nominal,1969-10-01,Tin,$/mt,3534.0
+monthly,price_nominal,1969-11-01,Tin,$/mt,3642.0
+monthly,price_nominal,1969-12-01,Tin,$/mt,3818.0
+monthly,price_nominal,1970-01-01,Tin,$/mt,3843.0
+monthly,price_nominal,1970-02-01,Tin,$/mt,3768.0
+monthly,price_nominal,1970-03-01,Tin,$/mt,3796.0
+monthly,price_nominal,1970-04-01,Tin,$/mt,3849.0
+monthly,price_nominal,1970-05-01,Tin,$/mt,3737.0
+monthly,price_nominal,1970-06-01,Tin,$/mt,3543.0
+monthly,price_nominal,1970-07-01,Tin,$/mt,3499.0
+monthly,price_nominal,1970-08-01,Tin,$/mt,3620.0
+monthly,price_nominal,1970-09-01,Tin,$/mt,3646.0
+monthly,price_nominal,1970-10-01,Tin,$/mt,3669.0
+monthly,price_nominal,1970-11-01,Tin,$/mt,3616.0
+monthly,price_nominal,1970-12-01,Tin,$/mt,3497.0
+monthly,price_nominal,1971-01-01,Tin,$/mt,3466.0
+monthly,price_nominal,1971-02-01,Tin,$/mt,3464.0
+monthly,price_nominal,1971-03-01,Tin,$/mt,3527.0
+monthly,price_nominal,1971-04-01,Tin,$/mt,3563.0
+monthly,price_nominal,1971-05-01,Tin,$/mt,3521.0
+monthly,price_nominal,1971-06-01,Tin,$/mt,3448.0
+monthly,price_nominal,1971-07-01,Tin,$/mt,3457.0
+monthly,price_nominal,1971-08-01,Tin,$/mt,3479.0
+monthly,price_nominal,1971-09-01,Tin,$/mt,3525.0
+monthly,price_nominal,1971-10-01,Tin,$/mt,3490.0
+monthly,price_nominal,1971-11-01,Tin,$/mt,3534.0
+monthly,price_nominal,1971-12-01,Tin,$/mt,3671.0
+monthly,price_nominal,1972-01-01,Tin,$/mt,3627.0
+monthly,price_nominal,1972-02-01,Tin,$/mt,3631.0
+monthly,price_nominal,1972-03-01,Tin,$/mt,3790.0
+monthly,price_nominal,1972-04-01,Tin,$/mt,3845.0
+monthly,price_nominal,1972-05-01,Tin,$/mt,3766.0
+monthly,price_nominal,1972-06-01,Tin,$/mt,3741.0
+monthly,price_nominal,1972-07-01,Tin,$/mt,3732.0
+monthly,price_nominal,1972-08-01,Tin,$/mt,3755.0
+monthly,price_nominal,1972-09-01,Tin,$/mt,3803.0
+monthly,price_nominal,1972-10-01,Tin,$/mt,3759.0
+monthly,price_nominal,1972-11-01,Tin,$/mt,3702.0
+monthly,price_nominal,1972-12-01,Tin,$/mt,3730.0
+monthly,price_nominal,1973-01-01,Tin,$/mt,3790.0
+monthly,price_nominal,1973-02-01,Tin,$/mt,4028.0
+monthly,price_nominal,1973-03-01,Tin,$/mt,4288.0
+monthly,price_nominal,1973-04-01,Tin,$/mt,4270.0
+monthly,price_nominal,1973-05-01,Tin,$/mt,4348.0
+monthly,price_nominal,1973-06-01,Tin,$/mt,4531.0
+monthly,price_nominal,1973-07-01,Tin,$/mt,4963.0
+monthly,price_nominal,1973-08-01,Tin,$/mt,5005.0
+monthly,price_nominal,1973-09-01,Tin,$/mt,5011.0
+monthly,price_nominal,1973-10-01,Tin,$/mt,5359.0
+monthly,price_nominal,1973-11-01,Tin,$/mt,5573.0
+monthly,price_nominal,1973-12-01,Tin,$/mt,6462.0
+monthly,price_nominal,1974-01-01,Tin,$/mt,6504.0
+monthly,price_nominal,1974-02-01,Tin,$/mt,7419.0
+monthly,price_nominal,1974-03-01,Tin,$/mt,8219.0
+monthly,price_nominal,1974-04-01,Tin,$/mt,9207.0
+monthly,price_nominal,1974-05-01,Tin,$/mt,9306.0
+monthly,price_nominal,1974-06-01,Tin,$/mt,9041.0
+monthly,price_nominal,1974-07-01,Tin,$/mt,8547.0
+monthly,price_nominal,1974-08-01,Tin,$/mt,8788.0
+monthly,price_nominal,1974-09-01,Tin,$/mt,9167.0
+monthly,price_nominal,1974-10-01,Tin,$/mt,7410.0
+monthly,price_nominal,1974-11-01,Tin,$/mt,7403.0
+monthly,price_nominal,1974-12-01,Tin,$/mt,7203.0
+monthly,price_nominal,1975-01-01,Tin,$/mt,7677.0
+monthly,price_nominal,1975-02-01,Tin,$/mt,7557.0
+monthly,price_nominal,1975-03-01,Tin,$/mt,7383.0
+monthly,price_nominal,1975-04-01,Tin,$/mt,7130.0
+monthly,price_nominal,1975-05-01,Tin,$/mt,6898.0
+monthly,price_nominal,1975-06-01,Tin,$/mt,6927.0
+monthly,price_nominal,1975-07-01,Tin,$/mt,6810.0
+monthly,price_nominal,1975-08-01,Tin,$/mt,6775.0
+monthly,price_nominal,1975-09-01,Tin,$/mt,6559.0
+monthly,price_nominal,1975-10-01,Tin,$/mt,6347.0
+monthly,price_nominal,1975-11-01,Tin,$/mt,6281.0
+monthly,price_nominal,1975-12-01,Tin,$/mt,6175.0
+monthly,price_nominal,1976-01-01,Tin,$/mt,6241.0
+monthly,price_nominal,1976-02-01,Tin,$/mt,6508.0
+monthly,price_nominal,1976-03-01,Tin,$/mt,6903.0
+monthly,price_nominal,1976-04-01,Tin,$/mt,7123.0
+monthly,price_nominal,1976-05-01,Tin,$/mt,7449.0
+monthly,price_nominal,1976-06-01,Tin,$/mt,7767.0
+monthly,price_nominal,1976-07-01,Tin,$/mt,8497.0
+monthly,price_nominal,1976-08-01,Tin,$/mt,8084.0
+monthly,price_nominal,1976-09-01,Tin,$/mt,7961.0
+monthly,price_nominal,1976-10-01,Tin,$/mt,7972.0
+monthly,price_nominal,1976-11-01,Tin,$/mt,8122.0
+monthly,price_nominal,1976-12-01,Tin,$/mt,8400.0
+monthly,price_nominal,1977-01-01,Tin,$/mt,9487.0
+monthly,price_nominal,1977-02-01,Tin,$/mt,10227.0
+monthly,price_nominal,1977-03-01,Tin,$/mt,10373.0
+monthly,price_nominal,1977-04-01,Tin,$/mt,9597.0
+monthly,price_nominal,1977-05-01,Tin,$/mt,9844.0
+monthly,price_nominal,1977-06-01,Tin,$/mt,9628.0
+monthly,price_nominal,1977-07-01,Tin,$/mt,10417.0
+monthly,price_nominal,1977-08-01,Tin,$/mt,11310.0
+monthly,price_nominal,1977-09-01,Tin,$/mt,11158.0
+monthly,price_nominal,1977-10-01,Tin,$/mt,12154.0
+monthly,price_nominal,1977-11-01,Tin,$/mt,12677.0
+monthly,price_nominal,1977-12-01,Tin,$/mt,12785.0
+monthly,price_nominal,1978-01-01,Tin,$/mt,12121.0
+monthly,price_nominal,1978-02-01,Tin,$/mt,12150.0
+monthly,price_nominal,1978-03-01,Tin,$/mt,11422.0
+monthly,price_nominal,1978-04-01,Tin,$/mt,11006.0
+monthly,price_nominal,1978-05-01,Tin,$/mt,11704.0
+monthly,price_nominal,1978-06-01,Tin,$/mt,12357.0
+monthly,price_nominal,1978-07-01,Tin,$/mt,12414.0
+monthly,price_nominal,1978-08-01,Tin,$/mt,12995.0
+monthly,price_nominal,1978-09-01,Tin,$/mt,13889.0
+monthly,price_nominal,1978-10-01,Tin,$/mt,15256.0
+monthly,price_nominal,1978-11-01,Tin,$/mt,15036.0
+monthly,price_nominal,1978-12-01,Tin,$/mt,14154.0
+monthly,price_nominal,1979-01-01,Tin,$/mt,13854.0
+monthly,price_nominal,1979-02-01,Tin,$/mt,14526.0
+monthly,price_nominal,1979-03-01,Tin,$/mt,15022.0
+monthly,price_nominal,1979-04-01,Tin,$/mt,15137.0
+monthly,price_nominal,1979-05-01,Tin,$/mt,15362.0
+monthly,price_nominal,1979-06-01,Tin,$/mt,16136.0
+monthly,price_nominal,1979-07-01,Tin,$/mt,15781.0
+monthly,price_nominal,1979-08-01,Tin,$/mt,14793.0
+monthly,price_nominal,1979-09-01,Tin,$/mt,15399.0
+monthly,price_nominal,1979-10-01,Tin,$/mt,16012.0
+monthly,price_nominal,1979-11-01,Tin,$/mt,16361.0
+monthly,price_nominal,1979-12-01,Tin,$/mt,16987.0
+monthly,price_nominal,1980-01-01,Tin,$/mt,17013.0
+monthly,price_nominal,1980-02-01,Tin,$/mt,17100.0
+monthly,price_nominal,1980-03-01,Tin,$/mt,17470.0
+monthly,price_nominal,1980-04-01,Tin,$/mt,17017.0
+monthly,price_nominal,1980-05-01,Tin,$/mt,17042.0
+monthly,price_nominal,1980-06-01,Tin,$/mt,17224.0
+monthly,price_nominal,1980-07-01,Tin,$/mt,17091.0
+monthly,price_nominal,1980-08-01,Tin,$/mt,17018.0
+monthly,price_nominal,1980-09-01,Tin,$/mt,17308.0
+monthly,price_nominal,1980-10-01,Tin,$/mt,16692.0
+monthly,price_nominal,1980-11-01,Tin,$/mt,15616.0
+monthly,price_nominal,1980-12-01,Tin,$/mt,14707.0
+monthly,price_nominal,1981-01-01,Tin,$/mt,14333.0
+monthly,price_nominal,1981-02-01,Tin,$/mt,13633.0
+monthly,price_nominal,1981-03-01,Tin,$/mt,13633.0
+monthly,price_nominal,1981-04-01,Tin,$/mt,13365.0
+monthly,price_nominal,1981-05-01,Tin,$/mt,12664.0
+monthly,price_nominal,1981-06-01,Tin,$/mt,12604.0
+monthly,price_nominal,1981-07-01,Tin,$/mt,13358.0
+monthly,price_nominal,1981-08-01,Tin,$/mt,14485.0
+monthly,price_nominal,1981-09-01,Tin,$/mt,14935.0
+monthly,price_nominal,1981-10-01,Tin,$/mt,15113.0
+monthly,price_nominal,1981-11-01,Tin,$/mt,15836.0
+monthly,price_nominal,1981-12-01,Tin,$/mt,15952.0
+monthly,price_nominal,1982-01-01,Tin,$/mt,16133.0
+monthly,price_nominal,1982-02-01,Tin,$/mt,15993.0
+monthly,price_nominal,1982-03-01,Tin,$/mt,12766.0
+monthly,price_nominal,1982-04-01,Tin,$/mt,12618.0
+monthly,price_nominal,1982-05-01,Tin,$/mt,12736.0
+monthly,price_nominal,1982-06-01,Tin,$/mt,11087.0
+monthly,price_nominal,1982-07-01,Tin,$/mt,11317.0
+monthly,price_nominal,1982-08-01,Tin,$/mt,12196.0
+monthly,price_nominal,1982-09-01,Tin,$/mt,12676.0
+monthly,price_nominal,1982-10-01,Tin,$/mt,12414.0
+monthly,price_nominal,1982-11-01,Tin,$/mt,11982.0
+monthly,price_nominal,1982-12-01,Tin,$/mt,11993.0
+monthly,price_nominal,1983-01-01,Tin,$/mt,12083.0
+monthly,price_nominal,1983-02-01,Tin,$/mt,13034.0
+monthly,price_nominal,1983-03-01,Tin,$/mt,13426.0
+monthly,price_nominal,1983-04-01,Tin,$/mt,13793.0
+monthly,price_nominal,1983-05-01,Tin,$/mt,13523.0
+monthly,price_nominal,1983-06-01,Tin,$/mt,13354.0
+monthly,price_nominal,1983-07-01,Tin,$/mt,13193.0
+monthly,price_nominal,1983-08-01,Tin,$/mt,12826.0
+monthly,price_nominal,1983-09-01,Tin,$/mt,12755.0
+monthly,price_nominal,1983-10-01,Tin,$/mt,12751.0
+monthly,price_nominal,1983-11-01,Tin,$/mt,12773.0
+monthly,price_nominal,1983-12-01,Tin,$/mt,12346.0
+monthly,price_nominal,1984-01-01,Tin,$/mt,12118.0
+monthly,price_nominal,1984-02-01,Tin,$/mt,12298.0
+monthly,price_nominal,1984-03-01,Tin,$/mt,12406.0
+monthly,price_nominal,1984-04-01,Tin,$/mt,12445.0
+monthly,price_nominal,1984-05-01,Tin,$/mt,12583.0
+monthly,price_nominal,1984-06-01,Tin,$/mt,12662.0
+monthly,price_nominal,1984-07-01,Tin,$/mt,12439.0
+monthly,price_nominal,1984-08-01,Tin,$/mt,12302.0
+monthly,price_nominal,1984-09-01,Tin,$/mt,12091.0
+monthly,price_nominal,1984-10-01,Tin,$/mt,11745.0
+monthly,price_nominal,1984-11-01,Tin,$/mt,11991.0
+monthly,price_nominal,1984-12-01,Tin,$/mt,11722.0
+monthly,price_nominal,1985-01-01,Tin,$/mt,11073.0
+monthly,price_nominal,1985-02-01,Tin,$/mt,10946.0
+monthly,price_nominal,1985-03-01,Tin,$/mt,11211.0
+monthly,price_nominal,1985-04-01,Tin,$/mt,11806.0
+monthly,price_nominal,1985-05-01,Tin,$/mt,11910.0
+monthly,price_nominal,1985-06-01,Tin,$/mt,12386.0
+monthly,price_nominal,1985-07-01,Tin,$/mt,12756.0
+monthly,price_nominal,1985-08-01,Tin,$/mt,12647.0
+monthly,price_nominal,1985-09-01,Tin,$/mt,12325.0
+monthly,price_nominal,1985-10-01,Tin,$/mt,12391.0
+monthly,price_nominal,1985-11-01,Tin,$/mt,9903.0
+monthly,price_nominal,1985-12-01,Tin,$/mt,9114.0
+monthly,price_nominal,1986-01-01,Tin,$/mt,7910.0
+monthly,price_nominal,1986-02-01,Tin,$/mt,7923.0
+monthly,price_nominal,1986-03-01,Tin,$/mt,7314.0
+monthly,price_nominal,1986-04-01,Tin,$/mt,5686.0
+monthly,price_nominal,1986-05-01,Tin,$/mt,5474.0
+monthly,price_nominal,1986-06-01,Tin,$/mt,5378.0
+monthly,price_nominal,1986-07-01,Tin,$/mt,5387.0
+monthly,price_nominal,1986-08-01,Tin,$/mt,5404.0
+monthly,price_nominal,1986-09-01,Tin,$/mt,5397.0
+monthly,price_nominal,1986-10-01,Tin,$/mt,5543.0
+monthly,price_nominal,1986-11-01,Tin,$/mt,6092.0
+monthly,price_nominal,1986-12-01,Tin,$/mt,6428.0
+monthly,price_nominal,1987-01-01,Tin,$/mt,6713.0
+monthly,price_nominal,1987-02-01,Tin,$/mt,6688.0
+monthly,price_nominal,1987-03-01,Tin,$/mt,6632.0
+monthly,price_nominal,1987-04-01,Tin,$/mt,6700.0
+monthly,price_nominal,1987-05-01,Tin,$/mt,6747.0
+monthly,price_nominal,1987-06-01,Tin,$/mt,6610.0
+monthly,price_nominal,1987-07-01,Tin,$/mt,6405.0
+monthly,price_nominal,1987-08-01,Tin,$/mt,6556.0
+monthly,price_nominal,1987-09-01,Tin,$/mt,6406.0
+monthly,price_nominal,1987-10-01,Tin,$/mt,6764.0
+monthly,price_nominal,1987-11-01,Tin,$/mt,6927.0
+monthly,price_nominal,1987-12-01,Tin,$/mt,6829.0
+monthly,price_nominal,1988-01-01,Tin,$/mt,6808.0
+monthly,price_nominal,1988-02-01,Tin,$/mt,6690.0
+monthly,price_nominal,1988-03-01,Tin,$/mt,6773.0
+monthly,price_nominal,1988-04-01,Tin,$/mt,6753.0
+monthly,price_nominal,1988-05-01,Tin,$/mt,6778.0
+monthly,price_nominal,1988-06-01,Tin,$/mt,7036.0
+monthly,price_nominal,1988-07-01,Tin,$/mt,7149.0
+monthly,price_nominal,1988-08-01,Tin,$/mt,7323.0
+monthly,price_nominal,1988-09-01,Tin,$/mt,7409.0
+monthly,price_nominal,1988-10-01,Tin,$/mt,7253.0
+monthly,price_nominal,1988-11-01,Tin,$/mt,7312.0
+monthly,price_nominal,1988-12-01,Tin,$/mt,7337.0
+monthly,price_nominal,1989-01-01,Tin,$/mt,7410.0
+monthly,price_nominal,1989-02-01,Tin,$/mt,7874.0
+monthly,price_nominal,1989-03-01,Tin,$/mt,8761.0
+monthly,price_nominal,1989-04-01,Tin,$/mt,10196.0
+monthly,price_nominal,1989-05-01,Tin,$/mt,10144.0
+monthly,price_nominal,1989-06-01,Tin,$/mt,9936.0
+monthly,price_nominal,1989-07-01,Tin,$/mt,9605.0
+monthly,price_nominal,1989-08-01,Tin,$/mt,8716.0
+monthly,price_nominal,1989-09-01,Tin,$/mt,8270.0
+monthly,price_nominal,1989-10-01,Tin,$/mt,7922.0
+monthly,price_nominal,1989-11-01,Tin,$/mt,6837.0
+monthly,price_nominal,1989-12-01,Tin,$/mt,6744.0
+monthly,price_nominal,1990-01-01,Tin,$/mt,6592.0
+monthly,price_nominal,1990-02-01,Tin,$/mt,6156.0
+monthly,price_nominal,1990-03-01,Tin,$/mt,6271.0
+monthly,price_nominal,1990-04-01,Tin,$/mt,6391.0
+monthly,price_nominal,1990-05-01,Tin,$/mt,6325.0
+monthly,price_nominal,1990-06-01,Tin,$/mt,6096.0
+monthly,price_nominal,1990-07-01,Tin,$/mt,5924.0
+monthly,price_nominal,1990-08-01,Tin,$/mt,5905.0
+monthly,price_nominal,1990-09-01,Tin,$/mt,5707.0
+monthly,price_nominal,1990-10-01,Tin,$/mt,6061.0
+monthly,price_nominal,1990-11-01,Tin,$/mt,5981.0
+monthly,price_nominal,1990-12-01,Tin,$/mt,5615.0
+monthly,price_nominal,1991-01-01,Tin,$/mt,5623.0
+monthly,price_nominal,1991-02-01,Tin,$/mt,5584.0
+monthly,price_nominal,1991-03-01,Tin,$/mt,5517.0
+monthly,price_nominal,1991-04-01,Tin,$/mt,5560.0
+monthly,price_nominal,1991-05-01,Tin,$/mt,5702.0
+monthly,price_nominal,1991-06-01,Tin,$/mt,5711.0
+monthly,price_nominal,1991-07-01,Tin,$/mt,5670.0
+monthly,price_nominal,1991-08-01,Tin,$/mt,5639.0
+monthly,price_nominal,1991-09-01,Tin,$/mt,5570.0
+monthly,price_nominal,1991-10-01,Tin,$/mt,5550.0
+monthly,price_nominal,1991-11-01,Tin,$/mt,5506.0
+monthly,price_nominal,1991-12-01,Tin,$/mt,5510.0
+monthly,price_nominal,1992-01-01,Tin,$/mt,5477.0
+monthly,price_nominal,1992-02-01,Tin,$/mt,5616.0
+monthly,price_nominal,1992-03-01,Tin,$/mt,5632.0
+monthly,price_nominal,1992-04-01,Tin,$/mt,5839.0
+monthly,price_nominal,1992-05-01,Tin,$/mt,6121.0
+monthly,price_nominal,1992-06-01,Tin,$/mt,6619.0
+monthly,price_nominal,1992-07-01,Tin,$/mt,6989.0
+monthly,price_nominal,1992-08-01,Tin,$/mt,6780.0
+monthly,price_nominal,1992-09-01,Tin,$/mt,6643.0
+monthly,price_nominal,1992-10-01,Tin,$/mt,6017.0
+monthly,price_nominal,1992-11-01,Tin,$/mt,5723.0
+monthly,price_nominal,1992-12-01,Tin,$/mt,5756.0
+monthly,price_nominal,1993-01-01,Tin,$/mt,5901.0
+monthly,price_nominal,1993-02-01,Tin,$/mt,5791.0
+monthly,price_nominal,1993-03-01,Tin,$/mt,5659.0
+monthly,price_nominal,1993-04-01,Tin,$/mt,5591.0
+monthly,price_nominal,1993-05-01,Tin,$/mt,5504.0
+monthly,price_nominal,1993-06-01,Tin,$/mt,5113.0
+monthly,price_nominal,1993-07-01,Tin,$/mt,4973.0
+monthly,price_nominal,1993-08-01,Tin,$/mt,4809.0
+monthly,price_nominal,1993-09-01,Tin,$/mt,4494.0
+monthly,price_nominal,1993-10-01,Tin,$/mt,4681.0
+monthly,price_nominal,1993-11-01,Tin,$/mt,4641.0
+monthly,price_nominal,1993-12-01,Tin,$/mt,4778.0
+monthly,price_nominal,1994-01-01,Tin,$/mt,4943.0
+monthly,price_nominal,1994-02-01,Tin,$/mt,5443.0
+monthly,price_nominal,1994-03-01,Tin,$/mt,5405.0
+monthly,price_nominal,1994-04-01,Tin,$/mt,5386.0
+monthly,price_nominal,1994-05-01,Tin,$/mt,5504.0
+monthly,price_nominal,1994-06-01,Tin,$/mt,5509.0
+monthly,price_nominal,1994-07-01,Tin,$/mt,5311.0
+monthly,price_nominal,1994-08-01,Tin,$/mt,5162.0
+monthly,price_nominal,1994-09-01,Tin,$/mt,5321.0
+monthly,price_nominal,1994-10-01,Tin,$/mt,5474.0
+monthly,price_nominal,1994-11-01,Tin,$/mt,6161.0
+monthly,price_nominal,1994-12-01,Tin,$/mt,5947.0
+monthly,price_nominal,1995-01-01,Tin,$/mt,6199.0
+monthly,price_nominal,1995-02-01,Tin,$/mt,5478.0
+monthly,price_nominal,1995-03-01,Tin,$/mt,5532.0
+monthly,price_nominal,1995-04-01,Tin,$/mt,5872.0
+monthly,price_nominal,1995-05-01,Tin,$/mt,5927.0
+monthly,price_nominal,1995-06-01,Tin,$/mt,6671.0
+monthly,price_nominal,1995-07-01,Tin,$/mt,6669.0
+monthly,price_nominal,1995-08-01,Tin,$/mt,6992.0
+monthly,price_nominal,1995-09-01,Tin,$/mt,6328.0
+monthly,price_nominal,1995-10-01,Tin,$/mt,6221.0
+monthly,price_nominal,1995-11-01,Tin,$/mt,6387.0
+monthly,price_nominal,1995-12-01,Tin,$/mt,6290.0
+monthly,price_nominal,1996-01-01,Tin,$/mt,6272.0
+monthly,price_nominal,1996-02-01,Tin,$/mt,6196.0
+monthly,price_nominal,1996-03-01,Tin,$/mt,6196.0
+monthly,price_nominal,1996-04-01,Tin,$/mt,6481.0
+monthly,price_nominal,1996-05-01,Tin,$/mt,6412.0
+monthly,price_nominal,1996-06-01,Tin,$/mt,6192.0
+monthly,price_nominal,1996-07-01,Tin,$/mt,6250.0
+monthly,price_nominal,1996-08-01,Tin,$/mt,6110.0
+monthly,price_nominal,1996-09-01,Tin,$/mt,6102.0
+monthly,price_nominal,1996-10-01,Tin,$/mt,5942.0
+monthly,price_nominal,1996-11-01,Tin,$/mt,5992.0
+monthly,price_nominal,1996-12-01,Tin,$/mt,5836.0
+monthly,price_nominal,1997-01-01,Tin,$/mt,5878.0
+monthly,price_nominal,1997-02-01,Tin,$/mt,5883.0
+monthly,price_nominal,1997-03-01,Tin,$/mt,5909.0
+monthly,price_nominal,1997-04-01,Tin,$/mt,5713.0
+monthly,price_nominal,1997-05-01,Tin,$/mt,5711.0
+monthly,price_nominal,1997-06-01,Tin,$/mt,5566.0
+monthly,price_nominal,1997-07-01,Tin,$/mt,5443.0
+monthly,price_nominal,1997-08-01,Tin,$/mt,5428.0
+monthly,price_nominal,1997-09-01,Tin,$/mt,5496.0
+monthly,price_nominal,1997-10-01,Tin,$/mt,5561.0
+monthly,price_nominal,1997-11-01,Tin,$/mt,5658.0
+monthly,price_nominal,1997-12-01,Tin,$/mt,5514.0
+monthly,price_nominal,1998-01-01,Tin,$/mt,5206.0
+monthly,price_nominal,1998-02-01,Tin,$/mt,5243.0
+monthly,price_nominal,1998-03-01,Tin,$/mt,5477.0
+monthly,price_nominal,1998-04-01,Tin,$/mt,5715.0
+monthly,price_nominal,1998-05-01,Tin,$/mt,5875.0
+monthly,price_nominal,1998-06-01,Tin,$/mt,5970.0
+monthly,price_nominal,1998-07-01,Tin,$/mt,5654.0
+monthly,price_nominal,1998-08-01,Tin,$/mt,5692.0
+monthly,price_nominal,1998-09-01,Tin,$/mt,5486.0
+monthly,price_nominal,1998-10-01,Tin,$/mt,5432.0
+monthly,price_nominal,1998-11-01,Tin,$/mt,5478.0
+monthly,price_nominal,1998-12-01,Tin,$/mt,5258.0
+monthly,price_nominal,1999-01-01,Tin,$/mt,5110.0
+monthly,price_nominal,1999-02-01,Tin,$/mt,5269.0
+monthly,price_nominal,1999-03-01,Tin,$/mt,5360.0
+monthly,price_nominal,1999-04-01,Tin,$/mt,5393.0
+monthly,price_nominal,1999-05-01,Tin,$/mt,5649.0
+monthly,price_nominal,1999-06-01,Tin,$/mt,5266.0
+monthly,price_nominal,1999-07-01,Tin,$/mt,5230.0
+monthly,price_nominal,1999-08-01,Tin,$/mt,5230.0
+monthly,price_nominal,1999-09-01,Tin,$/mt,5343.0
+monthly,price_nominal,1999-10-01,Tin,$/mt,5431.0
+monthly,price_nominal,1999-11-01,Tin,$/mt,5842.0
+monthly,price_nominal,1999-12-01,Tin,$/mt,5721.0
+monthly,price_nominal,2000-01-01,Tin,$/mt,5928.0
+monthly,price_nominal,2000-02-01,Tin,$/mt,5642.0
+monthly,price_nominal,2000-03-01,Tin,$/mt,5458.0
+monthly,price_nominal,2000-04-01,Tin,$/mt,5384.0
+monthly,price_nominal,2000-05-01,Tin,$/mt,5451.0
+monthly,price_nominal,2000-06-01,Tin,$/mt,5457.0
+monthly,price_nominal,2000-07-01,Tin,$/mt,5344.0
+monthly,price_nominal,2000-08-01,Tin,$/mt,5305.0
+monthly,price_nominal,2000-09-01,Tin,$/mt,5474.0
+monthly,price_nominal,2000-10-01,Tin,$/mt,5282.0
+monthly,price_nominal,2000-11-01,Tin,$/mt,5270.0
+monthly,price_nominal,2000-12-01,Tin,$/mt,5234.0
+monthly,price_nominal,2001-01-01,Tin,$/mt,5171.0
+monthly,price_nominal,2001-02-01,Tin,$/mt,5122.0
+monthly,price_nominal,2001-03-01,Tin,$/mt,5046.0
+monthly,price_nominal,2001-04-01,Tin,$/mt,4949.0
+monthly,price_nominal,2001-05-01,Tin,$/mt,4945.0
+monthly,price_nominal,2001-06-01,Tin,$/mt,4828.0
+monthly,price_nominal,2001-07-01,Tin,$/mt,4351.0
+monthly,price_nominal,2001-08-01,Tin,$/mt,3896.0
+monthly,price_nominal,2001-09-01,Tin,$/mt,3695.0
+monthly,price_nominal,2001-10-01,Tin,$/mt,3751.0
+monthly,price_nominal,2001-11-01,Tin,$/mt,4042.0
+monthly,price_nominal,2001-12-01,Tin,$/mt,4019.0
+monthly,price_nominal,2002-01-01,Tin,$/mt,3862.0
+monthly,price_nominal,2002-02-01,Tin,$/mt,3731.0
+monthly,price_nominal,2002-03-01,Tin,$/mt,3843.0
+monthly,price_nominal,2002-04-01,Tin,$/mt,4024.0
+monthly,price_nominal,2002-05-01,Tin,$/mt,4150.0
+monthly,price_nominal,2002-06-01,Tin,$/mt,4286.0
+monthly,price_nominal,2002-07-01,Tin,$/mt,4331.0
+monthly,price_nominal,2002-08-01,Tin,$/mt,3834.0
+monthly,price_nominal,2002-09-01,Tin,$/mt,3957.0
+monthly,price_nominal,2002-10-01,Tin,$/mt,4242.0
+monthly,price_nominal,2002-11-01,Tin,$/mt,4230.0
+monthly,price_nominal,2002-12-01,Tin,$/mt,4237.0
+monthly,price_nominal,2003-01-01,Tin,$/mt,4436.0
+monthly,price_nominal,2003-02-01,Tin,$/mt,4571.0
+monthly,price_nominal,2003-03-01,Tin,$/mt,4605.0
+monthly,price_nominal,2003-04-01,Tin,$/mt,4566.0
+monthly,price_nominal,2003-05-01,Tin,$/mt,4737.0
+monthly,price_nominal,2003-06-01,Tin,$/mt,4695.0
+monthly,price_nominal,2003-07-01,Tin,$/mt,4739.0
+monthly,price_nominal,2003-08-01,Tin,$/mt,4823.0
+monthly,price_nominal,2003-09-01,Tin,$/mt,4912.0
+monthly,price_nominal,2003-10-01,Tin,$/mt,5237.0
+monthly,price_nominal,2003-11-01,Tin,$/mt,5363.0
+monthly,price_nominal,2003-12-01,Tin,$/mt,6058.0
+monthly,price_nominal,2004-01-01,Tin,$/mt,6485.0
+monthly,price_nominal,2004-02-01,Tin,$/mt,6673.0
+monthly,price_nominal,2004-03-01,Tin,$/mt,7620.0
+monthly,price_nominal,2004-04-01,Tin,$/mt,8956.0
+monthly,price_nominal,2004-05-01,Tin,$/mt,9459.0
+monthly,price_nominal,2004-06-01,Tin,$/mt,9205.0
+monthly,price_nominal,2004-07-01,Tin,$/mt,9044.0
+monthly,price_nominal,2004-08-01,Tin,$/mt,9022.0
+monthly,price_nominal,2004-09-01,Tin,$/mt,9020.0
+monthly,price_nominal,2004-10-01,Tin,$/mt,9045.0
+monthly,price_nominal,2004-11-01,Tin,$/mt,9070.0
+monthly,price_nominal,2004-12-01,Tin,$/mt,8554.0
+monthly,price_nominal,2005-01-01,Tin,$/mt,7736.0
+monthly,price_nominal,2005-02-01,Tin,$/mt,8089.0
+monthly,price_nominal,2005-03-01,Tin,$/mt,8407.0
+monthly,price_nominal,2005-04-01,Tin,$/mt,8144.0
+monthly,price_nominal,2005-05-01,Tin,$/mt,8125.0
+monthly,price_nominal,2005-06-01,Tin,$/mt,7619.0
+monthly,price_nominal,2005-07-01,Tin,$/mt,7169.0
+monthly,price_nominal,2005-08-01,Tin,$/mt,7189.0
+monthly,price_nominal,2005-09-01,Tin,$/mt,6784.0
+monthly,price_nominal,2005-10-01,Tin,$/mt,6423.0
+monthly,price_nominal,2005-11-01,Tin,$/mt,6160.0
+monthly,price_nominal,2005-12-01,Tin,$/mt,6714.0
+monthly,price_nominal,2006-01-01,Tin,$/mt,7051.0
+monthly,price_nominal,2006-02-01,Tin,$/mt,7826.0
+monthly,price_nominal,2006-03-01,Tin,$/mt,7940.0
+monthly,price_nominal,2006-04-01,Tin,$/mt,8853.0
+monthly,price_nominal,2006-05-01,Tin,$/mt,8837.0
+monthly,price_nominal,2006-06-01,Tin,$/mt,7896.0
+monthly,price_nominal,2006-07-01,Tin,$/mt,8419.0
+monthly,price_nominal,2006-08-01,Tin,$/mt,8502.0
+monthly,price_nominal,2006-09-01,Tin,$/mt,9039.0
+monthly,price_nominal,2006-10-01,Tin,$/mt,9768.0
+monthly,price_nominal,2006-11-01,Tin,$/mt,10079.0
+monthly,price_nominal,2006-12-01,Tin,$/mt,11159.0
+monthly,price_nominal,2007-01-01,Tin,$/mt,11362.0
+monthly,price_nominal,2007-02-01,Tin,$/mt,12933.0
+monthly,price_nominal,2007-03-01,Tin,$/mt,13893.0
+monthly,price_nominal,2007-04-01,Tin,$/mt,14053.0
+monthly,price_nominal,2007-05-01,Tin,$/mt,14140.0
+monthly,price_nominal,2007-06-01,Tin,$/mt,14100.0
+monthly,price_nominal,2007-07-01,Tin,$/mt,14738.0
+monthly,price_nominal,2007-08-01,Tin,$/mt,15174.0
+monthly,price_nominal,2007-09-01,Tin,$/mt,15023.0
+monthly,price_nominal,2007-10-01,Tin,$/mt,16071.0
+monthly,price_nominal,2007-11-01,Tin,$/mt,16692.0
+monthly,price_nominal,2007-12-01,Tin,$/mt,16263.0
+monthly,price_nominal,2008-01-01,Tin,$/mt,16337.0
+monthly,price_nominal,2008-02-01,Tin,$/mt,17210.0
+monthly,price_nominal,2008-03-01,Tin,$/mt,19804.0
+monthly,price_nominal,2008-04-01,Tin,$/mt,21659.0
+monthly,price_nominal,2008-05-01,Tin,$/mt,24062.0
+monthly,price_nominal,2008-06-01,Tin,$/mt,22229.0
+monthly,price_nominal,2008-07-01,Tin,$/mt,23139.0
+monthly,price_nominal,2008-08-01,Tin,$/mt,20026.0
+monthly,price_nominal,2008-09-01,Tin,$/mt,18369.0
+monthly,price_nominal,2008-10-01,Tin,$/mt,14402.0
+monthly,price_nominal,2008-11-01,Tin,$/mt,13644.0
+monthly,price_nominal,2008-12-01,Tin,$/mt,11240.0
+monthly,price_nominal,2009-01-01,Tin,$/mt,11373.0
+monthly,price_nominal,2009-02-01,Tin,$/mt,11039.0
+monthly,price_nominal,2009-03-01,Tin,$/mt,10676.0
+monthly,price_nominal,2009-04-01,Tin,$/mt,11744.0
+monthly,price_nominal,2009-05-01,Tin,$/mt,13793.0
+monthly,price_nominal,2009-06-01,Tin,$/mt,14986.0
+monthly,price_nominal,2009-07-01,Tin,$/mt,14039.0
+monthly,price_nominal,2009-08-01,Tin,$/mt,14870.0
+monthly,price_nominal,2009-09-01,Tin,$/mt,14869.0
+monthly,price_nominal,2009-10-01,Tin,$/mt,15009.0
+monthly,price_nominal,2009-11-01,Tin,$/mt,14942.0
+monthly,price_nominal,2009-12-01,Tin,$/mt,15547.0
+monthly,price_nominal,2010-01-01,Tin,$/mt,17715.0
+monthly,price_nominal,2010-02-01,Tin,$/mt,16362.0
+monthly,price_nominal,2010-03-01,Tin,$/mt,17549.0
+monthly,price_nominal,2010-04-01,Tin,$/mt,18684.0
+monthly,price_nominal,2010-05-01,Tin,$/mt,17566.0
+monthly,price_nominal,2010-06-01,Tin,$/mt,17320.0
+monthly,price_nominal,2010-07-01,Tin,$/mt,18191.0
+monthly,price_nominal,2010-08-01,Tin,$/mt,20755.0
+monthly,price_nominal,2010-09-01,Tin,$/mt,22701.0
+monthly,price_nominal,2010-10-01,Tin,$/mt,26343.0
+monthly,price_nominal,2010-11-01,Tin,$/mt,25519.0
+monthly,price_nominal,2010-12-01,Tin,$/mt,26163.0
+monthly,price_nominal,2011-01-01,Tin,$/mt,27465.0
+monthly,price_nominal,2011-02-01,Tin,$/mt,31526.0
+monthly,price_nominal,2011-03-01,Tin,$/mt,30591.0
+monthly,price_nominal,2011-04-01,Tin,$/mt,32363.0
+monthly,price_nominal,2011-05-01,Tin,$/mt,28676.0
+monthly,price_nominal,2011-06-01,Tin,$/mt,25520.0
+monthly,price_nominal,2011-07-01,Tin,$/mt,27398.0
+monthly,price_nominal,2011-08-01,Tin,$/mt,24042.0
+monthly,price_nominal,2011-09-01,Tin,$/mt,22527.0
+monthly,price_nominal,2011-10-01,Tin,$/mt,21869.0
+monthly,price_nominal,2011-11-01,Tin,$/mt,21292.0
+monthly,price_nominal,2011-12-01,Tin,$/mt,19375.0
+monthly,price_nominal,2012-01-01,Tin,$/mt,21439.0
+monthly,price_nominal,2012-02-01,Tin,$/mt,24293.0
+monthly,price_nominal,2012-03-01,Tin,$/mt,22985.0
+monthly,price_nominal,2012-04-01,Tin,$/mt,22201.0
+monthly,price_nominal,2012-05-01,Tin,$/mt,20405.0
+monthly,price_nominal,2012-06-01,Tin,$/mt,19271.0
+monthly,price_nominal,2012-07-01,Tin,$/mt,18546.0
+monthly,price_nominal,2012-08-01,Tin,$/mt,18773.0
+monthly,price_nominal,2012-09-01,Tin,$/mt,20771.0
+monthly,price_nominal,2012-10-01,Tin,$/mt,21234.0
+monthly,price_nominal,2012-11-01,Tin,$/mt,20713.0
+monthly,price_nominal,2012-12-01,Tin,$/mt,22881.0
+monthly,price_nominal,2013-01-01,Tin,$/mt,24546.0
+monthly,price_nominal,2013-02-01,Tin,$/mt,24212.0
+monthly,price_nominal,2013-03-01,Tin,$/mt,23297.0
+monthly,price_nominal,2013-04-01,Tin,$/mt,21662.0
+monthly,price_nominal,2013-05-01,Tin,$/mt,20776.0
+monthly,price_nominal,2013-06-01,Tin,$/mt,20267.0
+monthly,price_nominal,2013-07-01,Tin,$/mt,19564.0
+monthly,price_nominal,2013-08-01,Tin,$/mt,21644.0
+monthly,price_nominal,2013-09-01,Tin,$/mt,22735.0
+monthly,price_nominal,2013-10-01,Tin,$/mt,23102.0
+monthly,price_nominal,2013-11-01,Tin,$/mt,22827.0
+monthly,price_nominal,2013-12-01,Tin,$/mt,22762.0
+monthly,price_nominal,2014-01-01,Tin,$/mt,22064.0
+monthly,price_nominal,2014-02-01,Tin,$/mt,22821.0
+monthly,price_nominal,2014-03-01,Tin,$/mt,23024.0
+monthly,price_nominal,2014-04-01,Tin,$/mt,23405.0
+monthly,price_nominal,2014-05-01,Tin,$/mt,23271.0
+monthly,price_nominal,2014-06-01,Tin,$/mt,22762.0
+monthly,price_nominal,2014-07-01,Tin,$/mt,22424.0
+monthly,price_nominal,2014-08-01,Tin,$/mt,22231.0
+monthly,price_nominal,2014-09-01,Tin,$/mt,21091.0
+monthly,price_nominal,2014-10-01,Tin,$/mt,19830.0
+monthly,price_nominal,2014-11-01,Tin,$/mt,20033.0
+monthly,price_nominal,2014-12-01,Tin,$/mt,19830.0
+monthly,price_nominal,2015-01-01,Tin,$/mt,19454.0
+monthly,price_nominal,2015-02-01,Tin,$/mt,18234.0
+monthly,price_nominal,2015-03-01,Tin,$/mt,17422.0
+monthly,price_nominal,2015-04-01,Tin,$/mt,15901.0
+monthly,price_nominal,2015-05-01,Tin,$/mt,15804.0
+monthly,price_nominal,2015-06-01,Tin,$/mt,15065.0
+monthly,price_nominal,2015-07-01,Tin,$/mt,15072.0
+monthly,price_nominal,2015-08-01,Tin,$/mt,15164.0
+monthly,price_nominal,2015-09-01,Tin,$/mt,15453.0
+monthly,price_nominal,2015-10-01,Tin,$/mt,15795.0
+monthly,price_nominal,2015-11-01,Tin,$/mt,14745.0
+monthly,price_nominal,2015-12-01,Tin,$/mt,14692.0
+monthly,price_nominal,2016-01-01,Tin,$/mt,13808.0
+monthly,price_nominal,2016-02-01,Tin,$/mt,15610.0
+monthly,price_nominal,2016-03-01,Tin,$/mt,16898.0
+monthly,price_nominal,2016-04-01,Tin,$/mt,17033.0
+monthly,price_nominal,2016-05-01,Tin,$/mt,16707.0
+monthly,price_nominal,2016-06-01,Tin,$/mt,16967.0
+monthly,price_nominal,2016-07-01,Tin,$/mt,17826.0
+monthly,price_nominal,2016-08-01,Tin,$/mt,18427.0
+monthly,price_nominal,2016-09-01,Tin,$/mt,19500.0
+monthly,price_nominal,2016-10-01,Tin,$/mt,20100.0
+monthly,price_nominal,2016-11-01,Tin,$/mt,21126.0
+monthly,price_nominal,2016-12-01,Tin,$/mt,21204.0
+monthly,price_nominal,2017-01-01,Tin,$/mt,20692.0
+monthly,price_nominal,2017-02-01,Tin,$/mt,19446.0
+monthly,price_nominal,2017-03-01,Tin,$/mt,19875.0
+monthly,price_nominal,2017-04-01,Tin,$/mt,19910.0
+monthly,price_nominal,2017-05-01,Tin,$/mt,20200.0
+monthly,price_nominal,2017-06-01,Tin,$/mt,19659.0
+monthly,price_nominal,2017-07-01,Tin,$/mt,20223.0
+monthly,price_nominal,2017-08-01,Tin,$/mt,20521.0
+monthly,price_nominal,2017-09-01,Tin,$/mt,20797.0
+monthly,price_nominal,2017-10-01,Tin,$/mt,20376.0
+monthly,price_nominal,2017-11-01,Tin,$/mt,19558.0
+monthly,price_nominal,2017-12-01,Tin,$/mt,19476.0
+monthly,price_nominal,2018-01-01,Tin,$/mt,20697.0
+monthly,price_nominal,2018-02-01,Tin,$/mt,21652.0
+monthly,price_nominal,2018-03-01,Tin,$/mt,21212.0
+monthly,price_nominal,2018-04-01,Tin,$/mt,21291.0
+monthly,price_nominal,2018-05-01,Tin,$/mt,20859.0
+monthly,price_nominal,2018-06-01,Tin,$/mt,20661.0
+monthly,price_nominal,2018-07-01,Tin,$/mt,19730.0
+monthly,price_nominal,2018-08-01,Tin,$/mt,19229.0
+monthly,price_nominal,2018-09-01,Tin,$/mt,18967.0
+monthly,price_nominal,2018-10-01,Tin,$/mt,19121.0
+monthly,price_nominal,2018-11-01,Tin,$/mt,19065.0
+monthly,price_nominal,2018-12-01,Tin,$/mt,19260.0
+monthly,price_nominal,2019-01-01,Tin,$/mt,20458.0
+monthly,price_nominal,2019-02-01,Tin,$/mt,21264.0
+monthly,price_nominal,2019-03-01,Tin,$/mt,21393.0
+monthly,price_nominal,2019-04-01,Tin,$/mt,20604.0
+monthly,price_nominal,2019-05-01,Tin,$/mt,19524.0
+monthly,price_nominal,2019-06-01,Tin,$/mt,19193.0
+monthly,price_nominal,2019-07-01,Tin,$/mt,17978.0
+monthly,price_nominal,2019-08-01,Tin,$/mt,16609.0
+monthly,price_nominal,2019-09-01,Tin,$/mt,16831.0
+monthly,price_nominal,2019-10-01,Tin,$/mt,16603.0
+monthly,price_nominal,2019-11-01,Tin,$/mt,16335.0
+monthly,price_nominal,2019-12-01,Tin,$/mt,17141.0
+monthly,price_nominal,2020-01-01,Tin,$/mt,17029.0
+monthly,price_nominal,2020-02-01,Tin,$/mt,16480.0
+monthly,price_nominal,2020-03-01,Tin,$/mt,15291.0
+monthly,price_nominal,2020-04-01,Tin,$/mt,14953.0
+monthly,price_nominal,2020-05-01,Tin,$/mt,15402.0
+monthly,price_nominal,2020-06-01,Tin,$/mt,16838.0
+monthly,price_nominal,2020-07-01,Tin,$/mt,17470.0
+monthly,price_nominal,2020-08-01,Tin,$/mt,17650.0
+monthly,price_nominal,2020-09-01,Tin,$/mt,17951.0
+monthly,price_nominal,2020-10-01,Tin,$/mt,18177.0
+monthly,price_nominal,2020-11-01,Tin,$/mt,18522.0
+monthly,price_nominal,2020-12-01,Tin,$/mt,19732.0
+monthly,price_nominal,2021-01-01,Tin,$/mt,21920.0
+monthly,price_nominal,2021-02-01,Tin,$/mt,26316.0
+monthly,price_nominal,2021-03-01,Tin,$/mt,27061.0
+monthly,price_nominal,2021-04-01,Tin,$/mt,28328.0
+monthly,price_nominal,2021-05-01,Tin,$/mt,32246.0
+monthly,price_nominal,2021-06-01,Tin,$/mt,32503.0
+monthly,price_nominal,2021-07-01,Tin,$/mt,34020.0
+monthly,price_nominal,2021-08-01,Tin,$/mt,35024.0
+monthly,price_nominal,2021-09-01,Tin,$/mt,34887.0
+monthly,price_nominal,2021-10-01,Tin,$/mt,37723.0
+monthly,price_nominal,2021-11-01,Tin,$/mt,39159.0
+monthly,price_nominal,2021-12-01,Tin,$/mt,39423.0
+monthly,price_nominal,2022-01-01,Tin,$/mt,41792.0
+monthly,price_nominal,2022-02-01,Tin,$/mt,43983.0
+monthly,price_nominal,2022-03-01,Tin,$/mt,43950.0
+monthly,price_nominal,2022-04-01,Tin,$/mt,42991.0
+monthly,price_nominal,2022-05-01,Tin,$/mt,35769.0
+monthly,price_nominal,2022-06-01,Tin,$/mt,31559.0
+monthly,price_nominal,2022-07-01,Tin,$/mt,25396.0
+monthly,price_nominal,2022-08-01,Tin,$/mt,24647.0
+monthly,price_nominal,2022-09-01,Tin,$/mt,21124.0
+monthly,price_nominal,2022-10-01,Tin,$/mt,19391.0
+monthly,price_nominal,2022-11-01,Tin,$/mt,21250.0
+monthly,price_nominal,2022-12-01,Tin,$/mt,24172.0
+monthly,price_nominal,2023-01-01,Tin,$/mt,28154.0
+monthly,price_nominal,2023-02-01,Tin,$/mt,26863.0
+monthly,price_nominal,2023-03-01,Tin,$/mt,24000.0
+monthly,price_nominal,2023-04-01,Tin,$/mt,25794.0
+monthly,price_nominal,2023-05-01,Tin,$/mt,25534.0
+monthly,price_nominal,2023-06-01,Tin,$/mt,27217.0
+monthly,price_nominal,2023-07-01,Tin,$/mt,28743.0
+monthly,price_nominal,2023-08-01,Tin,$/mt,26075.0
+monthly,price_nominal,2023-09-01,Tin,$/mt,25574.0
+monthly,price_nominal,2023-10-01,Tin,$/mt,24536.0
+monthly,price_nominal,2023-11-01,Tin,$/mt,24168.0
+monthly,price_nominal,2023-12-01,Tin,$/mt,24600.0
+monthly,price_nominal,2024-01-01,Tin,$/mt,25100.0
+monthly,price_nominal,2024-02-01,Tin,$/mt,26104.0
+monthly,price_nominal,2024-03-01,Tin,$/mt,27450.0
+monthly,price_nominal,2024-04-01,Tin,$/mt,31775.0
+monthly,price_nominal,2024-05-01,Tin,$/mt,32978.0
+monthly,price_nominal,2024-06-01,Tin,$/mt,32033.0
+monthly,price_nominal,2024-07-01,Tin,$/mt,31860.0
+monthly,price_nominal,2024-08-01,Tin,$/mt,31492.0
+monthly,price_nominal,2024-09-01,Tin,$/mt,31472.0
+monthly,price_nominal,2024-10-01,Tin,$/mt,32012.0
+monthly,price_nominal,2024-11-01,Tin,$/mt,29655.0
+monthly,price_nominal,2024-12-01,Tin,$/mt,28865.0
+monthly,price_nominal,2025-01-01,Tin,$/mt,29612.0
+monthly,price_nominal,2025-02-01,Tin,$/mt,31833.0
+monthly,price_nominal,2025-03-01,Tin,$/mt,34048.0
+monthly,price_nominal,2025-04-01,Tin,$/mt,32565.0
+monthly,price_nominal,2025-05-01,Tin,$/mt,31981.0
+monthly,price_nominal,2025-06-01,Tin,$/mt,32544.0
+monthly,price_nominal,2025-07-01,Tin,$/mt,33610.0
+monthly,price_nominal,2025-08-01,Tin,$/mt,33834.0
+monthly,price_nominal,2025-09-01,Tin,$/mt,34484.0
+monthly,price_nominal,2025-10-01,Tin,$/mt,36012.0
+monthly,price_nominal,2025-11-01,Tin,$/mt,36963.0
+monthly,price_nominal,2025-12-01,Tin,$/mt,41220.0
+monthly,price_nominal,2026-01-01,Tin,$/mt,49538.0
+monthly,price_nominal,2026-02-01,Tin,$/mt,48694.0
+monthly,price_nominal,2026-03-01,Tin,$/mt,47324.0
+monthly,price_nominal,2026-04-01,Tin,$/mt,48806.0
+monthly,price_nominal,2026-05-01,Tin,$/mt,53563.0
+monthly,price_nominal,2026-06-01,Tin,$/mt,53037.0
+monthly,price_nominal,2026-07-01,Tin,$/mt,52971.0
+monthly,price_nominal,1960-01-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-02-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-03-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-04-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-05-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-06-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-07-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-08-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-09-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-10-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-11-01,Urea,$/mt,42.3
+monthly,price_nominal,1960-12-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-01-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-02-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-03-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-04-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-05-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-06-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-07-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-08-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-09-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-10-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-11-01,Urea,$/mt,42.3
+monthly,price_nominal,1961-12-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-01-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-02-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-03-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-04-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-05-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-06-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-07-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-08-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-09-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-10-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-11-01,Urea,$/mt,42.3
+monthly,price_nominal,1962-12-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-01-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-02-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-03-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-04-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-05-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-06-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-07-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-08-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-09-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-10-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-11-01,Urea,$/mt,42.3
+monthly,price_nominal,1963-12-01,Urea,$/mt,42.3
+monthly,price_nominal,1964-01-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-02-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-03-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-04-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-05-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-06-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-07-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-08-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-09-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-10-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-11-01,Urea,$/mt,60.5
+monthly,price_nominal,1964-12-01,Urea,$/mt,60.5
+monthly,price_nominal,1965-01-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-02-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-03-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-04-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-05-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-06-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-07-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-08-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-09-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-10-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-11-01,Urea,$/mt,65.8
+monthly,price_nominal,1965-12-01,Urea,$/mt,65.8
+monthly,price_nominal,1966-01-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-02-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-03-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-04-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-05-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-06-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-07-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-08-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-09-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-10-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-11-01,Urea,$/mt,59.3
+monthly,price_nominal,1966-12-01,Urea,$/mt,59.3
+monthly,price_nominal,1967-01-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-02-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-03-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-04-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-05-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-06-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-07-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-08-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-09-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-10-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-11-01,Urea,$/mt,49.3
+monthly,price_nominal,1967-12-01,Urea,$/mt,49.3
+monthly,price_nominal,1968-01-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-02-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-03-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-04-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-05-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-06-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-07-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-08-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-09-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-10-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-11-01,Urea,$/mt,35.5
+monthly,price_nominal,1968-12-01,Urea,$/mt,35.5
+monthly,price_nominal,1969-01-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-02-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-03-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-04-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-05-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-06-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-07-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-08-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-09-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-10-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-11-01,Urea,$/mt,26.6
+monthly,price_nominal,1969-12-01,Urea,$/mt,26.6
+monthly,price_nominal,1970-01-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-02-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-03-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-04-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-05-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-06-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-07-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-08-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-09-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-10-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-11-01,Urea,$/mt,18.3
+monthly,price_nominal,1970-12-01,Urea,$/mt,18.3
+monthly,price_nominal,1971-01-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-02-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-03-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-04-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-05-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-06-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-07-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-08-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-09-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-10-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-11-01,Urea,$/mt,16.0
+monthly,price_nominal,1971-12-01,Urea,$/mt,16.0
+monthly,price_nominal,1972-01-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-02-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-03-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-04-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-05-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-06-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-07-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-08-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-09-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-10-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-11-01,Urea,$/mt,29.3
+monthly,price_nominal,1972-12-01,Urea,$/mt,29.3
+monthly,price_nominal,1973-01-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-02-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-03-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-04-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-05-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-06-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-07-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-08-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-09-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-10-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-11-01,Urea,$/mt,64.8
+monthly,price_nominal,1973-12-01,Urea,$/mt,64.8
+monthly,price_nominal,1974-01-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-02-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-03-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-04-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-05-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-06-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-07-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-08-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-09-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-10-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-11-01,Urea,$/mt,285.8
+monthly,price_nominal,1974-12-01,Urea,$/mt,285.8
+monthly,price_nominal,1975-01-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-02-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-03-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-04-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-05-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-06-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-07-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-08-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-09-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-10-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-11-01,Urea,$/mt,168.0
+monthly,price_nominal,1975-12-01,Urea,$/mt,168.0
+monthly,price_nominal,1976-01-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-02-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-03-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-04-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-05-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-06-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-07-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-08-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-09-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-10-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-11-01,Urea,$/mt,82.0
+monthly,price_nominal,1976-12-01,Urea,$/mt,82.0
+monthly,price_nominal,1977-01-01,Urea,$/mt,115.0
+monthly,price_nominal,1977-02-01,Urea,$/mt,100.5
+monthly,price_nominal,1977-03-01,Urea,$/mt,100.5
+monthly,price_nominal,1977-04-01,Urea,$/mt,109.5
+monthly,price_nominal,1977-05-01,Urea,$/mt,116.1
+monthly,price_nominal,1977-06-01,Urea,$/mt,120.0
+monthly,price_nominal,1977-07-01,Urea,$/mt,123.1
+monthly,price_nominal,1977-08-01,Urea,$/mt,129.6
+monthly,price_nominal,1977-09-01,Urea,$/mt,132.5
+monthly,price_nominal,1977-10-01,Urea,$/mt,131.0
+monthly,price_nominal,1977-11-01,Urea,$/mt,137.0
+monthly,price_nominal,1977-12-01,Urea,$/mt,134.3
+monthly,price_nominal,1978-01-01,Urea,$/mt,133.0
+monthly,price_nominal,1978-02-01,Urea,$/mt,134.8
+monthly,price_nominal,1978-03-01,Urea,$/mt,134.5
+monthly,price_nominal,1978-04-01,Urea,$/mt,134.0
+monthly,price_nominal,1978-05-01,Urea,$/mt,130.8
+monthly,price_nominal,1978-06-01,Urea,$/mt,132.5
+monthly,price_nominal,1978-07-01,Urea,$/mt,142.0
+monthly,price_nominal,1978-08-01,Urea,$/mt,142.5
+monthly,price_nominal,1978-09-01,Urea,$/mt,134.6
+monthly,price_nominal,1978-10-01,Urea,$/mt,132.0
+monthly,price_nominal,1978-11-01,Urea,$/mt,140.8
+monthly,price_nominal,1978-12-01,Urea,$/mt,141.0
+monthly,price_nominal,1979-01-01,Urea,$/mt,143.0
+monthly,price_nominal,1979-02-01,Urea,$/mt,143.0
+monthly,price_nominal,1979-03-01,Urea,$/mt,131.9
+monthly,price_nominal,1979-04-01,Urea,$/mt,135.0
+monthly,price_nominal,1979-05-01,Urea,$/mt,141.8
+monthly,price_nominal,1979-06-01,Urea,$/mt,148.5
+monthly,price_nominal,1979-07-01,Urea,$/mt,155.4
+monthly,price_nominal,1979-08-01,Urea,$/mt,160.0
+monthly,price_nominal,1979-09-01,Urea,$/mt,163.8
+monthly,price_nominal,1979-10-01,Urea,$/mt,167.5
+monthly,price_nominal,1979-11-01,Urea,$/mt,170.0
+monthly,price_nominal,1979-12-01,Urea,$/mt,176.3
+monthly,price_nominal,1980-01-01,Urea,$/mt,187.5
+monthly,price_nominal,1980-02-01,Urea,$/mt,187.5
+monthly,price_nominal,1980-03-01,Urea,$/mt,187.5
+monthly,price_nominal,1980-04-01,Urea,$/mt,196.3
+monthly,price_nominal,1980-05-01,Urea,$/mt,205.0
+monthly,price_nominal,1980-06-01,Urea,$/mt,205.0
+monthly,price_nominal,1980-07-01,Urea,$/mt,205.0
+monthly,price_nominal,1980-08-01,Urea,$/mt,205.0
+monthly,price_nominal,1980-09-01,Urea,$/mt,207.0
+monthly,price_nominal,1980-10-01,Urea,$/mt,207.0
+monthly,price_nominal,1980-11-01,Urea,$/mt,207.0
+monthly,price_nominal,1980-12-01,Urea,$/mt,207.0
+monthly,price_nominal,1981-01-01,Urea,$/mt,207.0
+monthly,price_nominal,1981-02-01,Urea,$/mt,242.5
+monthly,price_nominal,1981-03-01,Urea,$/mt,242.5
+monthly,price_nominal,1981-04-01,Urea,$/mt,135.0
+monthly,price_nominal,1981-05-01,Urea,$/mt,215.0
+monthly,price_nominal,1981-06-01,Urea,$/mt,215.0
+monthly,price_nominal,1981-07-01,Urea,$/mt,180.0
+monthly,price_nominal,1981-08-01,Urea,$/mt,160.0
+monthly,price_nominal,1981-09-01,Urea,$/mt,160.0
+monthly,price_nominal,1981-10-01,Urea,$/mt,160.0
+monthly,price_nominal,1981-11-01,Urea,$/mt,136.5
+monthly,price_nominal,1981-12-01,Urea,$/mt,136.5
+monthly,price_nominal,1982-01-01,Urea,$/mt,112.5
+monthly,price_nominal,1982-02-01,Urea,$/mt,130.0
+monthly,price_nominal,1982-03-01,Urea,$/mt,130.0
+monthly,price_nominal,1982-04-01,Urea,$/mt,122.5
+monthly,price_nominal,1982-05-01,Urea,$/mt,122.5
+monthly,price_nominal,1982-06-01,Urea,$/mt,122.5
+monthly,price_nominal,1982-07-01,Urea,$/mt,122.5
+monthly,price_nominal,1982-08-01,Urea,$/mt,125.0
+monthly,price_nominal,1982-09-01,Urea,$/mt,125.0
+monthly,price_nominal,1982-10-01,Urea,$/mt,127.5
+monthly,price_nominal,1982-11-01,Urea,$/mt,127.5
+monthly,price_nominal,1982-12-01,Urea,$/mt,120.0
+monthly,price_nominal,1983-01-01,Urea,$/mt,124.5
+monthly,price_nominal,1983-02-01,Urea,$/mt,124.5
+monthly,price_nominal,1983-03-01,Urea,$/mt,120.0
+monthly,price_nominal,1983-04-01,Urea,$/mt,109.0
+monthly,price_nominal,1983-05-01,Urea,$/mt,101.5
+monthly,price_nominal,1983-06-01,Urea,$/mt,120.0
+monthly,price_nominal,1983-07-01,Urea,$/mt,109.0
+monthly,price_nominal,1983-08-01,Urea,$/mt,110.5
+monthly,price_nominal,1983-09-01,Urea,$/mt,110.5
+monthly,price_nominal,1983-10-01,Urea,$/mt,114.0
+monthly,price_nominal,1983-11-01,Urea,$/mt,115.5
+monthly,price_nominal,1983-12-01,Urea,$/mt,115.5
+monthly,price_nominal,1984-01-01,Urea,$/mt,116.5
+monthly,price_nominal,1984-02-01,Urea,$/mt,118.0
+monthly,price_nominal,1984-03-01,Urea,$/mt,141.0
+monthly,price_nominal,1984-04-01,Urea,$/mt,127.5
+monthly,price_nominal,1984-05-01,Urea,$/mt,147.5
+monthly,price_nominal,1984-06-01,Urea,$/mt,155.0
+monthly,price_nominal,1984-07-01,Urea,$/mt,162.5
+monthly,price_nominal,1984-08-01,Urea,$/mt,165.0
+monthly,price_nominal,1984-09-01,Urea,$/mt,165.0
+monthly,price_nominal,1984-10-01,Urea,$/mt,172.0
+monthly,price_nominal,1984-11-01,Urea,$/mt,166.0
+monthly,price_nominal,1984-12-01,Urea,$/mt,166.0
+monthly,price_nominal,1985-01-01,Urea,$/mt,168.5
+monthly,price_nominal,1985-02-01,Urea,$/mt,168.5
+monthly,price_nominal,1985-03-01,Urea,$/mt,105.0
+monthly,price_nominal,1985-04-01,Urea,$/mt,107.5
+monthly,price_nominal,1985-05-01,Urea,$/mt,127.5
+monthly,price_nominal,1985-06-01,Urea,$/mt,112.5
+monthly,price_nominal,1985-07-01,Urea,$/mt,109.5
+monthly,price_nominal,1985-08-01,Urea,$/mt,97.5
+monthly,price_nominal,1985-09-01,Urea,$/mt,87.5
+monthly,price_nominal,1985-10-01,Urea,$/mt,80.5
+monthly,price_nominal,1985-11-01,Urea,$/mt,87.5
+monthly,price_nominal,1985-12-01,Urea,$/mt,87.5
+monthly,price_nominal,1986-01-01,Urea,$/mt,82.5
+monthly,price_nominal,1986-02-01,Urea,$/mt,77.0
+monthly,price_nominal,1986-03-01,Urea,$/mt,77.0
+monthly,price_nominal,1986-04-01,Urea,$/mt,72.5
+monthly,price_nominal,1986-05-01,Urea,$/mt,72.5
+monthly,price_nominal,1986-06-01,Urea,$/mt,72.5
+monthly,price_nominal,1986-07-01,Urea,$/mt,67.5
+monthly,price_nominal,1986-08-01,Urea,$/mt,71.0
+monthly,price_nominal,1986-09-01,Urea,$/mt,65.0
+monthly,price_nominal,1986-10-01,Urea,$/mt,62.5
+monthly,price_nominal,1986-11-01,Urea,$/mt,64.5
+monthly,price_nominal,1986-12-01,Urea,$/mt,64.5
+monthly,price_nominal,1987-01-01,Urea,$/mt,64.0
+monthly,price_nominal,1987-02-01,Urea,$/mt,68.0
+monthly,price_nominal,1987-03-01,Urea,$/mt,70.5
+monthly,price_nominal,1987-04-01,Urea,$/mt,77.5
+monthly,price_nominal,1987-05-01,Urea,$/mt,87.5
+monthly,price_nominal,1987-06-01,Urea,$/mt,87.5
+monthly,price_nominal,1987-07-01,Urea,$/mt,87.5
+monthly,price_nominal,1987-08-01,Urea,$/mt,85.0
+monthly,price_nominal,1987-09-01,Urea,$/mt,85.0
+monthly,price_nominal,1987-10-01,Urea,$/mt,92.5
+monthly,price_nominal,1987-11-01,Urea,$/mt,92.5
+monthly,price_nominal,1987-12-01,Urea,$/mt,92.5
+monthly,price_nominal,1988-01-01,Urea,$/mt,92.5
+monthly,price_nominal,1988-02-01,Urea,$/mt,97.5
+monthly,price_nominal,1988-03-01,Urea,$/mt,105.0
+monthly,price_nominal,1988-04-01,Urea,$/mt,97.5
+monthly,price_nominal,1988-05-01,Urea,$/mt,110.0
+monthly,price_nominal,1988-06-01,Urea,$/mt,110.0
+monthly,price_nominal,1988-07-01,Urea,$/mt,110.0
+monthly,price_nominal,1988-08-01,Urea,$/mt,130.0
+monthly,price_nominal,1988-09-01,Urea,$/mt,130.0
+monthly,price_nominal,1988-10-01,Urea,$/mt,130.0
+monthly,price_nominal,1988-11-01,Urea,$/mt,130.0
+monthly,price_nominal,1988-12-01,Urea,$/mt,120.0
+monthly,price_nominal,1989-01-01,Urea,$/mt,120.0
+monthly,price_nominal,1989-02-01,Urea,$/mt,120.0
+monthly,price_nominal,1989-03-01,Urea,$/mt,120.0
+monthly,price_nominal,1989-04-01,Urea,$/mt,113.5
+monthly,price_nominal,1989-05-01,Urea,$/mt,113.5
+monthly,price_nominal,1989-06-01,Urea,$/mt,113.5
+monthly,price_nominal,1989-07-01,Urea,$/mt,113.5
+monthly,price_nominal,1989-08-01,Urea,$/mt,82.5
+monthly,price_nominal,1989-09-01,Urea,$/mt,82.5
+monthly,price_nominal,1989-10-01,Urea,$/mt,72.5
+monthly,price_nominal,1989-11-01,Urea,$/mt,86.0
+monthly,price_nominal,1989-12-01,Urea,$/mt,98.0
+monthly,price_nominal,1990-01-01,Urea,$/mt,104.5
+monthly,price_nominal,1990-02-01,Urea,$/mt,106.3
+monthly,price_nominal,1990-03-01,Urea,$/mt,111.0
+monthly,price_nominal,1990-04-01,Urea,$/mt,111.0
+monthly,price_nominal,1990-05-01,Urea,$/mt,107.0
+monthly,price_nominal,1990-06-01,Urea,$/mt,107.0
+monthly,price_nominal,1990-07-01,Urea,$/mt,107.0
+monthly,price_nominal,1990-08-01,Urea,$/mt,114.9
+monthly,price_nominal,1990-09-01,Urea,$/mt,90.6
+monthly,price_nominal,1990-10-01,Urea,$/mt,136.5
+monthly,price_nominal,1990-11-01,Urea,$/mt,144.5
+monthly,price_nominal,1990-12-01,Urea,$/mt,147.5
+monthly,price_nominal,1991-01-01,Urea,$/mt,151.0
+monthly,price_nominal,1991-02-01,Urea,$/mt,151.0
+monthly,price_nominal,1991-03-01,Urea,$/mt,145.0
+monthly,price_nominal,1991-04-01,Urea,$/mt,143.5
+monthly,price_nominal,1991-05-01,Urea,$/mt,138.5
+monthly,price_nominal,1991-06-01,Urea,$/mt,135.5
+monthly,price_nominal,1991-07-01,Urea,$/mt,132.5
+monthly,price_nominal,1991-08-01,Urea,$/mt,132.5
+monthly,price_nominal,1991-09-01,Urea,$/mt,132.5
+monthly,price_nominal,1991-10-01,Urea,$/mt,132.5
+monthly,price_nominal,1991-11-01,Urea,$/mt,134.4
+monthly,price_nominal,1991-12-01,Urea,$/mt,131.9
+monthly,price_nominal,1992-01-01,Urea,$/mt,122.5
+monthly,price_nominal,1992-02-01,Urea,$/mt,120.6
+monthly,price_nominal,1992-03-01,Urea,$/mt,120.0
+monthly,price_nominal,1992-04-01,Urea,$/mt,120.0
+monthly,price_nominal,1992-05-01,Urea,$/mt,120.0
+monthly,price_nominal,1992-06-01,Urea,$/mt,120.0
+monthly,price_nominal,1992-07-01,Urea,$/mt,120.0
+monthly,price_nominal,1992-08-01,Urea,$/mt,120.0
+monthly,price_nominal,1992-09-01,Urea,$/mt,120.0
+monthly,price_nominal,1992-10-01,Urea,$/mt,116.9
+monthly,price_nominal,1992-11-01,Urea,$/mt,107.5
+monthly,price_nominal,1992-12-01,Urea,$/mt,103.8
+monthly,price_nominal,1993-01-01,Urea,$/mt,102.5
+monthly,price_nominal,1993-02-01,Urea,$/mt,102.5
+monthly,price_nominal,1993-03-01,Urea,$/mt,86.2
+monthly,price_nominal,1993-04-01,Urea,$/mt,81.0
+monthly,price_nominal,1993-05-01,Urea,$/mt,81.0
+monthly,price_nominal,1993-06-01,Urea,$/mt,81.0
+monthly,price_nominal,1993-07-01,Urea,$/mt,81.0
+monthly,price_nominal,1993-08-01,Urea,$/mt,81.0
+monthly,price_nominal,1993-09-01,Urea,$/mt,81.0
+monthly,price_nominal,1993-10-01,Urea,$/mt,81.0
+monthly,price_nominal,1993-11-01,Urea,$/mt,82.8
+monthly,price_nominal,1993-12-01,Urea,$/mt,85.5
+monthly,price_nominal,1994-01-01,Urea,$/mt,85.5
+monthly,price_nominal,1994-02-01,Urea,$/mt,85.5
+monthly,price_nominal,1994-03-01,Urea,$/mt,98.6
+monthly,price_nominal,1994-04-01,Urea,$/mt,103.5
+monthly,price_nominal,1994-05-01,Urea,$/mt,103.5
+monthly,price_nominal,1994-06-01,Urea,$/mt,103.5
+monthly,price_nominal,1994-07-01,Urea,$/mt,106.5
+monthly,price_nominal,1994-08-01,Urea,$/mt,88.0
+monthly,price_nominal,1994-09-01,Urea,$/mt,88.0
+monthly,price_nominal,1994-10-01,Urea,$/mt,88.0
+monthly,price_nominal,1994-11-01,Urea,$/mt,88.0
+monthly,price_nominal,1994-12-01,Urea,$/mt,88.0
+monthly,price_nominal,1995-01-01,Urea,$/mt,159.6
+monthly,price_nominal,1995-02-01,Urea,$/mt,177.5
+monthly,price_nominal,1995-03-01,Urea,$/mt,191.3
+monthly,price_nominal,1995-04-01,Urea,$/mt,205.0
+monthly,price_nominal,1995-05-01,Urea,$/mt,159.0
+monthly,price_nominal,1995-06-01,Urea,$/mt,90.0
+monthly,price_nominal,1995-07-01,Urea,$/mt,90.0
+monthly,price_nominal,1995-08-01,Urea,$/mt,90.0
+monthly,price_nominal,1995-09-01,Urea,$/mt,90.0
+monthly,price_nominal,1995-10-01,Urea,$/mt,90.0
+monthly,price_nominal,1995-11-01,Urea,$/mt,90.0
+monthly,price_nominal,1995-12-01,Urea,$/mt,90.0
+monthly,price_nominal,1996-01-01,Urea,$/mt,90.0
+monthly,price_nominal,1996-02-01,Urea,$/mt,90.0
+monthly,price_nominal,1996-03-01,Urea,$/mt,90.0
+monthly,price_nominal,1996-04-01,Urea,$/mt,160.4
+monthly,price_nominal,1996-05-01,Urea,$/mt,169.5
+monthly,price_nominal,1996-06-01,Urea,$/mt,172.1
+monthly,price_nominal,1996-07-01,Urea,$/mt,184.5
+monthly,price_nominal,1996-08-01,Urea,$/mt,187.0
+monthly,price_nominal,1996-09-01,Urea,$/mt,181.4
+monthly,price_nominal,1996-10-01,Urea,$/mt,172.3
+monthly,price_nominal,1996-11-01,Urea,$/mt,172.6
+monthly,price_nominal,1996-12-01,Urea,$/mt,174.5
+monthly,price_nominal,1997-01-01,Urea,$/mt,173.5
+monthly,price_nominal,1997-02-01,Urea,$/mt,160.4
+monthly,price_nominal,1997-03-01,Urea,$/mt,148.0
+monthly,price_nominal,1997-04-01,Urea,$/mt,135.0
+monthly,price_nominal,1997-05-01,Urea,$/mt,113.1
+monthly,price_nominal,1997-06-01,Urea,$/mt,108.5
+monthly,price_nominal,1997-07-01,Urea,$/mt,112.5
+monthly,price_nominal,1997-08-01,Urea,$/mt,102.5
+monthly,price_nominal,1997-09-01,Urea,$/mt,88.3
+monthly,price_nominal,1997-10-01,Urea,$/mt,87.5
+monthly,price_nominal,1997-11-01,Urea,$/mt,90.6
+monthly,price_nominal,1997-12-01,Urea,$/mt,90.0
+monthly,price_nominal,1998-01-01,Urea,$/mt,86.3
+monthly,price_nominal,1998-02-01,Urea,$/mt,77.5
+monthly,price_nominal,1998-03-01,Urea,$/mt,84.5
+monthly,price_nominal,1998-04-01,Urea,$/mt,100.0
+monthly,price_nominal,1998-05-01,Urea,$/mt,95.0
+monthly,price_nominal,1998-06-01,Urea,$/mt,88.4
+monthly,price_nominal,1998-07-01,Urea,$/mt,86.0
+monthly,price_nominal,1998-08-01,Urea,$/mt,85.5
+monthly,price_nominal,1998-09-01,Urea,$/mt,83.6
+monthly,price_nominal,1998-10-01,Urea,$/mt,75.6
+monthly,price_nominal,1998-11-01,Urea,$/mt,70.7
+monthly,price_nominal,1998-12-01,Urea,$/mt,65.5
+monthly,price_nominal,1999-01-01,Urea,$/mt,64.5
+monthly,price_nominal,1999-02-01,Urea,$/mt,64.0
+monthly,price_nominal,1999-03-01,Urea,$/mt,75.5
+monthly,price_nominal,1999-04-01,Urea,$/mt,64.5
+monthly,price_nominal,1999-05-01,Urea,$/mt,64.9
+monthly,price_nominal,1999-06-01,Urea,$/mt,63.8
+monthly,price_nominal,1999-07-01,Urea,$/mt,62.8
+monthly,price_nominal,1999-08-01,Urea,$/mt,65.7
+monthly,price_nominal,1999-09-01,Urea,$/mt,67.5
+monthly,price_nominal,1999-10-01,Urea,$/mt,65.4
+monthly,price_nominal,1999-11-01,Urea,$/mt,66.0
+monthly,price_nominal,1999-12-01,Urea,$/mt,66.8
+monthly,price_nominal,2000-01-01,Urea,$/mt,77.4
+monthly,price_nominal,2000-02-01,Urea,$/mt,90.1
+monthly,price_nominal,2000-03-01,Urea,$/mt,88.8
+monthly,price_nominal,2000-04-01,Urea,$/mt,83.3
+monthly,price_nominal,2000-05-01,Urea,$/mt,91.0
+monthly,price_nominal,2000-06-01,Urea,$/mt,105.1
+monthly,price_nominal,2000-07-01,Urea,$/mt,121.7
+monthly,price_nominal,2000-08-01,Urea,$/mt,133.4
+monthly,price_nominal,2000-09-01,Urea,$/mt,113.9
+monthly,price_nominal,2000-10-01,Urea,$/mt,111.1
+monthly,price_nominal,2000-11-01,Urea,$/mt,99.4
+monthly,price_nominal,2000-12-01,Urea,$/mt,96.0
+monthly,price_nominal,2001-01-01,Urea,$/mt,121.0
+monthly,price_nominal,2001-02-01,Urea,$/mt,105.3
+monthly,price_nominal,2001-03-01,Urea,$/mt,98.9
+monthly,price_nominal,2001-04-01,Urea,$/mt,95.3
+monthly,price_nominal,2001-05-01,Urea,$/mt,85.0
+monthly,price_nominal,2001-06-01,Urea,$/mt,87.5
+monthly,price_nominal,2001-07-01,Urea,$/mt,87.5
+monthly,price_nominal,2001-08-01,Urea,$/mt,88.8
+monthly,price_nominal,2001-09-01,Urea,$/mt,94.5
+monthly,price_nominal,2001-10-01,Urea,$/mt,96.1
+monthly,price_nominal,2001-11-01,Urea,$/mt,96.5
+monthly,price_nominal,2001-12-01,Urea,$/mt,101.2
+monthly,price_nominal,2002-01-01,Urea,$/mt,104.1
+monthly,price_nominal,2002-02-01,Urea,$/mt,99.6
+monthly,price_nominal,2002-03-01,Urea,$/mt,90.3
+monthly,price_nominal,2002-04-01,Urea,$/mt,84.7
+monthly,price_nominal,2002-05-01,Urea,$/mt,85.5
+monthly,price_nominal,2002-06-01,Urea,$/mt,92.8
+monthly,price_nominal,2002-07-01,Urea,$/mt,94.2
+monthly,price_nominal,2002-08-01,Urea,$/mt,105.0
+monthly,price_nominal,2002-09-01,Urea,$/mt,93.0
+monthly,price_nominal,2002-10-01,Urea,$/mt,92.3
+monthly,price_nominal,2002-11-01,Urea,$/mt,92.3
+monthly,price_nominal,2002-12-01,Urea,$/mt,99.4
+monthly,price_nominal,2003-01-01,Urea,$/mt,112.0
+monthly,price_nominal,2003-02-01,Urea,$/mt,132.1
+monthly,price_nominal,2003-03-01,Urea,$/mt,138.9
+monthly,price_nominal,2003-04-01,Urea,$/mt,118.6
+monthly,price_nominal,2003-05-01,Urea,$/mt,128.1
+monthly,price_nominal,2003-06-01,Urea,$/mt,133.9
+monthly,price_nominal,2003-07-01,Urea,$/mt,142.8
+monthly,price_nominal,2003-08-01,Urea,$/mt,141.5
+monthly,price_nominal,2003-09-01,Urea,$/mt,146.8
+monthly,price_nominal,2003-10-01,Urea,$/mt,150.6
+monthly,price_nominal,2003-11-01,Urea,$/mt,153.5
+monthly,price_nominal,2003-12-01,Urea,$/mt,159.4
+monthly,price_nominal,2004-01-01,Urea,$/mt,160.3
+monthly,price_nominal,2004-02-01,Urea,$/mt,134.5
+monthly,price_nominal,2004-03-01,Urea,$/mt,130.5
+monthly,price_nominal,2004-04-01,Urea,$/mt,128.4
+monthly,price_nominal,2004-05-01,Urea,$/mt,135.9
+monthly,price_nominal,2004-06-01,Urea,$/mt,158.3
+monthly,price_nominal,2004-07-01,Urea,$/mt,185.0
+monthly,price_nominal,2004-08-01,Urea,$/mt,196.2
+monthly,price_nominal,2004-09-01,Urea,$/mt,218.1
+monthly,price_nominal,2004-10-01,Urea,$/mt,242.1
+monthly,price_nominal,2004-11-01,Urea,$/mt,224.5
+monthly,price_nominal,2004-12-01,Urea,$/mt,185.3
+monthly,price_nominal,2005-01-01,Urea,$/mt,184.6
+monthly,price_nominal,2005-02-01,Urea,$/mt,185.8
+monthly,price_nominal,2005-03-01,Urea,$/mt,217.1
+monthly,price_nominal,2005-04-01,Urea,$/mt,242.1
+monthly,price_nominal,2005-05-01,Urea,$/mt,256.0
+monthly,price_nominal,2005-06-01,Urea,$/mt,217.5
+monthly,price_nominal,2005-07-01,Urea,$/mt,221.9
+monthly,price_nominal,2005-08-01,Urea,$/mt,208.5
+monthly,price_nominal,2005-09-01,Urea,$/mt,210.4
+monthly,price_nominal,2005-10-01,Urea,$/mt,215.5
+monthly,price_nominal,2005-11-01,Urea,$/mt,235.0
+monthly,price_nominal,2005-12-01,Urea,$/mt,213.9
+monthly,price_nominal,2006-01-01,Urea,$/mt,202.3
+monthly,price_nominal,2006-02-01,Urea,$/mt,213.9
+monthly,price_nominal,2006-03-01,Urea,$/mt,243.1
+monthly,price_nominal,2006-04-01,Urea,$/mt,247.5
+monthly,price_nominal,2006-05-01,Urea,$/mt,229.5
+monthly,price_nominal,2006-06-01,Urea,$/mt,210.0
+monthly,price_nominal,2006-07-01,Urea,$/mt,205.5
+monthly,price_nominal,2006-08-01,Urea,$/mt,210.5
+monthly,price_nominal,2006-09-01,Urea,$/mt,215.1
+monthly,price_nominal,2006-10-01,Urea,$/mt,209.2
+monthly,price_nominal,2006-11-01,Urea,$/mt,227.4
+monthly,price_nominal,2006-12-01,Urea,$/mt,251.7
+monthly,price_nominal,2007-01-01,Urea,$/mt,265.0
+monthly,price_nominal,2007-02-01,Urea,$/mt,299.4
+monthly,price_nominal,2007-03-01,Urea,$/mt,318.1
+monthly,price_nominal,2007-04-01,Urea,$/mt,291.0
+monthly,price_nominal,2007-05-01,Urea,$/mt,293.1
+monthly,price_nominal,2007-06-01,Urea,$/mt,291.9
+monthly,price_nominal,2007-07-01,Urea,$/mt,269.5
+monthly,price_nominal,2007-08-01,Urea,$/mt,260.6
+monthly,price_nominal,2007-09-01,Urea,$/mt,305.0
+monthly,price_nominal,2007-10-01,Urea,$/mt,323.8
+monthly,price_nominal,2007-11-01,Urea,$/mt,366.3
+monthly,price_nominal,2007-12-01,Urea,$/mt,401.7
+monthly,price_nominal,2008-01-01,Urea,$/mt,376.6
+monthly,price_nominal,2008-02-01,Urea,$/mt,328.1
+monthly,price_nominal,2008-03-01,Urea,$/mt,371.0
+monthly,price_nominal,2008-04-01,Urea,$/mt,462.5
+monthly,price_nominal,2008-05-01,Urea,$/mt,633.8
+monthly,price_nominal,2008-06-01,Urea,$/mt,642.0
+monthly,price_nominal,2008-07-01,Urea,$/mt,733.8
+monthly,price_nominal,2008-08-01,Urea,$/mt,785.0
+monthly,price_nominal,2008-09-01,Urea,$/mt,744.5
+monthly,price_nominal,2008-10-01,Urea,$/mt,575.0
+monthly,price_nominal,2008-11-01,Urea,$/mt,287.5
+monthly,price_nominal,2008-12-01,Urea,$/mt,240.0
+monthly,price_nominal,2009-01-01,Urea,$/mt,273.8
+monthly,price_nominal,2009-02-01,Urea,$/mt,281.3
+monthly,price_nominal,2009-03-01,Urea,$/mt,268.5
+monthly,price_nominal,2009-04-01,Urea,$/mt,245.6
+monthly,price_nominal,2009-05-01,Urea,$/mt,236.3
+monthly,price_nominal,2009-06-01,Urea,$/mt,239.7
+monthly,price_nominal,2009-07-01,Urea,$/mt,243.8
+monthly,price_nominal,2009-08-01,Urea,$/mt,251.5
+monthly,price_nominal,2009-09-01,Urea,$/mt,232.3
+monthly,price_nominal,2009-10-01,Urea,$/mt,234.9
+monthly,price_nominal,2009-11-01,Urea,$/mt,243.5
+monthly,price_nominal,2009-12-01,Urea,$/mt,262.0
+monthly,price_nominal,2010-01-01,Urea,$/mt,266.5
+monthly,price_nominal,2010-02-01,Urea,$/mt,297.5
+monthly,price_nominal,2010-03-01,Urea,$/mt,278.7
+monthly,price_nominal,2010-04-01,Urea,$/mt,253.8
+monthly,price_nominal,2010-05-01,Urea,$/mt,234.0
+monthly,price_nominal,2010-06-01,Urea,$/mt,226.3
+monthly,price_nominal,2010-07-01,Urea,$/mt,259.4
+monthly,price_nominal,2010-08-01,Urea,$/mt,263.5
+monthly,price_nominal,2010-09-01,Urea,$/mt,308.8
+monthly,price_nominal,2010-10-01,Urea,$/mt,332.5
+monthly,price_nominal,2010-11-01,Urea,$/mt,365.4
+monthly,price_nominal,2010-12-01,Urea,$/mt,380.6
+monthly,price_nominal,2011-01-01,Urea,$/mt,378.5
+monthly,price_nominal,2011-02-01,Urea,$/mt,297.5
+monthly,price_nominal,2011-03-01,Urea,$/mt,278.7
+monthly,price_nominal,2011-04-01,Urea,$/mt,253.8
+monthly,price_nominal,2011-05-01,Urea,$/mt,234.0
+monthly,price_nominal,2011-06-01,Urea,$/mt,478.8
+monthly,price_nominal,2011-07-01,Urea,$/mt,483.8
+monthly,price_nominal,2011-08-01,Urea,$/mt,475.5
+monthly,price_nominal,2011-09-01,Urea,$/mt,508.8
+monthly,price_nominal,2011-10-01,Urea,$/mt,493.5
+monthly,price_nominal,2011-11-01,Urea,$/mt,481.3
+monthly,price_nominal,2011-12-01,Urea,$/mt,423.1
+monthly,price_nominal,2012-01-01,Urea,$/mt,368.0
+monthly,price_nominal,2012-02-01,Urea,$/mt,375.0
+monthly,price_nominal,2012-03-01,Urea,$/mt,393.1
+monthly,price_nominal,2012-04-01,Urea,$/mt,494.4
+monthly,price_nominal,2012-05-01,Urea,$/mt,513.1
+monthly,price_nominal,2012-06-01,Urea,$/mt,456.9
+monthly,price_nominal,2012-07-01,Urea,$/mt,307.5
+monthly,price_nominal,2012-08-01,Urea,$/mt,382.5
+monthly,price_nominal,2012-09-01,Urea,$/mt,384.4
+monthly,price_nominal,2012-10-01,Urea,$/mt,349.0
+monthly,price_nominal,2012-11-01,Urea,$/mt,383.5
+monthly,price_nominal,2012-12-01,Urea,$/mt,375.8
+monthly,price_nominal,2013-01-01,Urea,$/mt,380.0
+monthly,price_nominal,2013-02-01,Urea,$/mt,415.6
+monthly,price_nominal,2013-03-01,Urea,$/mt,395.6
+monthly,price_nominal,2013-04-01,Urea,$/mt,365.6
+monthly,price_nominal,2013-05-01,Urea,$/mt,358.1
+monthly,price_nominal,2013-06-01,Urea,$/mt,329.4
+monthly,price_nominal,2013-07-01,Urea,$/mt,312.5
+monthly,price_nominal,2013-08-01,Urea,$/mt,310.6
+monthly,price_nominal,2013-09-01,Urea,$/mt,301.0
+monthly,price_nominal,2013-10-01,Urea,$/mt,296.9
+monthly,price_nominal,2013-11-01,Urea,$/mt,305.0
+monthly,price_nominal,2013-12-01,Urea,$/mt,305.0
+monthly,price_nominal,2014-01-01,Urea,$/mt,330.0
+monthly,price_nominal,2014-02-01,Urea,$/mt,353.1
+monthly,price_nominal,2014-03-01,Urea,$/mt,327.5
+monthly,price_nominal,2014-04-01,Urea,$/mt,260.0
+monthly,price_nominal,2014-05-01,Urea,$/mt,265.0
+monthly,price_nominal,2014-06-01,Urea,$/mt,288.8
+monthly,price_nominal,2014-07-01,Urea,$/mt,305.0
+monthly,price_nominal,2014-08-01,Urea,$/mt,311.3
+monthly,price_nominal,2014-09-01,Urea,$/mt,317.5
+monthly,price_nominal,2014-10-01,Urea,$/mt,317.5
+monthly,price_nominal,2014-11-01,Urea,$/mt,317.5
+monthly,price_nominal,2014-12-01,Urea,$/mt,308.1
+monthly,price_nominal,2015-01-01,Urea,$/mt,305.0
+monthly,price_nominal,2015-02-01,Urea,$/mt,305.0
+monthly,price_nominal,2015-03-01,Urea,$/mt,295.5
+monthly,price_nominal,2015-04-01,Urea,$/mt,260.0
+monthly,price_nominal,2015-05-01,Urea,$/mt,265.0
+monthly,price_nominal,2015-06-01,Urea,$/mt,288.8
+monthly,price_nominal,2015-07-01,Urea,$/mt,283.8
+monthly,price_nominal,2015-08-01,Urea,$/mt,274.6
+monthly,price_nominal,2015-09-01,Urea,$/mt,279.4
+monthly,price_nominal,2015-10-01,Urea,$/mt,250.6
+monthly,price_nominal,2015-11-01,Urea,$/mt,263.6
+monthly,price_nominal,2015-12-01,Urea,$/mt,264.0
+monthly,price_nominal,2016-01-01,Urea,$/mt,233.9
+monthly,price_nominal,2016-02-01,Urea,$/mt,191.9
+monthly,price_nominal,2016-03-01,Urea,$/mt,201.8
+monthly,price_nominal,2016-04-01,Urea,$/mt,196.3
+monthly,price_nominal,2016-05-01,Urea,$/mt,198.4
+monthly,price_nominal,2016-06-01,Urea,$/mt,142.6
+monthly,price_nominal,2016-07-01,Urea,$/mt,181.0
+monthly,price_nominal,2016-08-01,Urea,$/mt,186.3
+monthly,price_nominal,2016-09-01,Urea,$/mt,187.3
+monthly,price_nominal,2016-10-01,Urea,$/mt,187.5
+monthly,price_nominal,2016-11-01,Urea,$/mt,205.0
+monthly,price_nominal,2016-12-01,Urea,$/mt,217.8
+monthly,price_nominal,2017-01-01,Urea,$/mt,233.8
+monthly,price_nominal,2017-02-01,Urea,$/mt,191.9
+monthly,price_nominal,2017-03-01,Urea,$/mt,223.5
+monthly,price_nominal,2017-04-01,Urea,$/mt,207.9
+monthly,price_nominal,2017-05-01,Urea,$/mt,178.8
+monthly,price_nominal,2017-06-01,Urea,$/mt,191.0
+monthly,price_nominal,2017-07-01,Urea,$/mt,181.0
+monthly,price_nominal,2017-08-01,Urea,$/mt,192.6
+monthly,price_nominal,2017-09-01,Urea,$/mt,219.0
+monthly,price_nominal,2017-10-01,Urea,$/mt,252.5
+monthly,price_nominal,2017-11-01,Urea,$/mt,280.0
+monthly,price_nominal,2017-12-01,Urea,$/mt,214.6
+monthly,price_nominal,2018-01-01,Urea,$/mt,219.6
+monthly,price_nominal,2018-02-01,Urea,$/mt,232.5
+monthly,price_nominal,2018-03-01,Urea,$/mt,232.5
+monthly,price_nominal,2018-04-01,Urea,$/mt,230.6
+monthly,price_nominal,2018-05-01,Urea,$/mt,221.9
+monthly,price_nominal,2018-06-01,Urea,$/mt,224.0
+monthly,price_nominal,2018-07-01,Urea,$/mt,252.5
+monthly,price_nominal,2018-08-01,Urea,$/mt,260.0
+monthly,price_nominal,2018-09-01,Urea,$/mt,267.5
+monthly,price_nominal,2018-10-01,Urea,$/mt,270.0
+monthly,price_nominal,2018-11-01,Urea,$/mt,305.6
+monthly,price_nominal,2018-12-01,Urea,$/mt,276.7
+monthly,price_nominal,2019-01-01,Urea,$/mt,260.0
+monthly,price_nominal,2019-02-01,Urea,$/mt,250.6
+monthly,price_nominal,2019-03-01,Urea,$/mt,247.5
+monthly,price_nominal,2019-04-01,Urea,$/mt,247.5
+monthly,price_nominal,2019-05-01,Urea,$/mt,247.5
+monthly,price_nominal,2019-06-01,Urea,$/mt,247.5
+monthly,price_nominal,2019-07-01,Urea,$/mt,263.5
+monthly,price_nominal,2019-08-01,Urea,$/mt,262.5
+monthly,price_nominal,2019-09-01,Urea,$/mt,237.8
+monthly,price_nominal,2019-10-01,Urea,$/mt,237.0
+monthly,price_nominal,2019-11-01,Urea,$/mt,224.5
+monthly,price_nominal,2019-12-01,Urea,$/mt,217.5
+monthly,price_nominal,2020-01-01,Urea,$/mt,215.4
+monthly,price_nominal,2020-02-01,Urea,$/mt,214.4
+monthly,price_nominal,2020-03-01,Urea,$/mt,231.1
+monthly,price_nominal,2020-04-01,Urea,$/mt,235.0
+monthly,price_nominal,2020-05-01,Urea,$/mt,201.9
+monthly,price_nominal,2020-06-01,Urea,$/mt,202.0
+monthly,price_nominal,2020-07-01,Urea,$/mt,214.4
+monthly,price_nominal,2020-08-01,Urea,$/mt,249.5
+monthly,price_nominal,2020-09-01,Urea,$/mt,250.5
+monthly,price_nominal,2020-10-01,Urea,$/mt,245.0
+monthly,price_nominal,2020-11-01,Urea,$/mt,245.0
+monthly,price_nominal,2020-12-01,Urea,$/mt,245.0
+monthly,price_nominal,2021-01-01,Urea,$/mt,265.0
+monthly,price_nominal,2021-02-01,Urea,$/mt,335.0
+monthly,price_nominal,2021-03-01,Urea,$/mt,352.9
+monthly,price_nominal,2021-04-01,Urea,$/mt,328.1
+monthly,price_nominal,2021-05-01,Urea,$/mt,331.6
+monthly,price_nominal,2021-06-01,Urea,$/mt,393.3
+monthly,price_nominal,2021-07-01,Urea,$/mt,441.5
+monthly,price_nominal,2021-08-01,Urea,$/mt,446.9
+monthly,price_nominal,2021-09-01,Urea,$/mt,418.8
+monthly,price_nominal,2021-10-01,Urea,$/mt,695.0
+monthly,price_nominal,2021-11-01,Urea,$/mt,900.5
+monthly,price_nominal,2021-12-01,Urea,$/mt,890.0
+monthly,price_nominal,2022-01-01,Urea,$/mt,846.4
+monthly,price_nominal,2022-02-01,Urea,$/mt,744.2
+monthly,price_nominal,2022-03-01,Urea,$/mt,872.5
+monthly,price_nominal,2022-04-01,Urea,$/mt,925.0
+monthly,price_nominal,2022-05-01,Urea,$/mt,707.5
+monthly,price_nominal,2022-06-01,Urea,$/mt,690.0
+monthly,price_nominal,2022-07-01,Urea,$/mt,601.0
+monthly,price_nominal,2022-08-01,Urea,$/mt,591.3
+monthly,price_nominal,2022-09-01,Urea,$/mt,678.0
+monthly,price_nominal,2022-10-01,Urea,$/mt,636.3
+monthly,price_nominal,2022-11-01,Urea,$/mt,588.8
+monthly,price_nominal,2022-12-01,Urea,$/mt,519.4
+monthly,price_nominal,2023-01-01,Urea,$/mt,443.8
+monthly,price_nominal,2023-02-01,Urea,$/mt,357.5
+monthly,price_nominal,2023-03-01,Urea,$/mt,313.5
+monthly,price_nominal,2023-04-01,Urea,$/mt,313.4
+monthly,price_nominal,2023-05-01,Urea,$/mt,329.3
+monthly,price_nominal,2023-06-01,Urea,$/mt,287.5
+monthly,price_nominal,2023-07-01,Urea,$/mt,334.6
+monthly,price_nominal,2023-08-01,Urea,$/mt,385.6
+monthly,price_nominal,2023-09-01,Urea,$/mt,380.0
+monthly,price_nominal,2023-10-01,Urea,$/mt,411.4
+monthly,price_nominal,2023-11-01,Urea,$/mt,385.5
+monthly,price_nominal,2023-12-01,Urea,$/mt,354.0
+monthly,price_nominal,2024-01-01,Urea,$/mt,335.4
+monthly,price_nominal,2024-02-01,Urea,$/mt,351.3
+monthly,price_nominal,2024-03-01,Urea,$/mt,330.0
+monthly,price_nominal,2024-04-01,Urea,$/mt,320.0
+monthly,price_nominal,2024-05-01,Urea,$/mt,284.8
+monthly,price_nominal,2024-06-01,Urea,$/mt,336.3
+monthly,price_nominal,2024-07-01,Urea,$/mt,342.5
+monthly,price_nominal,2024-08-01,Urea,$/mt,342.5
+monthly,price_nominal,2024-09-01,Urea,$/mt,337.5
+monthly,price_nominal,2024-10-01,Urea,$/mt,374.8
+monthly,price_nominal,2024-11-01,Urea,$/mt,352.3
+monthly,price_nominal,2024-12-01,Urea,$/mt,352.0
+monthly,price_nominal,2025-01-01,Urea,$/mt,380.5
+monthly,price_nominal,2025-02-01,Urea,$/mt,436.5
+monthly,price_nominal,2025-03-01,Urea,$/mt,394.5
+monthly,price_nominal,2025-04-01,Urea,$/mt,386.9
+monthly,price_nominal,2025-05-01,Urea,$/mt,392.0
+monthly,price_nominal,2025-06-01,Urea,$/mt,420.5
+monthly,price_nominal,2025-07-01,Urea,$/mt,496.0
+monthly,price_nominal,2025-08-01,Urea,$/mt,507.7
+monthly,price_nominal,2025-09-01,Urea,$/mt,461.1
+monthly,price_nominal,2025-10-01,Urea,$/mt,394.4
+monthly,price_nominal,2025-11-01,Urea,$/mt,409.3
+monthly,price_nominal,2025-12-01,Urea,$/mt,392.5
+monthly,price_nominal,2026-01-01,Urea,$/mt,415.4
+monthly,price_nominal,2026-02-01,Urea,$/mt,472.0
+monthly,price_nominal,2026-03-01,Urea,$/mt,725.6
+monthly,price_nominal,2026-04-01,Urea,$/mt,856.9
+monthly,price_nominal,2026-05-01,Urea,$/mt,770.5
+monthly,price_nominal,2026-06-01,Urea,$/mt,453.1
+monthly,price_nominal,2026-07-01,Urea,$/mt,400.0
+monthly,price_nominal,1960-01-01,Zinc,$/mt,261.0
+monthly,price_nominal,1960-02-01,Zinc,$/mt,245.0
+monthly,price_nominal,1960-03-01,Zinc,$/mt,249.0
+monthly,price_nominal,1960-04-01,Zinc,$/mt,255.0
+monthly,price_nominal,1960-05-01,Zinc,$/mt,254.0
+monthly,price_nominal,1960-06-01,Zinc,$/mt,250.0
+monthly,price_nominal,1960-07-01,Zinc,$/mt,249.0
+monthly,price_nominal,1960-08-01,Zinc,$/mt,241.0
+monthly,price_nominal,1960-09-01,Zinc,$/mt,240.0
+monthly,price_nominal,1960-10-01,Zinc,$/mt,242.0
+monthly,price_nominal,1960-11-01,Zinc,$/mt,241.0
+monthly,price_nominal,1960-12-01,Zinc,$/mt,228.0
+monthly,price_nominal,1961-01-01,Zinc,$/mt,218.0
+monthly,price_nominal,1961-02-01,Zinc,$/mt,228.0
+monthly,price_nominal,1961-03-01,Zinc,$/mt,233.0
+monthly,price_nominal,1961-04-01,Zinc,$/mt,231.0
+monthly,price_nominal,1961-05-01,Zinc,$/mt,227.0
+monthly,price_nominal,1961-06-01,Zinc,$/mt,218.0
+monthly,price_nominal,1961-07-01,Zinc,$/mt,215.0
+monthly,price_nominal,1961-08-01,Zinc,$/mt,211.0
+monthly,price_nominal,1961-09-01,Zinc,$/mt,204.0
+monthly,price_nominal,1961-10-01,Zinc,$/mt,198.0
+monthly,price_nominal,1961-11-01,Zinc,$/mt,192.0
+monthly,price_nominal,1961-12-01,Zinc,$/mt,197.0
+monthly,price_nominal,1962-01-01,Zinc,$/mt,194.0
+monthly,price_nominal,1962-02-01,Zinc,$/mt,190.0
+monthly,price_nominal,1962-03-01,Zinc,$/mt,191.0
+monthly,price_nominal,1962-04-01,Zinc,$/mt,191.0
+monthly,price_nominal,1962-05-01,Zinc,$/mt,189.0
+monthly,price_nominal,1962-06-01,Zinc,$/mt,185.0
+monthly,price_nominal,1962-07-01,Zinc,$/mt,182.0
+monthly,price_nominal,1962-08-01,Zinc,$/mt,178.0
+monthly,price_nominal,1962-09-01,Zinc,$/mt,177.0
+monthly,price_nominal,1962-10-01,Zinc,$/mt,182.0
+monthly,price_nominal,1962-11-01,Zinc,$/mt,189.0
+monthly,price_nominal,1962-12-01,Zinc,$/mt,185.0
+monthly,price_nominal,1963-01-01,Zinc,$/mt,186.0
+monthly,price_nominal,1963-02-01,Zinc,$/mt,192.0
+monthly,price_nominal,1963-03-01,Zinc,$/mt,198.0
+monthly,price_nominal,1963-04-01,Zinc,$/mt,204.0
+monthly,price_nominal,1963-05-01,Zinc,$/mt,209.0
+monthly,price_nominal,1963-06-01,Zinc,$/mt,209.0
+monthly,price_nominal,1963-07-01,Zinc,$/mt,205.0
+monthly,price_nominal,1963-08-01,Zinc,$/mt,210.0
+monthly,price_nominal,1963-09-01,Zinc,$/mt,211.0
+monthly,price_nominal,1963-10-01,Zinc,$/mt,221.0
+monthly,price_nominal,1963-11-01,Zinc,$/mt,232.0
+monthly,price_nominal,1963-12-01,Zinc,$/mt,261.0
+monthly,price_nominal,1964-01-01,Zinc,$/mt,264.0
+monthly,price_nominal,1964-02-01,Zinc,$/mt,271.0
+monthly,price_nominal,1964-03-01,Zinc,$/mt,277.0
+monthly,price_nominal,1964-04-01,Zinc,$/mt,299.0
+monthly,price_nominal,1964-05-01,Zinc,$/mt,343.0
+monthly,price_nominal,1964-06-01,Zinc,$/mt,357.0
+monthly,price_nominal,1964-07-01,Zinc,$/mt,385.0
+monthly,price_nominal,1964-08-01,Zinc,$/mt,345.0
+monthly,price_nominal,1964-09-01,Zinc,$/mt,355.0
+monthly,price_nominal,1964-10-01,Zinc,$/mt,334.0
+monthly,price_nominal,1964-11-01,Zinc,$/mt,345.0
+monthly,price_nominal,1964-12-01,Zinc,$/mt,343.0
+monthly,price_nominal,1965-01-01,Zinc,$/mt,322.0
+monthly,price_nominal,1965-02-01,Zinc,$/mt,320.0
+monthly,price_nominal,1965-03-01,Zinc,$/mt,316.0
+monthly,price_nominal,1965-04-01,Zinc,$/mt,316.0
+monthly,price_nominal,1965-05-01,Zinc,$/mt,323.0
+monthly,price_nominal,1965-06-01,Zinc,$/mt,314.0
+monthly,price_nominal,1965-07-01,Zinc,$/mt,310.0
+monthly,price_nominal,1965-08-01,Zinc,$/mt,304.0
+monthly,price_nominal,1965-09-01,Zinc,$/mt,300.0
+monthly,price_nominal,1965-10-01,Zinc,$/mt,308.0
+monthly,price_nominal,1965-11-01,Zinc,$/mt,299.0
+monthly,price_nominal,1965-12-01,Zinc,$/mt,303.0
+monthly,price_nominal,1966-01-01,Zinc,$/mt,303.0
+monthly,price_nominal,1966-02-01,Zinc,$/mt,300.0
+monthly,price_nominal,1966-03-01,Zinc,$/mt,301.0
+monthly,price_nominal,1966-04-01,Zinc,$/mt,279.0
+monthly,price_nominal,1966-05-01,Zinc,$/mt,270.0
+monthly,price_nominal,1966-06-01,Zinc,$/mt,272.0
+monthly,price_nominal,1966-07-01,Zinc,$/mt,265.0
+monthly,price_nominal,1966-08-01,Zinc,$/mt,265.0
+monthly,price_nominal,1966-09-01,Zinc,$/mt,271.0
+monthly,price_nominal,1966-10-01,Zinc,$/mt,276.0
+monthly,price_nominal,1966-11-01,Zinc,$/mt,288.0
+monthly,price_nominal,1966-12-01,Zinc,$/mt,286.0
+monthly,price_nominal,1967-01-01,Zinc,$/mt,280.0
+monthly,price_nominal,1967-02-01,Zinc,$/mt,282.0
+monthly,price_nominal,1967-03-01,Zinc,$/mt,279.0
+monthly,price_nominal,1967-04-01,Zinc,$/mt,272.0
+monthly,price_nominal,1967-05-01,Zinc,$/mt,275.0
+monthly,price_nominal,1967-06-01,Zinc,$/mt,274.0
+monthly,price_nominal,1967-07-01,Zinc,$/mt,267.0
+monthly,price_nominal,1967-08-01,Zinc,$/mt,269.0
+monthly,price_nominal,1967-09-01,Zinc,$/mt,265.0
+monthly,price_nominal,1967-10-01,Zinc,$/mt,264.0
+monthly,price_nominal,1967-11-01,Zinc,$/mt,287.0
+monthly,price_nominal,1967-12-01,Zinc,$/mt,266.0
+monthly,price_nominal,1968-01-01,Zinc,$/mt,263.0
+monthly,price_nominal,1968-02-01,Zinc,$/mt,260.0
+monthly,price_nominal,1968-03-01,Zinc,$/mt,258.0
+monthly,price_nominal,1968-04-01,Zinc,$/mt,258.0
+monthly,price_nominal,1968-05-01,Zinc,$/mt,262.0
+monthly,price_nominal,1968-06-01,Zinc,$/mt,262.0
+monthly,price_nominal,1968-07-01,Zinc,$/mt,266.0
+monthly,price_nominal,1968-08-01,Zinc,$/mt,269.0
+monthly,price_nominal,1968-09-01,Zinc,$/mt,263.0
+monthly,price_nominal,1968-10-01,Zinc,$/mt,262.0
+monthly,price_nominal,1968-11-01,Zinc,$/mt,264.0
+monthly,price_nominal,1968-12-01,Zinc,$/mt,269.0
+monthly,price_nominal,1969-01-01,Zinc,$/mt,269.0
+monthly,price_nominal,1969-02-01,Zinc,$/mt,267.0
+monthly,price_nominal,1969-03-01,Zinc,$/mt,272.0
+monthly,price_nominal,1969-04-01,Zinc,$/mt,273.0
+monthly,price_nominal,1969-05-01,Zinc,$/mt,279.0
+monthly,price_nominal,1969-06-01,Zinc,$/mt,281.0
+monthly,price_nominal,1969-07-01,Zinc,$/mt,284.0
+monthly,price_nominal,1969-08-01,Zinc,$/mt,294.0
+monthly,price_nominal,1969-09-01,Zinc,$/mt,299.0
+monthly,price_nominal,1969-10-01,Zinc,$/mt,299.0
+monthly,price_nominal,1969-11-01,Zinc,$/mt,310.0
+monthly,price_nominal,1969-12-01,Zinc,$/mt,310.0
+monthly,price_nominal,1970-01-01,Zinc,$/mt,302.0
+monthly,price_nominal,1970-02-01,Zinc,$/mt,298.0
+monthly,price_nominal,1970-03-01,Zinc,$/mt,296.0
+monthly,price_nominal,1970-04-01,Zinc,$/mt,293.0
+monthly,price_nominal,1970-05-01,Zinc,$/mt,292.0
+monthly,price_nominal,1970-06-01,Zinc,$/mt,293.0
+monthly,price_nominal,1970-07-01,Zinc,$/mt,298.0
+monthly,price_nominal,1970-08-01,Zinc,$/mt,298.0
+monthly,price_nominal,1970-09-01,Zinc,$/mt,300.0
+monthly,price_nominal,1970-10-01,Zinc,$/mt,297.0
+monthly,price_nominal,1970-11-01,Zinc,$/mt,293.0
+monthly,price_nominal,1970-12-01,Zinc,$/mt,289.0
+monthly,price_nominal,1971-01-01,Zinc,$/mt,285.0
+monthly,price_nominal,1971-02-01,Zinc,$/mt,272.0
+monthly,price_nominal,1971-03-01,Zinc,$/mt,284.0
+monthly,price_nominal,1971-04-01,Zinc,$/mt,284.0
+monthly,price_nominal,1971-05-01,Zinc,$/mt,288.0
+monthly,price_nominal,1971-06-01,Zinc,$/mt,309.0
+monthly,price_nominal,1971-07-01,Zinc,$/mt,318.0
+monthly,price_nominal,1971-08-01,Zinc,$/mt,323.0
+monthly,price_nominal,1971-09-01,Zinc,$/mt,311.0
+monthly,price_nominal,1971-10-01,Zinc,$/mt,337.0
+monthly,price_nominal,1971-11-01,Zinc,$/mt,344.0
+monthly,price_nominal,1971-12-01,Zinc,$/mt,359.0
+monthly,price_nominal,1972-01-01,Zinc,$/mt,380.0
+monthly,price_nominal,1972-02-01,Zinc,$/mt,390.0
+monthly,price_nominal,1972-03-01,Zinc,$/mt,397.0
+monthly,price_nominal,1972-04-01,Zinc,$/mt,395.0
+monthly,price_nominal,1972-05-01,Zinc,$/mt,386.0
+monthly,price_nominal,1972-06-01,Zinc,$/mt,371.0
+monthly,price_nominal,1972-07-01,Zinc,$/mt,364.0
+monthly,price_nominal,1972-08-01,Zinc,$/mt,364.0
+monthly,price_nominal,1972-09-01,Zinc,$/mt,368.0
+monthly,price_nominal,1972-10-01,Zinc,$/mt,364.0
+monthly,price_nominal,1972-11-01,Zinc,$/mt,379.0
+monthly,price_nominal,1972-12-01,Zinc,$/mt,375.0
+monthly,price_nominal,1973-01-01,Zinc,$/mt,387.0
+monthly,price_nominal,1973-02-01,Zinc,$/mt,422.0
+monthly,price_nominal,1973-03-01,Zinc,$/mt,474.0
+monthly,price_nominal,1973-04-01,Zinc,$/mt,513.0
+monthly,price_nominal,1973-05-01,Zinc,$/mt,549.0
+monthly,price_nominal,1973-06-01,Zinc,$/mt,656.0
+monthly,price_nominal,1973-07-01,Zinc,$/mt,842.0
+monthly,price_nominal,1973-08-01,Zinc,$/mt,914.0
+monthly,price_nominal,1973-09-01,Zinc,$/mt,976.0
+monthly,price_nominal,1973-10-01,Zinc,$/mt,1163.0
+monthly,price_nominal,1973-11-01,Zinc,$/mt,1625.0
+monthly,price_nominal,1973-12-01,Zinc,$/mt,1623.0
+monthly,price_nominal,1974-01-01,Zinc,$/mt,1330.0
+monthly,price_nominal,1974-02-01,Zinc,$/mt,1516.0
+monthly,price_nominal,1974-03-01,Zinc,$/mt,1630.0
+monthly,price_nominal,1974-04-01,Zinc,$/mt,1743.0
+monthly,price_nominal,1974-05-01,Zinc,$/mt,1782.0
+monthly,price_nominal,1974-06-01,Zinc,$/mt,1410.0
+monthly,price_nominal,1974-07-01,Zinc,$/mt,1097.0
+monthly,price_nominal,1974-08-01,Zinc,$/mt,1066.0
+monthly,price_nominal,1974-09-01,Zinc,$/mt,911.0
+monthly,price_nominal,1974-10-01,Zinc,$/mt,825.0
+monthly,price_nominal,1974-11-01,Zinc,$/mt,794.0
+monthly,price_nominal,1974-12-01,Zinc,$/mt,771.0
+monthly,price_nominal,1975-01-01,Zinc,$/mt,799.0
+monthly,price_nominal,1975-02-01,Zinc,$/mt,794.0
+monthly,price_nominal,1975-03-01,Zinc,$/mt,803.0
+monthly,price_nominal,1975-04-01,Zinc,$/mt,783.0
+monthly,price_nominal,1975-05-01,Zinc,$/mt,747.0
+monthly,price_nominal,1975-06-01,Zinc,$/mt,751.0
+monthly,price_nominal,1975-07-01,Zinc,$/mt,707.0
+monthly,price_nominal,1975-08-01,Zinc,$/mt,737.0
+monthly,price_nominal,1975-09-01,Zinc,$/mt,724.0
+monthly,price_nominal,1975-10-01,Zinc,$/mt,706.0
+monthly,price_nominal,1975-11-01,Zinc,$/mt,705.0
+monthly,price_nominal,1975-12-01,Zinc,$/mt,686.0
+monthly,price_nominal,1976-01-01,Zinc,$/mt,692.0
+monthly,price_nominal,1976-02-01,Zinc,$/mt,690.0
+monthly,price_nominal,1976-03-01,Zinc,$/mt,728.0
+monthly,price_nominal,1976-04-01,Zinc,$/mt,789.0
+monthly,price_nominal,1976-05-01,Zinc,$/mt,774.0
+monthly,price_nominal,1976-06-01,Zinc,$/mt,750.0
+monthly,price_nominal,1976-07-01,Zinc,$/mt,776.0
+monthly,price_nominal,1976-08-01,Zinc,$/mt,741.0
+monthly,price_nominal,1976-09-01,Zinc,$/mt,712.0
+monthly,price_nominal,1976-10-01,Zinc,$/mt,639.0
+monthly,price_nominal,1976-11-01,Zinc,$/mt,604.0
+monthly,price_nominal,1976-12-01,Zinc,$/mt,642.0
+monthly,price_nominal,1977-01-01,Zinc,$/mt,692.0
+monthly,price_nominal,1977-02-01,Zinc,$/mt,703.0
+monthly,price_nominal,1977-03-01,Zinc,$/mt,719.0
+monthly,price_nominal,1977-04-01,Zinc,$/mt,655.0
+monthly,price_nominal,1977-05-01,Zinc,$/mt,611.0
+monthly,price_nominal,1977-06-01,Zinc,$/mt,542.0
+monthly,price_nominal,1977-07-01,Zinc,$/mt,542.0
+monthly,price_nominal,1977-08-01,Zinc,$/mt,520.0
+monthly,price_nominal,1977-09-01,Zinc,$/mt,518.0
+monthly,price_nominal,1977-10-01,Zinc,$/mt,511.0
+monthly,price_nominal,1977-11-01,Zinc,$/mt,525.0
+monthly,price_nominal,1977-12-01,Zinc,$/mt,538.0
+monthly,price_nominal,1978-01-01,Zinc,$/mt,518.0
+monthly,price_nominal,1978-02-01,Zinc,$/mt,478.0
+monthly,price_nominal,1978-03-01,Zinc,$/mt,507.0
+monthly,price_nominal,1978-04-01,Zinc,$/mt,553.0
+monthly,price_nominal,1978-05-01,Zinc,$/mt,562.0
+monthly,price_nominal,1978-06-01,Zinc,$/mt,578.0
+monthly,price_nominal,1978-07-01,Zinc,$/mt,584.0
+monthly,price_nominal,1978-08-01,Zinc,$/mt,618.0
+monthly,price_nominal,1978-09-01,Zinc,$/mt,634.0
+monthly,price_nominal,1978-10-01,Zinc,$/mt,713.0
+monthly,price_nominal,1978-11-01,Zinc,$/mt,695.0
+monthly,price_nominal,1978-12-01,Zinc,$/mt,687.0
+monthly,price_nominal,1979-01-01,Zinc,$/mt,720.0
+monthly,price_nominal,1979-02-01,Zinc,$/mt,793.0
+monthly,price_nominal,1979-03-01,Zinc,$/mt,795.0
+monthly,price_nominal,1979-04-01,Zinc,$/mt,789.0
+monthly,price_nominal,1979-05-01,Zinc,$/mt,778.0
+monthly,price_nominal,1979-06-01,Zinc,$/mt,754.0
+monthly,price_nominal,1979-07-01,Zinc,$/mt,722.0
+monthly,price_nominal,1979-08-01,Zinc,$/mt,665.0
+monthly,price_nominal,1979-09-01,Zinc,$/mt,724.0
+monthly,price_nominal,1979-10-01,Zinc,$/mt,707.0
+monthly,price_nominal,1979-11-01,Zinc,$/mt,702.0
+monthly,price_nominal,1979-12-01,Zinc,$/mt,751.0
+monthly,price_nominal,1980-01-01,Zinc,$/mt,774.0
+monthly,price_nominal,1980-02-01,Zinc,$/mt,870.0
+monthly,price_nominal,1980-03-01,Zinc,$/mt,743.0
+monthly,price_nominal,1980-04-01,Zinc,$/mt,708.0
+monthly,price_nominal,1980-05-01,Zinc,$/mt,692.0
+monthly,price_nominal,1980-06-01,Zinc,$/mt,678.0
+monthly,price_nominal,1980-07-01,Zinc,$/mt,714.0
+monthly,price_nominal,1980-08-01,Zinc,$/mt,769.0
+monthly,price_nominal,1980-09-01,Zinc,$/mt,796.0
+monthly,price_nominal,1980-10-01,Zinc,$/mt,805.0
+monthly,price_nominal,1980-11-01,Zinc,$/mt,802.0
+monthly,price_nominal,1980-12-01,Zinc,$/mt,784.0
+monthly,price_nominal,1981-01-01,Zinc,$/mt,777.0
+monthly,price_nominal,1981-02-01,Zinc,$/mt,731.0
+monthly,price_nominal,1981-03-01,Zinc,$/mt,751.0
+monthly,price_nominal,1981-04-01,Zinc,$/mt,824.0
+monthly,price_nominal,1981-05-01,Zinc,$/mt,851.0
+monthly,price_nominal,1981-06-01,Zinc,$/mt,840.0
+monthly,price_nominal,1981-07-01,Zinc,$/mt,865.0
+monthly,price_nominal,1981-08-01,Zinc,$/mt,955.0
+monthly,price_nominal,1981-09-01,Zinc,$/mt,939.0
+monthly,price_nominal,1981-10-01,Zinc,$/mt,892.0
+monthly,price_nominal,1981-11-01,Zinc,$/mt,877.0
+monthly,price_nominal,1981-12-01,Zinc,$/mt,846.0
+monthly,price_nominal,1982-01-01,Zinc,$/mt,819.0
+monthly,price_nominal,1982-02-01,Zinc,$/mt,823.0
+monthly,price_nominal,1982-03-01,Zinc,$/mt,790.0
+monthly,price_nominal,1982-04-01,Zinc,$/mt,743.0
+monthly,price_nominal,1982-05-01,Zinc,$/mt,750.0
+monthly,price_nominal,1982-06-01,Zinc,$/mt,692.0
+monthly,price_nominal,1982-07-01,Zinc,$/mt,727.0
+monthly,price_nominal,1982-08-01,Zinc,$/mt,716.0
+monthly,price_nominal,1982-09-01,Zinc,$/mt,750.0
+monthly,price_nominal,1982-10-01,Zinc,$/mt,751.0
+monthly,price_nominal,1982-11-01,Zinc,$/mt,710.0
+monthly,price_nominal,1982-12-01,Zinc,$/mt,669.0
+monthly,price_nominal,1983-01-01,Zinc,$/mt,699.0
+monthly,price_nominal,1983-02-01,Zinc,$/mt,681.0
+monthly,price_nominal,1983-03-01,Zinc,$/mt,678.0
+monthly,price_nominal,1983-04-01,Zinc,$/mt,698.0
+monthly,price_nominal,1983-05-01,Zinc,$/mt,736.0
+monthly,price_nominal,1983-06-01,Zinc,$/mt,718.0
+monthly,price_nominal,1983-07-01,Zinc,$/mt,740.0
+monthly,price_nominal,1983-08-01,Zinc,$/mt,809.0
+monthly,price_nominal,1983-09-01,Zinc,$/mt,838.0
+monthly,price_nominal,1983-10-01,Zinc,$/mt,859.0
+monthly,price_nominal,1983-11-01,Zinc,$/mt,859.0
+monthly,price_nominal,1983-12-01,Zinc,$/mt,857.0
+monthly,price_nominal,1984-01-01,Zinc,$/mt,958.0
+monthly,price_nominal,1984-02-01,Zinc,$/mt,998.0
+monthly,price_nominal,1984-03-01,Zinc,$/mt,1041.0
+monthly,price_nominal,1984-04-01,Zinc,$/mt,1004.0
+monthly,price_nominal,1984-05-01,Zinc,$/mt,1001.0
+monthly,price_nominal,1984-06-01,Zinc,$/mt,942.0
+monthly,price_nominal,1984-07-01,Zinc,$/mt,854.0
+monthly,price_nominal,1984-08-01,Zinc,$/mt,834.0
+monthly,price_nominal,1984-09-01,Zinc,$/mt,873.0
+monthly,price_nominal,1984-10-01,Zinc,$/mt,844.0
+monthly,price_nominal,1984-11-01,Zinc,$/mt,855.0
+monthly,price_nominal,1984-12-01,Zinc,$/mt,860.0
+monthly,price_nominal,1985-01-01,Zinc,$/mt,867.0
+monthly,price_nominal,1985-02-01,Zinc,$/mt,887.0
+monthly,price_nominal,1985-03-01,Zinc,$/mt,921.0
+monthly,price_nominal,1985-04-01,Zinc,$/mt,931.0
+monthly,price_nominal,1985-05-01,Zinc,$/mt,881.0
+monthly,price_nominal,1985-06-01,Zinc,$/mt,808.0
+monthly,price_nominal,1985-07-01,Zinc,$/mt,767.0
+monthly,price_nominal,1985-08-01,Zinc,$/mt,735.0
+monthly,price_nominal,1985-09-01,Zinc,$/mt,690.0
+monthly,price_nominal,1985-10-01,Zinc,$/mt,632.0
+monthly,price_nominal,1985-11-01,Zinc,$/mt,598.0
+monthly,price_nominal,1985-12-01,Zinc,$/mt,685.0
+monthly,price_nominal,1986-01-01,Zinc,$/mt,644.0
+monthly,price_nominal,1986-02-01,Zinc,$/mt,609.0
+monthly,price_nominal,1986-03-01,Zinc,$/mt,626.0
+monthly,price_nominal,1986-04-01,Zinc,$/mt,660.0
+monthly,price_nominal,1986-05-01,Zinc,$/mt,707.0
+monthly,price_nominal,1986-06-01,Zinc,$/mt,804.0
+monthly,price_nominal,1986-07-01,Zinc,$/mt,807.0
+monthly,price_nominal,1986-08-01,Zinc,$/mt,816.0
+monthly,price_nominal,1986-09-01,Zinc,$/mt,871.0
+monthly,price_nominal,1986-10-01,Zinc,$/mt,886.0
+monthly,price_nominal,1986-11-01,Zinc,$/mt,820.0
+monthly,price_nominal,1986-12-01,Zinc,$/mt,798.0
+monthly,price_nominal,1987-01-01,Zinc,$/mt,760.0
+monthly,price_nominal,1987-02-01,Zinc,$/mt,740.0
+monthly,price_nominal,1987-03-01,Zinc,$/mt,732.0
+monthly,price_nominal,1987-04-01,Zinc,$/mt,762.0
+monthly,price_nominal,1987-05-01,Zinc,$/mt,839.0
+monthly,price_nominal,1987-06-01,Zinc,$/mt,878.0
+monthly,price_nominal,1987-07-01,Zinc,$/mt,830.0
+monthly,price_nominal,1987-08-01,Zinc,$/mt,804.0
+monthly,price_nominal,1987-09-01,Zinc,$/mt,757.0
+monthly,price_nominal,1987-10-01,Zinc,$/mt,770.0
+monthly,price_nominal,1987-11-01,Zinc,$/mt,848.0
+monthly,price_nominal,1987-12-01,Zinc,$/mt,866.0
+monthly,price_nominal,1988-01-01,Zinc,$/mt,879.0
+monthly,price_nominal,1988-02-01,Zinc,$/mt,876.0
+monthly,price_nominal,1988-03-01,Zinc,$/mt,982.0
+monthly,price_nominal,1988-04-01,Zinc,$/mt,1069.0
+monthly,price_nominal,1988-05-01,Zinc,$/mt,1177.0
+monthly,price_nominal,1988-06-01,Zinc,$/mt,1365.0
+monthly,price_nominal,1988-07-01,Zinc,$/mt,1237.0
+monthly,price_nominal,1988-08-01,Zinc,$/mt,1309.0
+monthly,price_nominal,1988-09-01,Zinc,$/mt,1330.0
+monthly,price_nominal,1988-10-01,Zinc,$/mt,1520.0
+monthly,price_nominal,1988-11-01,Zinc,$/mt,1559.0
+monthly,price_nominal,1988-12-01,Zinc,$/mt,1594.0
+monthly,price_nominal,1989-01-01,Zinc,$/mt,1734.0
+monthly,price_nominal,1989-02-01,Zinc,$/mt,1932.0
+monthly,price_nominal,1989-03-01,Zinc,$/mt,1962.0
+monthly,price_nominal,1989-04-01,Zinc,$/mt,1656.0
+monthly,price_nominal,1989-05-01,Zinc,$/mt,1628.0
+monthly,price_nominal,1989-06-01,Zinc,$/mt,1539.0
+monthly,price_nominal,1989-07-01,Zinc,$/mt,1617.0
+monthly,price_nominal,1989-08-01,Zinc,$/mt,1730.0
+monthly,price_nominal,1989-09-01,Zinc,$/mt,1629.0
+monthly,price_nominal,1989-10-01,Zinc,$/mt,1585.0
+monthly,price_nominal,1989-11-01,Zinc,$/mt,1438.0
+monthly,price_nominal,1989-12-01,Zinc,$/mt,1455.0
+monthly,price_nominal,1990-01-01,Zinc,$/mt,1297.0
+monthly,price_nominal,1990-02-01,Zinc,$/mt,1397.0
+monthly,price_nominal,1990-03-01,Zinc,$/mt,1607.0
+monthly,price_nominal,1990-04-01,Zinc,$/mt,1686.0
+monthly,price_nominal,1990-05-01,Zinc,$/mt,1775.0
+monthly,price_nominal,1990-06-01,Zinc,$/mt,1715.0
+monthly,price_nominal,1990-07-01,Zinc,$/mt,1637.0
+monthly,price_nominal,1990-08-01,Zinc,$/mt,1615.0
+monthly,price_nominal,1990-09-01,Zinc,$/mt,1538.0
+monthly,price_nominal,1990-10-01,Zinc,$/mt,1353.0
+monthly,price_nominal,1990-11-01,Zinc,$/mt,1278.0
+monthly,price_nominal,1990-12-01,Zinc,$/mt,1265.0
+monthly,price_nominal,1991-01-01,Zinc,$/mt,1206.0
+monthly,price_nominal,1991-02-01,Zinc,$/mt,1188.0
+monthly,price_nominal,1991-03-01,Zinc,$/mt,1199.0
+monthly,price_nominal,1991-04-01,Zinc,$/mt,1253.0
+monthly,price_nominal,1991-05-01,Zinc,$/mt,1091.0
+monthly,price_nominal,1991-06-01,Zinc,$/mt,1062.0
+monthly,price_nominal,1991-07-01,Zinc,$/mt,1063.0
+monthly,price_nominal,1991-08-01,Zinc,$/mt,1046.0
+monthly,price_nominal,1991-09-01,Zinc,$/mt,1023.0
+monthly,price_nominal,1991-10-01,Zinc,$/mt,992.0
+monthly,price_nominal,1991-11-01,Zinc,$/mt,1093.0
+monthly,price_nominal,1991-12-01,Zinc,$/mt,1188.0
+monthly,price_nominal,1992-01-01,Zinc,$/mt,1154.0
+monthly,price_nominal,1992-02-01,Zinc,$/mt,1131.0
+monthly,price_nominal,1992-03-01,Zinc,$/mt,1215.0
+monthly,price_nominal,1992-04-01,Zinc,$/mt,1304.0
+monthly,price_nominal,1992-05-01,Zinc,$/mt,1373.0
+monthly,price_nominal,1992-06-01,Zinc,$/mt,1385.0
+monthly,price_nominal,1992-07-01,Zinc,$/mt,1320.0
+monthly,price_nominal,1992-08-01,Zinc,$/mt,1360.0
+monthly,price_nominal,1992-09-01,Zinc,$/mt,1367.0
+monthly,price_nominal,1992-10-01,Zinc,$/mt,1164.0
+monthly,price_nominal,1992-11-01,Zinc,$/mt,1047.0
+monthly,price_nominal,1992-12-01,Zinc,$/mt,1058.0
+monthly,price_nominal,1993-01-01,Zinc,$/mt,1061.0
+monthly,price_nominal,1993-02-01,Zinc,$/mt,1072.0
+monthly,price_nominal,1993-03-01,Zinc,$/mt,996.0
+monthly,price_nominal,1993-04-01,Zinc,$/mt,1005.0
+monthly,price_nominal,1993-05-01,Zinc,$/mt,980.0
+monthly,price_nominal,1993-06-01,Zinc,$/mt,926.0
+monthly,price_nominal,1993-07-01,Zinc,$/mt,928.0
+monthly,price_nominal,1993-08-01,Zinc,$/mt,884.0
+monthly,price_nominal,1993-09-01,Zinc,$/mt,874.0
+monthly,price_nominal,1993-10-01,Zinc,$/mt,915.0
+monthly,price_nominal,1993-11-01,Zinc,$/mt,928.0
+monthly,price_nominal,1993-12-01,Zinc,$/mt,974.0
+monthly,price_nominal,1994-01-01,Zinc,$/mt,997.0
+monthly,price_nominal,1994-02-01,Zinc,$/mt,969.0
+monthly,price_nominal,1994-03-01,Zinc,$/mt,936.0
+monthly,price_nominal,1994-04-01,Zinc,$/mt,924.0
+monthly,price_nominal,1994-05-01,Zinc,$/mt,956.0
+monthly,price_nominal,1994-06-01,Zinc,$/mt,966.0
+monthly,price_nominal,1994-07-01,Zinc,$/mt,964.0
+monthly,price_nominal,1994-08-01,Zinc,$/mt,945.0
+monthly,price_nominal,1994-09-01,Zinc,$/mt,992.0
+monthly,price_nominal,1994-10-01,Zinc,$/mt,1059.0
+monthly,price_nominal,1994-11-01,Zinc,$/mt,1152.0
+monthly,price_nominal,1994-12-01,Zinc,$/mt,1114.0
+monthly,price_nominal,1995-01-01,Zinc,$/mt,1157.0
+monthly,price_nominal,1995-02-01,Zinc,$/mt,1032.0
+monthly,price_nominal,1995-03-01,Zinc,$/mt,1022.0
+monthly,price_nominal,1995-04-01,Zinc,$/mt,1061.0
+monthly,price_nominal,1995-05-01,Zinc,$/mt,1036.0
+monthly,price_nominal,1995-06-01,Zinc,$/mt,1010.0
+monthly,price_nominal,1995-07-01,Zinc,$/mt,1027.0
+monthly,price_nominal,1995-08-01,Zinc,$/mt,1014.0
+monthly,price_nominal,1995-09-01,Zinc,$/mt,986.0
+monthly,price_nominal,1995-10-01,Zinc,$/mt,979.0
+monthly,price_nominal,1995-11-01,Zinc,$/mt,1031.0
+monthly,price_nominal,1995-12-01,Zinc,$/mt,1018.0
+monthly,price_nominal,1996-01-01,Zinc,$/mt,1019.0
+monthly,price_nominal,1996-02-01,Zinc,$/mt,1036.0
+monthly,price_nominal,1996-03-01,Zinc,$/mt,1064.0
+monthly,price_nominal,1996-04-01,Zinc,$/mt,1045.0
+monthly,price_nominal,1996-05-01,Zinc,$/mt,1036.0
+monthly,price_nominal,1996-06-01,Zinc,$/mt,1009.0
+monthly,price_nominal,1996-07-01,Zinc,$/mt,1000.0
+monthly,price_nominal,1996-08-01,Zinc,$/mt,1007.0
+monthly,price_nominal,1996-09-01,Zinc,$/mt,1000.0
+monthly,price_nominal,1996-10-01,Zinc,$/mt,1003.0
+monthly,price_nominal,1996-11-01,Zinc,$/mt,1047.0
+monthly,price_nominal,1996-12-01,Zinc,$/mt,1036.0
+monthly,price_nominal,1997-01-01,Zinc,$/mt,1087.0
+monthly,price_nominal,1997-02-01,Zinc,$/mt,1179.0
+monthly,price_nominal,1997-03-01,Zinc,$/mt,1255.0
+monthly,price_nominal,1997-04-01,Zinc,$/mt,1240.0
+monthly,price_nominal,1997-05-01,Zinc,$/mt,1311.0
+monthly,price_nominal,1997-06-01,Zinc,$/mt,1354.0
+monthly,price_nominal,1997-07-01,Zinc,$/mt,1518.0
+monthly,price_nominal,1997-08-01,Zinc,$/mt,1654.0
+monthly,price_nominal,1997-09-01,Zinc,$/mt,1641.0
+monthly,price_nominal,1997-10-01,Zinc,$/mt,1280.0
+monthly,price_nominal,1997-11-01,Zinc,$/mt,1173.0
+monthly,price_nominal,1997-12-01,Zinc,$/mt,1102.0
+monthly,price_nominal,1998-01-01,Zinc,$/mt,1097.0
+monthly,price_nominal,1998-02-01,Zinc,$/mt,1044.0
+monthly,price_nominal,1998-03-01,Zinc,$/mt,1048.0
+monthly,price_nominal,1998-04-01,Zinc,$/mt,1097.0
+monthly,price_nominal,1998-05-01,Zinc,$/mt,1061.0
+monthly,price_nominal,1998-06-01,Zinc,$/mt,1010.0
+monthly,price_nominal,1998-07-01,Zinc,$/mt,1040.0
+monthly,price_nominal,1998-08-01,Zinc,$/mt,1030.0
+monthly,price_nominal,1998-09-01,Zinc,$/mt,1000.0
+monthly,price_nominal,1998-10-01,Zinc,$/mt,941.0
+monthly,price_nominal,1998-11-01,Zinc,$/mt,967.0
+monthly,price_nominal,1998-12-01,Zinc,$/mt,959.0
+monthly,price_nominal,1999-01-01,Zinc,$/mt,933.0
+monthly,price_nominal,1999-02-01,Zinc,$/mt,1017.0
+monthly,price_nominal,1999-03-01,Zinc,$/mt,1030.0
+monthly,price_nominal,1999-04-01,Zinc,$/mt,1019.0
+monthly,price_nominal,1999-05-01,Zinc,$/mt,1040.0
+monthly,price_nominal,1999-06-01,Zinc,$/mt,1001.0
+monthly,price_nominal,1999-07-01,Zinc,$/mt,1072.0
+monthly,price_nominal,1999-08-01,Zinc,$/mt,1131.0
+monthly,price_nominal,1999-09-01,Zinc,$/mt,1194.0
+monthly,price_nominal,1999-10-01,Zinc,$/mt,1149.0
+monthly,price_nominal,1999-11-01,Zinc,$/mt,1147.0
+monthly,price_nominal,1999-12-01,Zinc,$/mt,1184.0
+monthly,price_nominal,2000-01-01,Zinc,$/mt,1179.0
+monthly,price_nominal,2000-02-01,Zinc,$/mt,1095.0
+monthly,price_nominal,2000-03-01,Zinc,$/mt,1116.0
+monthly,price_nominal,2000-04-01,Zinc,$/mt,1128.0
+monthly,price_nominal,2000-05-01,Zinc,$/mt,1157.0
+monthly,price_nominal,2000-06-01,Zinc,$/mt,1118.0
+monthly,price_nominal,2000-07-01,Zinc,$/mt,1136.0
+monthly,price_nominal,2000-08-01,Zinc,$/mt,1170.0
+monthly,price_nominal,2000-09-01,Zinc,$/mt,1224.0
+monthly,price_nominal,2000-10-01,Zinc,$/mt,1096.0
+monthly,price_nominal,2000-11-01,Zinc,$/mt,1059.0
+monthly,price_nominal,2000-12-01,Zinc,$/mt,1060.0
+monthly,price_nominal,2001-01-01,Zinc,$/mt,1033.0
+monthly,price_nominal,2001-02-01,Zinc,$/mt,1021.0
+monthly,price_nominal,2001-03-01,Zinc,$/mt,1005.0
+monthly,price_nominal,2001-04-01,Zinc,$/mt,969.0
+monthly,price_nominal,2001-05-01,Zinc,$/mt,938.0
+monthly,price_nominal,2001-06-01,Zinc,$/mt,895.0
+monthly,price_nominal,2001-07-01,Zinc,$/mt,852.0
+monthly,price_nominal,2001-08-01,Zinc,$/mt,828.0
+monthly,price_nominal,2001-09-01,Zinc,$/mt,799.0
+monthly,price_nominal,2001-10-01,Zinc,$/mt,762.0
+monthly,price_nominal,2001-11-01,Zinc,$/mt,773.0
+monthly,price_nominal,2001-12-01,Zinc,$/mt,755.0
+monthly,price_nominal,2002-01-01,Zinc,$/mt,793.0
+monthly,price_nominal,2002-02-01,Zinc,$/mt,771.0
+monthly,price_nominal,2002-03-01,Zinc,$/mt,819.0
+monthly,price_nominal,2002-04-01,Zinc,$/mt,808.0
+monthly,price_nominal,2002-05-01,Zinc,$/mt,770.0
+monthly,price_nominal,2002-06-01,Zinc,$/mt,767.0
+monthly,price_nominal,2002-07-01,Zinc,$/mt,795.0
+monthly,price_nominal,2002-08-01,Zinc,$/mt,748.0
+monthly,price_nominal,2002-09-01,Zinc,$/mt,756.0
+monthly,price_nominal,2002-10-01,Zinc,$/mt,755.0
+monthly,price_nominal,2002-11-01,Zinc,$/mt,765.0
+monthly,price_nominal,2002-12-01,Zinc,$/mt,798.0
+monthly,price_nominal,2003-01-01,Zinc,$/mt,781.0
+monthly,price_nominal,2003-02-01,Zinc,$/mt,785.0
+monthly,price_nominal,2003-03-01,Zinc,$/mt,791.0
+monthly,price_nominal,2003-04-01,Zinc,$/mt,755.0
+monthly,price_nominal,2003-05-01,Zinc,$/mt,776.0
+monthly,price_nominal,2003-06-01,Zinc,$/mt,791.0
+monthly,price_nominal,2003-07-01,Zinc,$/mt,828.0
+monthly,price_nominal,2003-08-01,Zinc,$/mt,818.0
+monthly,price_nominal,2003-09-01,Zinc,$/mt,818.0
+monthly,price_nominal,2003-10-01,Zinc,$/mt,898.0
+monthly,price_nominal,2003-11-01,Zinc,$/mt,915.0
+monthly,price_nominal,2003-12-01,Zinc,$/mt,978.0
+monthly,price_nominal,2004-01-01,Zinc,$/mt,1017.0
+monthly,price_nominal,2004-02-01,Zinc,$/mt,1088.0
+monthly,price_nominal,2004-03-01,Zinc,$/mt,1106.0
+monthly,price_nominal,2004-04-01,Zinc,$/mt,1033.0
+monthly,price_nominal,2004-05-01,Zinc,$/mt,1028.0
+monthly,price_nominal,2004-06-01,Zinc,$/mt,1021.0
+monthly,price_nominal,2004-07-01,Zinc,$/mt,988.0
+monthly,price_nominal,2004-08-01,Zinc,$/mt,976.0
+monthly,price_nominal,2004-09-01,Zinc,$/mt,975.0
+monthly,price_nominal,2004-10-01,Zinc,$/mt,1065.0
+monthly,price_nominal,2004-11-01,Zinc,$/mt,1096.0
+monthly,price_nominal,2004-12-01,Zinc,$/mt,1180.0
+monthly,price_nominal,2005-01-01,Zinc,$/mt,1246.0
+monthly,price_nominal,2005-02-01,Zinc,$/mt,1326.0
+monthly,price_nominal,2005-03-01,Zinc,$/mt,1372.0
+monthly,price_nominal,2005-04-01,Zinc,$/mt,1300.0
+monthly,price_nominal,2005-05-01,Zinc,$/mt,1244.0
+monthly,price_nominal,2005-06-01,Zinc,$/mt,1276.0
+monthly,price_nominal,2005-07-01,Zinc,$/mt,1194.0
+monthly,price_nominal,2005-08-01,Zinc,$/mt,1298.0
+monthly,price_nominal,2005-09-01,Zinc,$/mt,1398.0
+monthly,price_nominal,2005-10-01,Zinc,$/mt,1488.0
+monthly,price_nominal,2005-11-01,Zinc,$/mt,1611.0
+monthly,price_nominal,2005-12-01,Zinc,$/mt,1822.0
+monthly,price_nominal,2006-01-01,Zinc,$/mt,2090.0
+monthly,price_nominal,2006-02-01,Zinc,$/mt,2219.0
+monthly,price_nominal,2006-03-01,Zinc,$/mt,2417.0
+monthly,price_nominal,2006-04-01,Zinc,$/mt,3085.0
+monthly,price_nominal,2006-05-01,Zinc,$/mt,3566.0
+monthly,price_nominal,2006-06-01,Zinc,$/mt,3226.0
+monthly,price_nominal,2006-07-01,Zinc,$/mt,3340.0
+monthly,price_nominal,2006-08-01,Zinc,$/mt,3347.0
+monthly,price_nominal,2006-09-01,Zinc,$/mt,3403.0
+monthly,price_nominal,2006-10-01,Zinc,$/mt,3823.0
+monthly,price_nominal,2006-11-01,Zinc,$/mt,4382.0
+monthly,price_nominal,2006-12-01,Zinc,$/mt,4405.0
+monthly,price_nominal,2007-01-01,Zinc,$/mt,3787.0
+monthly,price_nominal,2007-02-01,Zinc,$/mt,3310.0
+monthly,price_nominal,2007-03-01,Zinc,$/mt,3271.0
+monthly,price_nominal,2007-04-01,Zinc,$/mt,3557.0
+monthly,price_nominal,2007-05-01,Zinc,$/mt,3831.0
+monthly,price_nominal,2007-06-01,Zinc,$/mt,3603.0
+monthly,price_nominal,2007-07-01,Zinc,$/mt,3546.0
+monthly,price_nominal,2007-08-01,Zinc,$/mt,3253.0
+monthly,price_nominal,2007-09-01,Zinc,$/mt,2881.0
+monthly,price_nominal,2007-10-01,Zinc,$/mt,2975.0
+monthly,price_nominal,2007-11-01,Zinc,$/mt,2541.0
+monthly,price_nominal,2007-12-01,Zinc,$/mt,2353.0
+monthly,price_nominal,2008-01-01,Zinc,$/mt,2340.0
+monthly,price_nominal,2008-02-01,Zinc,$/mt,2438.0
+monthly,price_nominal,2008-03-01,Zinc,$/mt,2511.0
+monthly,price_nominal,2008-04-01,Zinc,$/mt,2264.0
+monthly,price_nominal,2008-05-01,Zinc,$/mt,2182.0
+monthly,price_nominal,2008-06-01,Zinc,$/mt,1894.0
+monthly,price_nominal,2008-07-01,Zinc,$/mt,1852.0
+monthly,price_nominal,2008-08-01,Zinc,$/mt,1723.0
+monthly,price_nominal,2008-09-01,Zinc,$/mt,1735.0
+monthly,price_nominal,2008-10-01,Zinc,$/mt,1302.0
+monthly,price_nominal,2008-11-01,Zinc,$/mt,1153.0
+monthly,price_nominal,2008-12-01,Zinc,$/mt,1101.0
+monthly,price_nominal,2009-01-01,Zinc,$/mt,1187.0
+monthly,price_nominal,2009-02-01,Zinc,$/mt,1112.0
+monthly,price_nominal,2009-03-01,Zinc,$/mt,1217.0
+monthly,price_nominal,2009-04-01,Zinc,$/mt,1379.0
+monthly,price_nominal,2009-05-01,Zinc,$/mt,1484.0
+monthly,price_nominal,2009-06-01,Zinc,$/mt,1557.0
+monthly,price_nominal,2009-07-01,Zinc,$/mt,1579.0
+monthly,price_nominal,2009-08-01,Zinc,$/mt,1822.0
+monthly,price_nominal,2009-09-01,Zinc,$/mt,1884.0
+monthly,price_nominal,2009-10-01,Zinc,$/mt,2072.0
+monthly,price_nominal,2009-11-01,Zinc,$/mt,2193.0
+monthly,price_nominal,2009-12-01,Zinc,$/mt,2376.0
+monthly,price_nominal,2010-01-01,Zinc,$/mt,2434.0
+monthly,price_nominal,2010-02-01,Zinc,$/mt,2157.0
+monthly,price_nominal,2010-03-01,Zinc,$/mt,2275.0
+monthly,price_nominal,2010-04-01,Zinc,$/mt,2367.0
+monthly,price_nominal,2010-05-01,Zinc,$/mt,1968.0
+monthly,price_nominal,2010-06-01,Zinc,$/mt,1743.0
+monthly,price_nominal,2010-07-01,Zinc,$/mt,1844.0
+monthly,price_nominal,2010-08-01,Zinc,$/mt,2045.0
+monthly,price_nominal,2010-09-01,Zinc,$/mt,2151.0
+monthly,price_nominal,2010-10-01,Zinc,$/mt,2372.0
+monthly,price_nominal,2010-11-01,Zinc,$/mt,2292.0
+monthly,price_nominal,2010-12-01,Zinc,$/mt,2281.0
+monthly,price_nominal,2011-01-01,Zinc,$/mt,2372.0
+monthly,price_nominal,2011-02-01,Zinc,$/mt,2465.0
+monthly,price_nominal,2011-03-01,Zinc,$/mt,2341.0
+monthly,price_nominal,2011-04-01,Zinc,$/mt,2362.0
+monthly,price_nominal,2011-05-01,Zinc,$/mt,2167.0
+monthly,price_nominal,2011-06-01,Zinc,$/mt,2234.0
+monthly,price_nominal,2011-07-01,Zinc,$/mt,2398.0
+monthly,price_nominal,2011-08-01,Zinc,$/mt,2200.0
+monthly,price_nominal,2011-09-01,Zinc,$/mt,2075.0
+monthly,price_nominal,2011-10-01,Zinc,$/mt,1871.0
+monthly,price_nominal,2011-11-01,Zinc,$/mt,1935.0
+monthly,price_nominal,2011-12-01,Zinc,$/mt,1905.0
+monthly,price_nominal,2012-01-01,Zinc,$/mt,1982.0
+monthly,price_nominal,2012-02-01,Zinc,$/mt,2058.0
+monthly,price_nominal,2012-03-01,Zinc,$/mt,2036.0
+monthly,price_nominal,2012-04-01,Zinc,$/mt,2002.0
+monthly,price_nominal,2012-05-01,Zinc,$/mt,1936.0
+monthly,price_nominal,2012-06-01,Zinc,$/mt,1859.0
+monthly,price_nominal,2012-07-01,Zinc,$/mt,1848.0
+monthly,price_nominal,2012-08-01,Zinc,$/mt,1818.0
+monthly,price_nominal,2012-09-01,Zinc,$/mt,2010.0
+monthly,price_nominal,2012-10-01,Zinc,$/mt,1904.0
+monthly,price_nominal,2012-11-01,Zinc,$/mt,1912.0
+monthly,price_nominal,2012-12-01,Zinc,$/mt,2040.0
+monthly,price_nominal,2013-01-01,Zinc,$/mt,2032.0
+monthly,price_nominal,2013-02-01,Zinc,$/mt,2129.0
+monthly,price_nominal,2013-03-01,Zinc,$/mt,1926.0
+monthly,price_nominal,2013-04-01,Zinc,$/mt,1856.0
+monthly,price_nominal,2013-05-01,Zinc,$/mt,1832.0
+monthly,price_nominal,2013-06-01,Zinc,$/mt,1839.0
+monthly,price_nominal,2013-07-01,Zinc,$/mt,1838.0
+monthly,price_nominal,2013-08-01,Zinc,$/mt,1899.0
+monthly,price_nominal,2013-09-01,Zinc,$/mt,1847.0
+monthly,price_nominal,2013-10-01,Zinc,$/mt,1885.0
+monthly,price_nominal,2013-11-01,Zinc,$/mt,1866.0
+monthly,price_nominal,2013-12-01,Zinc,$/mt,1975.0
+monthly,price_nominal,2014-01-01,Zinc,$/mt,2037.0
+monthly,price_nominal,2014-02-01,Zinc,$/mt,2035.0
+monthly,price_nominal,2014-03-01,Zinc,$/mt,2008.0
+monthly,price_nominal,2014-04-01,Zinc,$/mt,2027.0
+monthly,price_nominal,2014-05-01,Zinc,$/mt,2059.0
+monthly,price_nominal,2014-06-01,Zinc,$/mt,2128.0
+monthly,price_nominal,2014-07-01,Zinc,$/mt,2311.0
+monthly,price_nominal,2014-08-01,Zinc,$/mt,2327.0
+monthly,price_nominal,2014-09-01,Zinc,$/mt,2295.0
+monthly,price_nominal,2014-10-01,Zinc,$/mt,2277.0
+monthly,price_nominal,2014-11-01,Zinc,$/mt,2253.0
+monthly,price_nominal,2014-12-01,Zinc,$/mt,2176.0
+monthly,price_nominal,2015-01-01,Zinc,$/mt,2113.0
+monthly,price_nominal,2015-02-01,Zinc,$/mt,2098.0
+monthly,price_nominal,2015-03-01,Zinc,$/mt,2029.0
+monthly,price_nominal,2015-04-01,Zinc,$/mt,2213.0
+monthly,price_nominal,2015-05-01,Zinc,$/mt,2282.0
+monthly,price_nominal,2015-06-01,Zinc,$/mt,2082.0
+monthly,price_nominal,2015-07-01,Zinc,$/mt,2001.0
+monthly,price_nominal,2015-08-01,Zinc,$/mt,1808.0
+monthly,price_nominal,2015-09-01,Zinc,$/mt,1720.0
+monthly,price_nominal,2015-10-01,Zinc,$/mt,1724.0
+monthly,price_nominal,2015-11-01,Zinc,$/mt,1583.0
+monthly,price_nominal,2015-12-01,Zinc,$/mt,1528.0
+monthly,price_nominal,2016-01-01,Zinc,$/mt,1520.0
+monthly,price_nominal,2016-02-01,Zinc,$/mt,1710.0
+monthly,price_nominal,2016-03-01,Zinc,$/mt,1802.0
+monthly,price_nominal,2016-04-01,Zinc,$/mt,1855.0
+monthly,price_nominal,2016-05-01,Zinc,$/mt,1869.0
+monthly,price_nominal,2016-06-01,Zinc,$/mt,2026.0
+monthly,price_nominal,2016-07-01,Zinc,$/mt,2183.0
+monthly,price_nominal,2016-08-01,Zinc,$/mt,2279.0
+monthly,price_nominal,2016-09-01,Zinc,$/mt,2292.0
+monthly,price_nominal,2016-10-01,Zinc,$/mt,2312.0
+monthly,price_nominal,2016-11-01,Zinc,$/mt,2566.0
+monthly,price_nominal,2016-12-01,Zinc,$/mt,2665.0
+monthly,price_nominal,2017-01-01,Zinc,$/mt,2715.0
+monthly,price_nominal,2017-02-01,Zinc,$/mt,2846.0
+monthly,price_nominal,2017-03-01,Zinc,$/mt,2777.0
+monthly,price_nominal,2017-04-01,Zinc,$/mt,2615.0
+monthly,price_nominal,2017-05-01,Zinc,$/mt,2590.0
+monthly,price_nominal,2017-06-01,Zinc,$/mt,2573.0
+monthly,price_nominal,2017-07-01,Zinc,$/mt,2787.0
+monthly,price_nominal,2017-08-01,Zinc,$/mt,2981.0
+monthly,price_nominal,2017-09-01,Zinc,$/mt,3117.0
+monthly,price_nominal,2017-10-01,Zinc,$/mt,3265.0
+monthly,price_nominal,2017-11-01,Zinc,$/mt,3229.0
+monthly,price_nominal,2017-12-01,Zinc,$/mt,3196.0
+monthly,price_nominal,2018-01-01,Zinc,$/mt,3442.0
+monthly,price_nominal,2018-02-01,Zinc,$/mt,3533.0
+monthly,price_nominal,2018-03-01,Zinc,$/mt,3269.0
+monthly,price_nominal,2018-04-01,Zinc,$/mt,3188.0
+monthly,price_nominal,2018-05-01,Zinc,$/mt,3060.0
+monthly,price_nominal,2018-06-01,Zinc,$/mt,3089.0
+monthly,price_nominal,2018-07-01,Zinc,$/mt,2656.0
+monthly,price_nominal,2018-08-01,Zinc,$/mt,2512.0
+monthly,price_nominal,2018-09-01,Zinc,$/mt,2435.0
+monthly,price_nominal,2018-10-01,Zinc,$/mt,2674.0
+monthly,price_nominal,2018-11-01,Zinc,$/mt,2596.0
+monthly,price_nominal,2018-12-01,Zinc,$/mt,2616.0
+monthly,price_nominal,2019-01-01,Zinc,$/mt,2570.0
+monthly,price_nominal,2019-02-01,Zinc,$/mt,2707.0
+monthly,price_nominal,2019-03-01,Zinc,$/mt,2851.0
+monthly,price_nominal,2019-04-01,Zinc,$/mt,2933.0
+monthly,price_nominal,2019-05-01,Zinc,$/mt,2743.0
+monthly,price_nominal,2019-06-01,Zinc,$/mt,2601.0
+monthly,price_nominal,2019-07-01,Zinc,$/mt,2447.0
+monthly,price_nominal,2019-08-01,Zinc,$/mt,2273.0
+monthly,price_nominal,2019-09-01,Zinc,$/mt,2332.0
+monthly,price_nominal,2019-10-01,Zinc,$/mt,2452.0
+monthly,price_nominal,2019-11-01,Zinc,$/mt,2425.0
+monthly,price_nominal,2019-12-01,Zinc,$/mt,2273.0
+monthly,price_nominal,2020-01-01,Zinc,$/mt,2354.0
+monthly,price_nominal,2020-02-01,Zinc,$/mt,2113.0
+monthly,price_nominal,2020-03-01,Zinc,$/mt,1904.0
+monthly,price_nominal,2020-04-01,Zinc,$/mt,1903.0
+monthly,price_nominal,2020-05-01,Zinc,$/mt,1975.0
+monthly,price_nominal,2020-06-01,Zinc,$/mt,2026.0
+monthly,price_nominal,2020-07-01,Zinc,$/mt,2177.0
+monthly,price_nominal,2020-08-01,Zinc,$/mt,2410.0
+monthly,price_nominal,2020-09-01,Zinc,$/mt,2442.0
+monthly,price_nominal,2020-10-01,Zinc,$/mt,2441.0
+monthly,price_nominal,2020-11-01,Zinc,$/mt,2672.0
+monthly,price_nominal,2020-12-01,Zinc,$/mt,2780.0
+monthly,price_nominal,2021-01-01,Zinc,$/mt,2705.0
+monthly,price_nominal,2021-02-01,Zinc,$/mt,2745.0
+monthly,price_nominal,2021-03-01,Zinc,$/mt,2792.0
+monthly,price_nominal,2021-04-01,Zinc,$/mt,2829.0
+monthly,price_nominal,2021-05-01,Zinc,$/mt,2966.0
+monthly,price_nominal,2021-06-01,Zinc,$/mt,2952.0
+monthly,price_nominal,2021-07-01,Zinc,$/mt,2948.0
+monthly,price_nominal,2021-08-01,Zinc,$/mt,2988.0
+monthly,price_nominal,2021-09-01,Zinc,$/mt,3036.0
+monthly,price_nominal,2021-10-01,Zinc,$/mt,3360.0
+monthly,price_nominal,2021-11-01,Zinc,$/mt,3311.0
+monthly,price_nominal,2021-12-01,Zinc,$/mt,3399.0
+monthly,price_nominal,2022-01-01,Zinc,$/mt,3599.0
+monthly,price_nominal,2022-02-01,Zinc,$/mt,3620.0
+monthly,price_nominal,2022-03-01,Zinc,$/mt,3962.0
+monthly,price_nominal,2022-04-01,Zinc,$/mt,4360.0
+monthly,price_nominal,2022-05-01,Zinc,$/mt,3751.0
+monthly,price_nominal,2022-06-01,Zinc,$/mt,3630.0
+monthly,price_nominal,2022-07-01,Zinc,$/mt,3105.0
+monthly,price_nominal,2022-08-01,Zinc,$/mt,3588.0
+monthly,price_nominal,2022-09-01,Zinc,$/mt,3125.0
+monthly,price_nominal,2022-10-01,Zinc,$/mt,2967.0
+monthly,price_nominal,2022-11-01,Zinc,$/mt,2939.0
+monthly,price_nominal,2022-12-01,Zinc,$/mt,3129.0
+monthly,price_nominal,2023-01-01,Zinc,$/mt,3310.0
+monthly,price_nominal,2023-02-01,Zinc,$/mt,3134.0
+monthly,price_nominal,2023-03-01,Zinc,$/mt,2967.0
+monthly,price_nominal,2023-04-01,Zinc,$/mt,2768.0
+monthly,price_nominal,2023-05-01,Zinc,$/mt,2476.0
+monthly,price_nominal,2023-06-01,Zinc,$/mt,2375.0
+monthly,price_nominal,2023-07-01,Zinc,$/mt,2405.0
+monthly,price_nominal,2023-08-01,Zinc,$/mt,2407.0
+monthly,price_nominal,2023-09-01,Zinc,$/mt,2496.0
+monthly,price_nominal,2023-10-01,Zinc,$/mt,2449.0
+monthly,price_nominal,2023-11-01,Zinc,$/mt,2544.0
+monthly,price_nominal,2023-12-01,Zinc,$/mt,2502.0
+monthly,price_nominal,2024-01-01,Zinc,$/mt,2515.0
+monthly,price_nominal,2024-02-01,Zinc,$/mt,2360.0
+monthly,price_nominal,2024-03-01,Zinc,$/mt,2461.0
+monthly,price_nominal,2024-04-01,Zinc,$/mt,2733.0
+monthly,price_nominal,2024-05-01,Zinc,$/mt,2959.0
+monthly,price_nominal,2024-06-01,Zinc,$/mt,2809.0
+monthly,price_nominal,2024-07-01,Zinc,$/mt,2777.0
+monthly,price_nominal,2024-08-01,Zinc,$/mt,2714.0
+monthly,price_nominal,2024-09-01,Zinc,$/mt,2837.0
+monthly,price_nominal,2024-10-01,Zinc,$/mt,3106.0
+monthly,price_nominal,2024-11-01,Zinc,$/mt,3004.0
+monthly,price_nominal,2024-12-01,Zinc,$/mt,3034.0
+monthly,price_nominal,2025-01-01,Zinc,$/mt,2819.0
+monthly,price_nominal,2025-02-01,Zinc,$/mt,2800.0
+monthly,price_nominal,2025-03-01,Zinc,$/mt,2889.0
+monthly,price_nominal,2025-04-01,Zinc,$/mt,2622.0
+monthly,price_nominal,2025-05-01,Zinc,$/mt,2644.0
+monthly,price_nominal,2025-06-01,Zinc,$/mt,2655.0
+monthly,price_nominal,2025-07-01,Zinc,$/mt,2763.0
+monthly,price_nominal,2025-08-01,Zinc,$/mt,2789.0
+monthly,price_nominal,2025-09-01,Zinc,$/mt,2933.0
+monthly,price_nominal,2025-10-01,Zinc,$/mt,3152.0
+monthly,price_nominal,2025-11-01,Zinc,$/mt,3177.0
+monthly,price_nominal,2025-12-01,Zinc,$/mt,3168.0
+monthly,price_nominal,2026-01-01,Zinc,$/mt,3213.0
+monthly,price_nominal,2026-02-01,Zinc,$/mt,3324.0
+monthly,price_nominal,2026-03-01,Zinc,$/mt,3182.0
+monthly,price_nominal,2026-04-01,Zinc,$/mt,3364.0
+monthly,price_nominal,2026-05-01,Zinc,$/mt,3482.0
+monthly,price_nominal,2026-06-01,Zinc,$/mt,3539.0
+monthly,price_nominal,2026-07-01,Zinc,$/mt,3599.0

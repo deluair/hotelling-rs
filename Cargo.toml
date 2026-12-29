@@ -1,0 +1,17 @@
+[workspace]
+members = ["crates/hotelling-core", "crates/hotelling-cli"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Md Deluair Hossen"]
+repository = "https://github.com/deluair/hotelling-rs"
+keywords = ["economics", "hotelling", "real-options", "opec", "energy"]
+categories = ["science", "mathematics", "simulation"]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
