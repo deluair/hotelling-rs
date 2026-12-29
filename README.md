@@ -257,6 +257,68 @@ fn main() -> Result<()> {
 
 ---
 
+## Python, R & Stata Wrappers (Zero Extra Crates)
+
+Economics and finance researchers can call the compiled pure-Rust `hotelling` binary (`hotelling-cli`) directly from Python, R, or Stata without FFI toolchains, C compilers, or extra Rust crates. Every wrapper auto-discovers the binary (`bin_path` / `HOTELLING_BIN` → `$CARGO_TARGET_DIR` → repo/CWD `target/{release,debug}/` → `PATH`) and marshals in-memory data via temporary CSV and structured JSON.
+
+### Python (`wrappers/python/hotelling_py.py`)
+
+Requires only the Python standard library and NumPy; accepts NumPy arrays, sequences, dicts, pandas-like Series/DataFrames, or CSV paths, and returns frozen dataclasses with `numpy.ndarray` (`float64`) fields.
+
+```python
+import sys
+sys.path.insert(0, "wrappers/python")
+import hotelling_py as hp
+
+ro = hp.solve_real_options(rho=0.08, delta=0.04, sigma=0.25, cost=10.0, invest=100.0)
+print(ro.perpetual_entry_trigger, ro.hysteresis_triggers)  # float64 NumPy array [P_A*, P_M*, P_R*, P_I*]
+
+est = hp.estimate("crates/hotelling-core/tests/fixtures/wb_pinksheet_exhaustible_slice.csv",
+                  commodity="Tin", paths=5_000, bootstrap=200, threads=4)
+print(est.gbm_params, est.ss_params, est.real_options_triggers)
+```
+
+Run built-in doctests and the standalone example:
+
+```bash
+python3 wrappers/python/hotelling_py.py --doctest
+python3 wrappers/python/hotelling_py.py
+```
+
+### R (`wrappers/r/hotelling.R`)
+
+Uses `data.table::fwrite` for fast CSV marshaling and includes a built-in pure-R JSON decoder (no `jsonlite` required); returns tidy S3 lists and `data.frame` tables (`$summary`, `$model_fit`, `$mean_reversion`, `$diagnostics`, `$real_options`).
+
+```r
+source("wrappers/r/hotelling.R")
+
+ro  <- hotelling_real_options(rho = 0.08, delta = 0.04, sigma = 0.25, cost = 10, invest = 100)
+sal <- hotelling_salant(s_cartel = 600, s_fringe = 400)
+est <- hotelling_estimate(df, price_col = "value", date_col = "date", dt = 1/12, threads = 4L)
+print(est$summary)
+```
+
+### Stata (`wrappers/stata/hotelling.ado`)
+
+Uses strictly built-in Stata + Mata (`shell`, double-precision temporary CSV export, pure-Mata JSON parser; zero SSC packages). Empirical estimation posts `e(b)`, `e(V)`, and all diagnostic/real-option scalars to `e()` (and mirrors scalars to `r()`); theoretical solvers store all outputs in `r()`.
+
+```stata
+adopath ++ "wrappers/stata"
+
+* Empirical calibration on an active Stata price variable -> e() and r()
+hotelling spot_price, date(obs_date) dt(0.08333333333333333) paths(5000) bootstrap(200) threads(4)
+display e(gbm_sigma) e(ss_kappa) e(ro_dp_entry_trigger)
+
+* Analytical / numerical solvers -> r()
+hotelling, subcommand(real-options) rho(0.08) delta(0.04) sigma(0.25) cost(10) invest(100)
+display r(perpetual_entry_trigger) r(hysteresis_invest_trigger)
+
+hotelling, subcommand(salant) scartel(600) sfringe(400) ccartel(10) cfringe(10)
+display r(t_fringe_exhaustion) r(t_cartel_exhaustion)
+```
+
+---
+
 ## Numerical Parity & Verification
 
 **Parity Target:** `1e-9` across analytical Dixit–Pindyck triggers, Hotelling scarcity rents, Salant equilibria, and steady-state PDE free boundaries.
